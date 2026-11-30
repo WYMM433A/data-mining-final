@@ -1,0 +1,209 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>RQ3 Skill Clusters</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+:root{--bg:#f7f8f6;--panel:#fff;--fg:#1c2421;--mut:#5d6a64;--line:#dde3df;--a:#1f6f5c;--a2:#c2691f;--soft:#e4efea;--warn:#fbf0e2}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121816;--panel:#1a2320;--fg:#e6ece8;--mut:#9aa8a1;--line:#2c3833;--a:#4cc2a3;--a2:#e8984f;--soft:#1f302a;--warn:#2d2418;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#121816;--panel:#1a2320;--fg:#e6ece8;--mut:#9aa8a1;--line:#2c3833;--a:#4cc2a3;--a2:#e8984f;--soft:#1f302a;--warn:#2d2418;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:15px/1.55 Inter,system-ui,sans-serif;padding-block:28px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.w{max-width:980px;margin:0 auto}
+h1,h2{font-family:'Space Grotesk',Inter,sans-serif;text-wrap:balance;line-height:1.15}
+h1{font-size:30px;margin:0 0 6px}h2{font-size:21px;margin:42px 0 6px}
+p{max-width:68ch;margin:6px 0}.mut{color:var(--mut)}.sm{font-size:13px}
+.lede{font-size:16px;color:var(--mut);max-width:68ch}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:18px 0}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 14px}
+.stat b{display:block;font:700 24px 'Space Grotesk',sans-serif;color:var(--a)}.stat span{font-size:12.5px;color:var(--mut)}
+.note{background:var(--warn);border-left:3px solid var(--a2);padding:10px 14px;border-radius:4px;font-size:13.5px;margin:12px 0;max-width:80ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:10px;margin-top:12px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 14px;min-width:0}
+.card.weak{border-color:var(--a2)}
+.ch{display:flex;justify-content:space-between;gap:8px;align-items:baseline}.nm{font-weight:600}.n{font-size:12.5px;color:var(--mut);white-space:nowrap}
+.bar{height:5px;background:var(--soft);border-radius:3px;margin:6px 0 8px}.bar i{display:block;height:100%;background:var(--a);border-radius:3px}
+.card.weak .bar i{background:var(--a2)}
+.lab{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);margin:6px 0 3px}
+.chip{display:inline-block;background:var(--soft);border-radius:10px;padding:1px 8px;margin:0 4px 4px 0;font-size:12.5px}.chip b{color:var(--a);font-weight:600}
+.row{display:grid;grid-template-columns:150px 1fr 1fr;gap:10px;align-items:center;font-size:13px;margin:5px 0}
+.row .h{font-size:12px;color:var(--mut)}
+.m{display:flex;align-items:center;gap:6px}.m i{display:block;height:12px;border-radius:2px;background:var(--a)}.m.b i{background:var(--a2)}.m span{font-variant-numeric:tabular-nums;font-size:12px;color:var(--mut)}
+.leg{display:flex;gap:16px;font-size:12.5px;color:var(--mut);margin:8px 0}.leg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.tbl{overflow-x:auto}table{border-collapse:collapse;font-size:13px;min-width:420px}td,th{padding:5px 10px;border-bottom:1px solid var(--line);text-align:left}th{color:var(--mut);font-weight:500}
+ol li{margin:6px 0;max-width:72ch}
+@media(max-width:560px){.row{grid-template-columns:1fr}}
+</style>
+<div class="w">
+<h1>RQ3: what job types do skills alone reveal?</h1>
+<p class="lede">12 K-means clusters on 6,135 postings, built only from extracted skills. Job titles and job families are not used anywhere on this page. Clusters are named from their own skill profiles.</p>
+<div class="stats">
+<div class="stat"><b>0.209 vs 0.168</b><span>sampled silhouette at k=12, six vs four skill categories</span></div>
+<div class="stat"><b>0.73 vs 0.53</b><span>run-to-run stability (ARI over 3 starts), six vs four</span></div>
+<div class="stat"><b>0.37</b><span>agreement between the four- and six-category partitions (ARI)</span></div>
+<div class="stat"><b>25%</b><span>of postings fall in one generic catch-all cluster in the four-category view</span></div>
+</div>
+<div class="note">Silhouette values near 0.2 mean weak separation overall: clusters are neighbourhoods with soft edges, not sharply separate job types. Skills are extracted from posting text, so they show what employers ask for, not what a job actually does.</div>
+
+<h2>1. Six categories give a clearer, more stable split</h2>
+<p>Both views peak at k=12 on silhouette. The six-category view is also more stable across random starts there. k=12 is the best of the five values tried (5, 8, 10, 12, 15), not a proven "true" number of job types.</p>
+<div class="leg"><span><i style="background:var(--a)"></i>silhouette</span><span><i style="background:var(--a2)"></i>stability (ARI)</span></div>
+<div id="ksel"></div>
+
+<h2>2. Six-category view: twelve readable skill neighbourhoods</h2>
+<p>Each card shows the skills that most separate the cluster from everyone else. "×6.5" means the skill is 6.5 times as common inside the cluster as overall. Orange cards (none here) would mark clusters with no skill above ×4.</p>
+<div class="grid"><div class="card"><div class="ch"><span class="nm">Cloud / DevOps platform</span><span class="n">969 · 15.8%</span></div>
+<div class="bar"><i style="width:100%"></i></div>
+<div class="lab">Most distinctive skills (lift vs all postings)</div><div><span class="chip" title="in 12% of this cluster vs 2% overall">Argo CD <b>×5.8</b></span><span class="chip" title="in 12% of this cluster vs 2% overall">GitOps <b>×5.8</b></span><span class="chip" title="in 22% of this cluster vs 4% overall">Prometheus <b>×5.6</b></span><span class="chip" title="in 14% of this cluster vs 3% overall">Helm <b>×5.6</b></span><span class="chip" title="in 17% of this cluster vs 3% overall">SLIs-SLOs <b>×5.3</b></span><span class="chip" title="in 20% of this cluster vs 4% overall">CloudFormation <b>×5.3</b></span></div>
+<div class="lab">Most common</div><div class="sm">Kubernetes, AWS, Python, CI-CD, Terraform</div>
+<div class="sm mut">Near a boundary: 10% · low fit: 7% · top lift 5.8</div></div><div class="card"><div class="ch"><span class="nm">General software / backend (mixed)</span><span class="n">840 · 13.7%</span></div>
+<div class="bar"><i style="width:87%"></i></div>
+<div class="lab">Most distinctive skills (lift vs all postings)</div><div><span class="chip" title="in 13% of this cluster vs 2% overall">Swift <b>×6.5</b></span><span class="chip" title="in 17% of this cluster vs 3% overall">Kotlin <b>×6.4</b></span><span class="chip" title="in 14% of this cluster vs 4% overall">System Design <b>×3.4</b></span><span class="chip" title="in 27% of this cluster vs 9% overall">Distributed Systems <b>×3.1</b></span><span class="chip" title="in 14% of this cluster vs 5% overall">Kafka <b>×2.8</b></span><span class="chip" title="in 40% of this cluster vs 14% overall">Java <b>×2.8</b></span></div>
+<div class="lab">Most common</div><div class="sm">Artificial Intelligence (AI), Python, Java, AWS, CI-CD</div>
+<div class="sm mut">Near a boundary: 20% · low fit: 9% · top lift 6.5</div></div><div class="card"><div class="ch"><span class="nm">ML / AI engineering</span><span class="n">795 · 13.0%</span></div>
+<div class="bar"><i style="width:82%"></i></div>
+<div class="lab">Most distinctive skills (lift vs all postings)</div><div><span class="chip" title="in 10% of this cluster vs 1% overall">OpenCV <b>×7.6</b></span><span class="chip" title="in 10% of this cluster vs 1% overall">Hugging Face <b>×7.6</b></span><span class="chip" title="in 52% of this cluster vs 7% overall">PyTorch <b>×7.6</b></span><span class="chip" title="in 36% of this cluster vs 5% overall">Deep Learning <b>×7.5</b></span><span class="chip" title="in 36% of this cluster vs 5% overall">Computer Vision <b>×7.3</b></span><span class="chip" title="in 37% of this cluster vs 5% overall">TensorFlow <b>×7.2</b></span></div>
+<div class="lab">Most common</div><div class="sm">Machine Learning, Python, Artificial Intelligence (AI), PyTorch, Large Language Models (LLMs)</div>
+<div class="sm mut">Near a boundary: 8% · low fit: 11% · top lift 7.6</div></div><div class="card"><div class="ch"><span class="nm">Data analysis & BI</span><span class="n">695 · 11.3%</span></div>
+<div class="bar"><i style="width:72%"></i></div>
+<div class="lab">Most distinctive skills (lift vs all postings)</div><div><span class="chip" title="in 43% of this cluster vs 6% overall">Excel <b>×7.1</b></span><span class="chip" title="in 31% of this cluster vs 5% overall">R <b>×6.2</b></span><span class="chip" title="in 13% of this cluster vs 2% overall">Power Query <b>×5.9</b></span><span class="chip" title="in 52% of this cluster vs 9% overall">Data Analysis <b>×5.9</b></span><span class="chip" title="in 46% of this cluster vs 8% overall">Tableau <b>×5.7</b></span><span class="chip" title="in 63% of this cluster vs 11% overall">Power BI <b>×5.6</b></span></div>
+<div class="lab">Most common</div><div class="sm">Data Visualization, SQL, Power BI, Python, Data Analysis</div>
+<div class="sm mut">Near a boundary: 12% · low fit: 7% · top lift 7.1</div></div><div class="card"><div class="ch"><span class="nm">Data engineering & modelling</span><span class="n">680 · 11.1%</span></div>
+<div class="bar"><i style="width:70%"></i></div>
+<div class="lab">Most distinctive skills (lift vs all postings)</div><div><span class="chip" title="in 33% of this cluster vs 4% overall">dbt <b>×8.1</b></span><span class="chip" title="in 23% of this cluster vs 3% overall">lakehouse <b>×8</b></span><span class="chip" title="in 11% of this cluster vs 2% overall">Azure Data Factory <b>×7.4</b></span><span class="chip" title="in 37% of this cluster vs 5% overall">Data Architecture <b>×7.1</b></span><span class="chip" title="in 32% of this cluster vs 5% overall">lineage <b>×6.9</b></span><span class="chip" title="in 19% of this cluster vs 3% overall">Airflow <b>×6.7</b></span></div>
+<div class="lab">Most common</div><div class="sm">SQL, Artificial Intelligence (AI), Data Quality, Data Engineering, Data Modeling</div>
+<div class="sm mut">Near a boundary: 12% · low fit: 2% · top lift 8.1</div></div><div class="card"><div class="ch"><span class="nm">Database administration</span><span class="n">437 · 7.1%</span></div>
+<div class="bar"><i style="width:45%"></i></div>
+<div class="lab">Most distinctive skills (lift vs all postings)</div><div><span class="chip" title="in 39% of this cluster vs 3% overall">Database Administration <b>×12</b></span><span class="chip" title="in 30% of this cluster vs 3% overall">PL-SQL <b>×11.8</b></span><span class="chip" title="in 26% of this cluster vs 2% overall">Backup and Recovery <b>×10.8</b></span><span class="chip" title="in 11% of this cluster vs 1% overall">Database Performance Tuning <b>×10.6</b></span><span class="chip" title="in 59% of this cluster vs 7% overall">Oracle <b>×8.9</b></span><span class="chip" title="in 31% of this cluster vs 4% overall">indexing <b>×8.5</b></span></div>
+<div class="lab">Most common</div><div class="sm">SQL, Oracle, SQL Server, Database Administration, Disaster Recovery</div>
+<div class="sm mut">Near a boundary: 8% · low fit: 2% · top lift 12</div></div><div class="card"><div class="ch"><span class="nm">Front-end web</span><span class="n">384 · 6.3%</span></div>
+<div class="bar"><i style="width:40%"></i></div>
+<div class="lab">Most distinctive skills (lift vs all postings)</div><div><span class="chip" title="in 17% of this cluster vs 1% overall">Redux <b>×14.4</b></span><span class="chip" title="in 15% of this cluster vs 1% overall">Next.js <b>×13.6</b></span><span class="chip" title="in 59% of this cluster vs 4% overall">CSS <b>×13.5</b></span><span class="chip" title="in 14% of this cluster vs 1% overall">Jest <b>×12.9</b></span><span class="chip" title="in 52% of this cluster vs 4% overall">HTML <b>×11.5</b></span><span class="chip" title="in 17% of this cluster vs 2% overall">Vue <b>×10.9</b></span></div>
+<div class="lab">Most common</div><div class="sm">React, TypeScript, JavaScript, CSS, Artificial Intelligence (AI)</div>
+<div class="sm mut">Near a boundary: 9% · low fit: 1% · top lift 14.4</div></div><div class="card"><div class="ch"><span class="nm">Security operations</span><span class="n">383 · 6.2%</span></div>
+<div class="bar"><i style="width:40%"></i></div>
+<div class="lab">Most distinctive skills (lift vs all postings)</div><div><span class="chip" title="in 40% of this cluster vs 3% overall">EDR <b>×15.2</b></span><span class="chip" title="in 64% of this cluster vs 4% overall">SIEM <b>×14.5</b></span><span class="chip" title="in 11% of this cluster vs 1% overall">CrowdStrike <b>×13.6</b></span><span class="chip" title="in 56% of this cluster vs 5% overall">Vulnerability Management <b>×12.4</b></span><span class="chip" title="in 39% of this cluster vs 5% overall">Cloud Security <b>×8.1</b></span><span class="chip" title="in 83% of this cluster vs 11% overall">cybersecurity <b>×7.4</b></span></div>
+<div class="lab">Most common</div><div class="sm">cybersecurity, Incident Response, SIEM, Vulnerability Management, EDR</div>
+<div class="sm mut">Near a boundary: 4% · low fit: 0% · top lift 15.2</div></div><div class="card"><div class="ch"><span class="nm">Test automation</span><span class="n">349 · 5.7%</span></div>
+<div class="bar"><i style="width:36%"></i></div>
+<div class="lab">Most distinctive skills (lift vs all postings)</div><div><span class="chip" title="in 35% of this cluster vs 2% overall">API Testing <b>×17</b></span><span class="chip" title="in 14% of this cluster vs 1% overall">TestNG <b>×16.5</b></span><span class="chip" title="in 65% of this cluster vs 4% overall">Selenium <b>×16</b></span><span class="chip" title="in 32% of this cluster vs 2% overall">Postman <b>×15.7</b></span><span class="chip" title="in 18% of this cluster vs 1% overall">Cucumber <b>×15.6</b></span><span class="chip" title="in 19% of this cluster vs 1% overall">JMeter <b>×14.9</b></span></div>
+<div class="lab">Most common</div><div class="sm">Test Automation, Agile, Selenium, CI-CD, Playwright</div>
+<div class="sm mut">Near a boundary: 4% · low fit: 1% · top lift 17</div></div><div class="card"><div class="ch"><span class="nm">Network infrastructure</span><span class="n">337 · 5.5%</span></div>
+<div class="bar"><i style="width:35%"></i></div>
+<div class="lab">Most distinctive skills (lift vs all postings)</div><div><span class="chip" title="in 45% of this cluster vs 3% overall">OSPF <b>×18</b></span><span class="chip" title="in 14% of this cluster vs 1% overall">Network Automation <b>×17.8</b></span><span class="chip" title="in 51% of this cluster vs 3% overall">BGP <b>×17.1</b></span><span class="chip" title="in 35% of this cluster vs 2% overall">VLANs <b>×16</b></span><span class="chip" title="in 27% of this cluster vs 2% overall">Network Monitoring <b>×15.7</b></span><span class="chip" title="in 16% of this cluster vs 1% overall">Fortinet <b>×15.6</b></span></div>
+<div class="lab">Most common</div><div class="sm">firewalls, routing, Cisco, VPNs, BGP</div>
+<div class="sm mut">Near a boundary: 6% · low fit: 1% · top lift 18</div></div><div class="card"><div class="ch"><span class="nm">Salesforce</span><span class="n">179 · 2.9%</span></div>
+<div class="bar"><i style="width:18%"></i></div>
+<div class="lab">Most distinctive skills (lift vs all postings)</div><div><span class="chip" title="in 55% of this cluster vs 2% overall">LWC <b>×34.3</b></span><span class="chip" title="in 46% of this cluster vs 1% overall">SOQL <b>×33.9</b></span><span class="chip" title="in 35% of this cluster vs 1% overall">Visualforce <b>×33.7</b></span><span class="chip" title="in 92% of this cluster vs 3% overall">Apex <b>×33.7</b></span><span class="chip" title="in 17% of this cluster vs 1% overall">Copado <b>×33.2</b></span><span class="chip" title="in 11% of this cluster vs 0% overall">Gearset <b>×32.6</b></span></div>
+<div class="lab">Most common</div><div class="sm">Salesforce, Apex, LWC, CI-CD, Agile</div>
+<div class="sm mut">Near a boundary: 3% · low fit: 0% · top lift 34.3</div></div><div class="card"><div class="ch"><span class="nm">SAP functional</span><span class="n">87 · 1.4%</span></div>
+<div class="bar"><i style="width:9%"></i></div>
+<div class="lab">Most distinctive skills (lift vs all postings)</div><div><span class="chip" title="in 25% of this cluster vs 0% overall">SAP Fiori <b>×70.5</b></span><span class="chip" title="in 17% of this cluster vs 0% overall">SAP FI <b>×70.5</b></span><span class="chip" title="in 18% of this cluster vs 0% overall">SAP ECC <b>×66.4</b></span><span class="chip" title="in 77% of this cluster vs 1% overall">S-4HANA <b>×60.6</b></span><span class="chip" title="in 100% of this cluster vs 4% overall">SAP <b>×28.3</b></span><span class="chip" title="in 29% of this cluster vs 2% overall">Data Migration <b>×13.8</b></span></div>
+<div class="lab">Most common</div><div class="sm">SAP, S-4HANA, Artificial Intelligence (AI), Data Migration, Agile</div>
+<div class="sm mut">Near a boundary: 1% · low fit: 1% · top lift 70.5</div></div></div>
+<p class="sm mut">The general software cluster is the least coherent here: its top skills (Swift, Kotlin, Java, distributed systems, Kafka) point to several backend and mobile sub-types mixed together, and its strongest lift is only ×6.5. It is the first candidate for splitting at a higher k.</p>
+
+<h2>3. Four-category view: a catch-all swallows a quarter of the data</h2>
+<p>With only four skill categories the clusters still find tools-heavy specialties (Salesforce, Cisco, testing, BI), but 1,531 postings land in one cluster whose skills are just generic Python, AWS and SQL, all <em>less</em> common there than overall (lift 0.6 to 0.7). It is the orange card: its strongest skill lift is only ×3.</p>
+<div class="grid"><div class="card weak"><div class="ch"><span class="nm">Generic SQL / Python (catch-all)</span><span class="n">1,531 · 25.0%</span></div>
+<div class="bar"><i style="width:100%"></i></div>
+<div class="lab">Most distinctive skills (lift vs all postings)</div><div><span class="chip" title="in 20% of this cluster vs 7% overall">Oracle <b>×3</b></span><span class="chip" title="in 18% of this cluster vs 9% overall">PostgreSQL <b>×2.1</b></span><span class="chip" title="in 16% of this cluster vs 8% overall">SQL Server <b>×1.9</b></span><span class="chip" title="in 41% of this cluster vs 37% overall">SQL <b>×1.1</b></span><span class="chip" title="in 16% of this cluster vs 14% overall">Java <b>×1.1</b></span><span class="chip" title="in 13% of this cluster vs 15% overall">Git <b>×0.8</b></span></div>
+<div class="lab">Most common</div><div class="sm">SQL, Python, AWS, Oracle, PostgreSQL</div>
+<div class="sm mut">Near a boundary: 14% · low fit: 11% · top lift 3</div></div><div class="card"><div class="ch"><span class="nm">Kubernetes / DevOps</span><span class="n">921 · 15.0%</span></div>
+<div class="bar"><i style="width:60%"></i></div>
+<div class="lab">Most distinctive skills (lift vs all postings)</div><div><span class="chip" title="in 13% of this cluster vs 2% overall">Argo CD <b>×6.2</b></span><span class="chip" title="in 24% of this cluster vs 4% overall">Prometheus <b>×6.1</b></span><span class="chip" title="in 15% of this cluster vs 3% overall">Helm <b>×5.8</b></span><span class="chip" title="in 19% of this cluster vs 3% overall">EKS <b>×5.8</b></span><span class="chip" title="in 27% of this cluster vs 5% overall">Grafana <b>×5.6</b></span><span class="chip" title="in 21% of this cluster vs 4% overall">CloudFormation <b>×5.6</b></span></div>
+<div class="lab">Most common</div><div class="sm">Kubernetes, Python, AWS, Terraform, Docker</div>
+<div class="sm mut">Near a boundary: 10% · low fit: 2% · top lift 6.2</div></div><div class="card"><div class="ch"><span class="nm">Power BI / SQL reporting</span><span class="n">570 · 9.3%</span></div>
+<div class="bar"><i style="width:37%"></i></div>
+<div class="lab">Most distinctive skills (lift vs all postings)</div><div><span class="chip" title="in 21% of this cluster vs 2% overall">Power Query <b>×10</b></span><span class="chip" title="in 27% of this cluster vs 3% overall">DAX <b>×9.4</b></span><span class="chip" title="in 50% of this cluster vs 6% overall">Excel <b>×8.2</b></span><span class="chip" title="in 17% of this cluster vs 2% overall">Microsoft Fabric <b>×8.1</b></span><span class="chip" title="in 87% of this cluster vs 11% overall">Power BI <b>×7.6</b></span><span class="chip" title="in 13% of this cluster vs 2% overall">PowerPoint <b>×6.9</b></span></div>
+<div class="lab">Most common</div><div class="sm">Power BI, SQL, Excel, Tableau, Python</div>
+<div class="sm mut">Near a boundary: 8% · low fit: 5% · top lift 10</div></div><div class="card"><div class="ch"><span class="nm">Deep learning & C++</span><span class="n">566 · 9.2%</span></div>
+<div class="bar"><i style="width:37%"></i></div>
+<div class="lab">Most distinctive skills (lift vs all postings)</div><div><span class="chip" title="in 14% of this cluster vs 1% overall">OpenCV <b>×10.6</b></span><span class="chip" title="in 71% of this cluster vs 7% overall">PyTorch <b>×10.2</b></span><span class="chip" title="in 10% of this cluster vs 1% overall">TensorRT <b>×10.1</b></span><span class="chip" title="in 51% of this cluster vs 5% overall">TensorFlow <b>×10.1</b></span><span class="chip" title="in 13% of this cluster vs 1% overall">CUDA <b>×9.4</b></span><span class="chip" title="in 19% of this cluster vs 2% overall">Scikit-learn <b>×9.2</b></span></div>
+<div class="lab">Most common</div><div class="sm">Python, PyTorch, C++, TensorFlow, AWS</div>
+<div class="sm mut">Near a boundary: 8% · low fit: 5% · top lift 10.6</div></div><div class="card"><div class="ch"><span class="nm">Front-end web</span><span class="n">469 · 7.6%</span></div>
+<div class="bar"><i style="width:31%"></i></div>
+<div class="lab">Most distinctive skills (lift vs all postings)</div><div><span class="chip" title="in 14% of this cluster vs 1% overall">Redux <b>×12.2</b></span><span class="chip" title="in 13% of this cluster vs 1% overall">Next.js <b>×11.7</b></span><span class="chip" title="in 47% of this cluster vs 4% overall">CSS <b>×10.9</b></span><span class="chip" title="in 17% of this cluster vs 2% overall">Vue <b>×10.9</b></span><span class="chip" title="in 12% of this cluster vs 1% overall">Jest <b>×10.8</b></span><span class="chip" title="in 42% of this cluster vs 4% overall">HTML <b>×9.4</b></span></div>
+<div class="lab">Most common</div><div class="sm">React, TypeScript, JavaScript, CSS, HTML</div>
+<div class="sm mut">Near a boundary: 6% · low fit: 0% · top lift 12.2</div></div><div class="card"><div class="ch"><span class="nm">Windows / Active Directory admin</span><span class="n">408 · 6.7%</span></div>
+<div class="bar"><i style="width:27%"></i></div>
+<div class="lab">Most distinctive skills (lift vs all postings)</div><div><span class="chip" title="in 12% of this cluster vs 1% overall">Intune <b>×12.9</b></span><span class="chip" title="in 41% of this cluster vs 3% overall">Active Directory <b>×12.7</b></span><span class="chip" title="in 33% of this cluster vs 3% overall">Entra ID <b>×11.9</b></span><span class="chip" title="in 71% of this cluster vs 7% overall">Windows <b>×9.6</b></span><span class="chip" title="in 63% of this cluster vs 9% overall">PowerShell <b>×7.2</b></span><span class="chip" title="in 20% of this cluster vs 3% overall">VMware <b>×6.7</b></span></div>
+<div class="lab">Most common</div><div class="sm">Windows, PowerShell, Linux, Azure, Python</div>
+<div class="sm mut">Near a boundary: 11% · low fit: 1% · top lift 12.9</div></div><div class="card"><div class="ch"><span class="nm">Python / R statistics</span><span class="n">341 · 5.6%</span></div>
+<div class="bar"><i style="width:22%"></i></div>
+<div class="lab">Most distinctive skills (lift vs all postings)</div><div><span class="chip" title="in 65% of this cluster vs 5% overall">R <b>×13</b></span><span class="chip" title="in 16% of this cluster vs 1% overall">SAS <b>×12.3</b></span><span class="chip" title="in 30% of this cluster vs 8% overall">Tableau <b>×3.7</b></span><span class="chip" title="in 11% of this cluster vs 3% overall">Spark <b>×3.3</b></span><span class="chip" title="in 84% of this cluster vs 37% overall">SQL <b>×2.3</b></span><span class="chip" title="in 92% of this cluster vs 50% overall">Python <b>×1.9</b></span></div>
+<div class="lab">Most common</div><div class="sm">Python, SQL, R, Tableau, AWS</div>
+<div class="sm mut">Near a boundary: 10% · low fit: 12% · top lift 13</div></div><div class="card"><div class="ch"><span class="nm">dbt / Snowflake analytics</span><span class="n">321 · 5.2%</span></div>
+<div class="bar"><i style="width:21%"></i></div>
+<div class="lab">Most distinctive skills (lift vs all postings)</div><div><span class="chip" title="in 72% of this cluster vs 4% overall">dbt <b>×17.5</b></span><span class="chip" title="in 12% of this cluster vs 1% overall">Fivetran <b>×14.9</b></span><span class="chip" title="in 28% of this cluster vs 2% overall">Looker <b>×14.3</b></span><span class="chip" title="in 31% of this cluster vs 3% overall">Airflow <b>×11.2</b></span><span class="chip" title="in 64% of this cluster vs 6% overall">Snowflake <b>×11</b></span><span class="chip" title="in 23% of this cluster vs 2% overall">BigQuery <b>×11</b></span></div>
+<div class="lab">Most common</div><div class="sm">SQL, dbt, Snowflake, Python, Airflow</div>
+<div class="sm mut">Near a boundary: 10% · low fit: 1% · top lift 17.5</div></div><div class="card"><div class="ch"><span class="nm">Multi-cloud (AWS, Azure, GCP)</span><span class="n">296 · 4.8%</span></div>
+<div class="bar"><i style="width:19%"></i></div>
+<div class="lab">Most distinctive skills (lift vs all postings)</div><div><span class="chip" title="in 58% of this cluster vs 9% overall">GCP <b>×6.2</b></span><span class="chip" title="in 83% of this cluster vs 24% overall">Azure <b>×3.4</b></span><span class="chip" title="in 93% of this cluster vs 34% overall">AWS <b>×2.7</b></span><span class="chip" title="in 13% of this cluster vs 7% overall">Databricks <b>×1.8</b></span><span class="chip" title="in 11% of this cluster vs 8% overall">Golang <b>×1.5</b></span><span class="chip" title="in 28% of this cluster vs 20% overall">Kubernetes <b>×1.4</b></span></div>
+<div class="lab">Most common</div><div class="sm">AWS, Azure, GCP, Python, Kubernetes</div>
+<div class="sm mut">Near a boundary: 17% · low fit: 6% · top lift 6.2</div></div><div class="card"><div class="ch"><span class="nm">Test automation</span><span class="n">295 · 4.8%</span></div>
+<div class="bar"><i style="width:19%"></i></div>
+<div class="lab">Most distinctive skills (lift vs all postings)</div><div><span class="chip" title="in 79% of this cluster vs 4% overall">Selenium <b>×19.4</b></span><span class="chip" title="in 16% of this cluster vs 1% overall">TestNG <b>×18.8</b></span><span class="chip" title="in 21% of this cluster vs 1% overall">Cucumber <b>×18.4</b></span><span class="chip" title="in 23% of this cluster vs 1% overall">JMeter <b>×17.9</b></span><span class="chip" title="in 13% of this cluster vs 1% overall">Appium <b>×17.5</b></span><span class="chip" title="in 35% of this cluster vs 2% overall">Postman <b>×17.2</b></span></div>
+<div class="lab">Most common</div><div class="sm">Selenium, Playwright, Java, Python, SQL</div>
+<div class="sm mut">Near a boundary: 5% · low fit: 0% · top lift 19.4</div></div><div class="card"><div class="ch"><span class="nm">Cisco networking</span><span class="n">240 · 3.9%</span></div>
+<div class="bar"><i style="width:16%"></i></div>
+<div class="lab">Most distinctive skills (lift vs all postings)</div><div><span class="chip" title="in 99% of this cluster vs 5% overall">Cisco <b>×20.5</b></span><span class="chip" title="in 13% of this cluster vs 1% overall">Wireshark <b>×17</b></span><span class="chip" title="in 18% of this cluster vs 1% overall">Fortinet <b>×17</b></span><span class="chip" title="in 40% of this cluster vs 2% overall">Palo Alto <b>×16.9</b></span><span class="chip" title="in 12% of this cluster vs 1% overall">SolarWinds <b>×15.3</b></span><span class="chip" title="in 13% of this cluster vs 3% overall">VMware <b>×4.4</b></span></div>
+<div class="lab">Most common</div><div class="sm">Cisco, Palo Alto, Azure, Python, AWS</div>
+<div class="sm mut">Near a boundary: 5% · low fit: 0% · top lift 20.5</div></div><div class="card"><div class="ch"><span class="nm">Salesforce</span><span class="n">177 · 2.9%</span></div>
+<div class="bar"><i style="width:12%"></i></div>
+<div class="lab">Most distinctive skills (lift vs all postings)</div><div><span class="chip" title="in 56% of this cluster vs 2% overall">LWC <b>×34.7</b></span><span class="chip" title="in 36% of this cluster vs 1% overall">Visualforce <b>×34.1</b></span><span class="chip" title="in 93% of this cluster vs 3% overall">Apex <b>×34</b></span><span class="chip" title="in 46% of this cluster vs 1% overall">SOQL <b>×33.8</b></span><span class="chip" title="in 17% of this cluster vs 1% overall">Copado <b>×33.5</b></span><span class="chip" title="in 11% of this cluster vs 0% overall">Gearset <b>×32.9</b></span></div>
+<div class="lab">Most common</div><div class="sm">Salesforce, Apex, LWC, SOQL, Git</div>
+<div class="sm mut">Near a boundary: 0% · low fit: 0% · top lift 34.7</div></div></div>
+
+<h2>4. The two views agree on the clear specialties and disagree elsewhere</h2>
+<p>Cluster numbers differ between views, so this compares overlap. Rows below show the share of each four-category cluster that lands in its single best-matching six-category cluster.</p>
+<div id="match"></div>
+<p class="sm mut">Salesforce, test automation, Cisco networking, the dbt/Snowflake group and deep learning are mostly reproduced by six categories. The catch-all (31% in its best match), multi-cloud (28%) and Windows admin (42%) clusters are scattered across several six-category clusters. Extra categories mainly add detail to broad groups, so the six-category view is not simply "more of the same."</p>
+
+<h2>5. Where the edges blur</h2>
+<p>The boundary file lists the 10% of postings (614 per view) nearly equidistant from two clusters. Which pairs of clusters share the most such postings shows which skill neighbourhoods overlap.</p>
+<div class="two">
+<div><div class="lab">Six categories</div><div id="bsix"></div></div>
+<div><div class="lab">Four categories</div><div id="bfour"></div></div>
+</div>
+<p class="sm mut">In the six-category view the blur is between related roles: backend ↔ cloud platform, BI ↔ data engineering, backend ↔ ML, backend ↔ front-end. In the four-category view the catch-all is the neighbour of nearly everything, which is what a residual cluster does.</p>
+
+<h2>6. Low-fit postings are different things in each view</h2>
+<p>The low-fit file holds the 5% of postings farthest from their cluster centre (307 per view). They are low-fit for opposite reasons.</p>
+<div class="stats">
+<div class="stat"><b>3.3</b><span>average extracted skills per four-category low-fit posting (26% have exactly 2)</span></div>
+<div class="stat"><b>11.7</b><span>average extracted skills per six-category low-fit posting (none under 3)</span></div>
+</div>
+<p><b>Four categories:</b> mostly very short skill lists. Many SAP postings list only "SAP" and "S-4HANA"; the four-category vocabulary has no SAP cluster, so they sit in the catch-all (161 of 307 low-fit postings are in it). <b>Six categories:</b> long, mixed lists, such as ML plus Kubernetes plus data skills, that belong to no single neighbourhood; they concentrate in the ML (87), general software (74) and cloud (63) clusters. The first kind is a vocabulary gap, the second is genuine role overlap.</p>
+
+<h2>7. Hierarchical Jaccard clustering on a 320-posting sample</h2>
+<p>With four categories, 312 of 320 sampled postings join one giant cluster at k=5 and still 307 at k=12. With six categories it splits better (k=15 gives clusters of 77, 65 and 56 plus a tail of small ones), but silhouette stays at 0.04 to 0.08. Average linkage on Jaccard distance chains through generic shared skills. Its small clusters still match K-means: SAP, Salesforce, networking, security and ML reappear with the same signature skills. Treat it as a cross-check of those small groups, not as a competing partition.</p>
+
+<h2>Research questions this supports</h2>
+<ol>
+<li><b>Which skill neighbourhoods are stable?</b> Re-run K-means with many seeds and bootstrap resamples and report which postings always cluster together. Salesforce, SAP, test automation and network clusters should survive; the general-software cluster probably will not.</li>
+<li><b>Does adding categories reveal new job types or only detail?</b> Compare the four- and six-category partitions on the same postings, as in section 4, and test which added categories (for example AI, soft or process skills) drive each split.</li>
+<li><b>Which skills do neighbouring clusters share?</b> Use boundary postings to measure the skills shared by backend/cloud, BI/data engineering and backend/ML, which answers where requirements overlap and where they differ.</li>
+<li><b>What does the generic core look like?</b> Python, AWS, SQL, Git, CI-CD and Agile have lift near or below 1 almost everywhere. Quantify how much of a typical posting is this shared core, and re-cluster without it.</li>
+<li><b>Is the general-software cluster several roles?</b> Re-cluster only its 840 postings at k=3 to 6 and read the skill profiles for mobile, backend, JVM and distributed-systems groups.</li>
+</ol>
+
+<h2>Limits</h2>
+<p class="sm mut">One dataset of 6,135 de-duplicated description groups; one snapshot in time; clustering on TF-IDF + SVD (30 dimensions, 40% to 47% of variance) so some skill structure is discarded; three random starts only; k values tried are 5, 8, 10, 12 and 15. Cluster names here are my reading of the skill lists, not validated labels. Silhouette was computed on a sample. Boundary and low-fit sets are fixed percentages (10% and 5%) by construction, so their sizes say nothing; what matters is which clusters they fall in.</p>
+</div>
+<script>
+const K=[5,8,10,12,15],S={four:[.1159,.1292,.1184,.1683,.1592],six:[.1388,.1631,.1625,.2087,.1789]},T={four:[.647,.4758,.4284,.5286,.6144],six:[.7046,.5798,.6626,.732,.5518]};
+function bar(v,max,cls){return `<div class="m ${cls||''}"><i style="width:${v/max*100}%;min-width:2px"></i><span>${v.toFixed(2)}</span></div>`}
+function grid(el,head,rows){document.getElementById(el).innerHTML=head+rows}
+let h=`<div class="row"><span></span><span class="h">Four categories</span><span class="h">Six categories</span></div>`;
+K.forEach((k,i)=>{h+=`<div class="row"><b>k = ${k}</b><div>${bar(S.four[i],.25)}${bar(T.four[i],.8,'b')}</div><div>${bar(S.six[i],.25)}${bar(T.six[i],.8,'b')}</div></div>`});
+document.getElementById('ksel').innerHTML=h;
+const M=[['Salesforce',.98,'Salesforce'],['Test automation',.97,'Test automation'],['Cisco networking',.91,'Network infrastructure'],['dbt / Snowflake analytics',.86,'Data engineering & modelling'],['Deep learning & C++',.86,'ML / AI engineering'],['Front-end web',.80,'Front-end web'],['Kubernetes / DevOps',.80,'Cloud / DevOps platform'],['Power BI / SQL reporting',.74,'Data analysis & BI'],['Python / R statistics',.55,'Data analysis & BI'],['Windows / AD admin',.42,'Security operations'],['Generic SQL / Python catch-all',.31,'General software (mixed)'],['Multi-cloud (AWS, Azure, GCP)',.28,'Cloud / DevOps platform']];
+let m=`<div class="row"><span class="h">Four-category cluster</span><span class="h">Share in best six-category match</span><span class="h">Best match</span></div>`;
+M.forEach(r=>{m+=`<div class="row"><span>${r[0]}</span><div class="m"><i style="width:${r[1]*100}%"></i><span>${Math.round(r[1]*100)}%</span></div><span class="sm mut">${r[2]}</span></div>`});
+document.getElementById('match').innerHTML=m;
+function pairs(el,a,max){document.getElementById(el).innerHTML=a.map(r=>`<div class="row" style="grid-template-columns:1fr 1fr"><span class="sm">${r[0]}</span><div class="m b"><i style="width:${r[1]/max*100}%"></i><span>${r[1]}</span></div></div>`).join('')}
+pairs('bsix',[['General software ↔ Cloud / DevOps',134],['BI ↔ Data engineering',95],['General software ↔ ML / AI',71],['General software ↔ Front-end',64],['BI ↔ General software',31],['Data engineering ↔ Database admin',30]],134);
+pairs('bfour',[['Kubernetes ↔ Catch-all',116],['Deep learning ↔ Catch-all',52],['Front-end ↔ Catch-all',47],['Windows admin ↔ Catch-all',42],['Kubernetes ↔ Multi-cloud',38],['Power BI ↔ Catch-all',38],['Multi-cloud ↔ Catch-all',38],['Windows admin ↔ Kubernetes',31]],134);
+</script>
+
+</body></html>

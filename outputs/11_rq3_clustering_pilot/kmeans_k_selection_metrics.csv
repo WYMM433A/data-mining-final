@@ -1,0 +1,11 @@
+category_view,algorithm,k,description_groups,skill_columns,svd_dimensions,approx_explained_variance,best_run_inertia,sampled_silhouette_euclidean_svd,mean_pairwise_run_ARI_stability,family_purity_after_clustering,family_NMI_after_clustering,cluster_sizes
+four_categories,TF-IDF + randomized SVD + K-means,5,6135,273,30,0.4849,1987.966,0.1156,0.3648,0.5252,0.3749,646;1052;2400;657;1380
+four_categories,TF-IDF + randomized SVD + K-means,8,6135,273,30,0.4849,1769.391,0.1344,0.4835,0.5892,0.4169,505;1147;629;1980;245;314;491;824
+four_categories,TF-IDF + randomized SVD + K-means,10,6135,273,30,0.4849,1666.395,0.1375,0.4848,0.6132,0.4353,241;1021;660;455;331;419;579;1395;305;729
+four_categories,TF-IDF + randomized SVD + K-means,12,6135,273,30,0.4849,1539.683,0.1675,0.5763,0.6564,0.4643,554;466;442;1292;301;309;184;180;568;361;1179;299
+four_categories,TF-IDF + randomized SVD + K-means,15,6135,273,30,0.4849,1404.007,0.1734,0.4865,0.6934,0.4717,284;461;314;241;434;180;107;1096;351;213;968;269;369;497;351
+six_categories,TF-IDF + randomized SVD + K-means,5,6135,391,30,0.4063,1555.992,0.1356,0.4765,0.6275,0.5993,1520;840;1836;560;1379
+six_categories,TF-IDF + randomized SVD + K-means,8,6135,391,30,0.4063,1315.976,0.1654,0.7767,0.7374,0.6109,1213;1477;385;745;487;647;845;336
+six_categories,TF-IDF + randomized SVD + K-means,10,6135,391,30,0.4063,1217.732,0.1693,0.5683,0.733,0.5932,335;281;643;469;301;387;1078;730;603;1308
+six_categories,TF-IDF + randomized SVD + K-means,12,6135,391,30,0.4063,1126.308,0.1938,0.7324,0.8117,0.6505,463;257;358;550;633;774;697;329;378;383;630;683
+six_categories,TF-IDF + randomized SVD + K-means,15,6135,391,30,0.4063,1011.694,0.1935,0.6944,0.7932,0.6127,344;378;307;305;762;513;644;163;604;588;83;326;392;545;181

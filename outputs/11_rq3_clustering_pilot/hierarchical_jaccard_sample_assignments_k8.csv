@@ -1,0 +1,641 @@
+category_view,algorithm,description_group_id,search_keywords,job_id,job_family_for_interpretation,title_for_interpretation,cluster_k8
+four_categories,Jaccard average linkage (stratified sample),3281,Security Engineeer,4486538165,cyber_network,"Engineer, Cybersecurity",0
+four_categories,Jaccard average linkage (stratified sample),4139,Cybersecurity Analyst,4483717158,cyber_network,Senior Security Operations Analyst III,1
+four_categories,Jaccard average linkage (stratified sample),4539,Information Security Analyst,4480520038,cyber_network,Senior Information Security Analyst,2
+four_categories,Jaccard average linkage (stratified sample),5231,Back End Developer,4488812512,software,"Sr. Software Engineer, Robotaxi & Optimus",3
+four_categories,Jaccard average linkage (stratified sample),5355,Cybersecurity Analyst; Information Security Analyst,4485791054,cyber_network,Senior IT Security Analyst,4
+four_categories,Jaccard average linkage (stratified sample),2,Business Intelligence Analyst; Data Analyst; Reporting Analyst,4474996157,data_bi,Data Analyst,5
+four_categories,Jaccard average linkage (stratified sample),7,Site Reliability Engineer,4483839774,cloud_devops,"Member of Technical Staff (Site Reliability Engineer, Cloud Infrastructure)",5
+four_categories,Jaccard average linkage (stratified sample),25,ERP Consultant; SAP Consultant,4488414871,enterprise_it,SAP FI Functional Consultant,5
+four_categories,Jaccard average linkage (stratified sample),39,Site Reliability Engineer,4491379558,cloud_devops,Oracle Senior Site Reliability Engineer - Sovereign Cloud,5
+four_categories,Jaccard average linkage (stratified sample),42,Cybersecurity Analyst; Information Security Analyst,4453627300,cyber_network,Defense Cyber Analyst,5
+four_categories,Jaccard average linkage (stratified sample),52,Database+Administrator,4489811771,database_data,Database Administrator with Security Clearance,5
+four_categories,Jaccard average linkage (stratified sample),64,Cybersecurity Analyst; Information Security Analyst,4491438915,cyber_network,Cyber Security Analyst,5
+four_categories,Jaccard average linkage (stratified sample),81,Business Intelligence Analyst,4486657230,data_bi,Business Intelligence Analyst,5
+four_categories,Jaccard average linkage (stratified sample),86,Infrastructure Engineer,4481608448,cloud_devops,Senior IT Cloud and Infrastructure Engineer,5
+four_categories,Jaccard average linkage (stratified sample),125,Data Analyst,4492208102,data_bi,Data Analyst,5
+four_categories,Jaccard average linkage (stratified sample),166,Mobile App Developer,4450871498,software,Senior Engineer,5
+four_categories,Jaccard average linkage (stratified sample),172,Cybersecurity Analyst; Information Security Analyst,4456582141,cyber_network,(USA) Senior Intrusion Analyst,5
+four_categories,Jaccard average linkage (stratified sample),201,Quality Assurance Engineer; Software Test Engineer,4450358077,qa_testing,QA Engineer,5
+four_categories,Jaccard average linkage (stratified sample),207,Platform Engineer,4376964529,cloud_devops,Platform Engineer (Hybrid) - 27029,5
+four_categories,Jaccard average linkage (stratified sample),254,Computer Vision Engineer,4486082824,ai_ml,Staff / Principal Perception Engineer - Physical AI & Autonomous Robotics,5
+four_categories,Jaccard average linkage (stratified sample),283,Database+Administrator,4490352484,database_data,Database Administrator (Postgres & SQL Server),5
+four_categories,Jaccard average linkage (stratified sample),291,Data Analyst,4434902127,data_bi,Data Analyst - eCommerce Analytics,5
+four_categories,Jaccard average linkage (stratified sample),351,Devops Engineer,4491759487,cloud_devops,"Tacoma, Washington - Sr DevOps Engineer (Active Secret Clearance)",5
+four_categories,Jaccard average linkage (stratified sample),366,ERP Consultant,4488710057,enterprise_it,"EPM/ERP Functional or Technical Senior Consultant - State, Local, and Higher Education",5
+four_categories,Jaccard average linkage (stratified sample),397,Mobile App Developer,4441563570,software,"(USA) Staff, Software Engineer",5
+four_categories,Jaccard average linkage (stratified sample),405,Platform Engineer,4453511585,software,"Senior Software Engineer, Federal Platform",5
+four_categories,Jaccard average linkage (stratified sample),425,Site Reliability Engineer,4486520332,cloud_devops,Cloud Site Reliability Engineer - DCS Cloud,5
+four_categories,Jaccard average linkage (stratified sample),430,Computer Vision Engineer,4433800940,ai_ml,Algorithm Engineer,5
+four_categories,Jaccard average linkage (stratified sample),440,Site Reliability Engineer,4491096461,ai_ml,"Site Reliability Engineer, Applied Machine Learning - USDS",5
+four_categories,Jaccard average linkage (stratified sample),462,Network Engineer,4426691070,cyber_network,Network Engineer III,5
+four_categories,Jaccard average linkage (stratified sample),477,Sales Force Developer,4471759189,enterprise_it,Salesforce Administrator,5
+four_categories,Jaccard average linkage (stratified sample),478,Quality Assurance Automation Engineer,4479748039,qa_testing,Quality Automation Engineer 2,5
+four_categories,Jaccard average linkage (stratified sample),491,Data Analyst,4488068135,data_bi,NC3 Data Analyst,5
+four_categories,Jaccard average linkage (stratified sample),508,Database+Administrator,4480171106,database_data,Oracle Applications DBA Senior Consultant,5
+four_categories,Jaccard average linkage (stratified sample),530,Quality Assurance Engineer,4477607239,qa_testing,Quality Assurance Engineer - J0051839,5
+four_categories,Jaccard average linkage (stratified sample),545,Full Stack Developer; Software Engineer,4455945487,software,"Full Stack Software Engineer, Operations Software (Starlink)",5
+four_categories,Jaccard average linkage (stratified sample),550,Data Scientist,4488958789,ai_ml,Data Scientist Sr - E3,5
+four_categories,Jaccard average linkage (stratified sample),570,Quality Assurance Automation Engineer; Software Test Engineer,4482230256,qa_testing,Automation Engineer - QA Test Automation,5
+four_categories,Jaccard average linkage (stratified sample),573,Data Analyst; Reporting Analyst,4485905368,data_bi,Data Analyst,5
+four_categories,Jaccard average linkage (stratified sample),578,Site Reliability Engineer,4493200744,cloud_devops,Principal Production Engineer,5
+four_categories,Jaccard average linkage (stratified sample),597,Quality Assurance Automation Engineer; Software Test Engineer,4419495076,qa_testing,Automation Test Engineer,5
+four_categories,Jaccard average linkage (stratified sample),636,Security Engineeer,4483585150,cyber_network,Senior Software Engineer (Security Team),5
+four_categories,Jaccard average linkage (stratified sample),659,Network Engineer,4479849640,cyber_network,Senior Network Engineer,5
+four_categories,Jaccard average linkage (stratified sample),728,Business Intelligence Analyst; Reporting Analyst,4474660810,data_bi,Business Intelligence Analyst II,5
+four_categories,Jaccard average linkage (stratified sample),741,Business Intelligence Developer,4486836952,database_data,PowerBI Database Engineer,5
+four_categories,Jaccard average linkage (stratified sample),743,Frontend Developer,4486401351,software,React Developer,5
+four_categories,Jaccard average linkage (stratified sample),804,Data Engineer,4488620251,database_data,Data Engineer,5
+four_categories,Jaccard average linkage (stratified sample),832,Business Intelligence Developer,4481383229,data_bi,Senior Power BI Developer,5
+four_categories,Jaccard average linkage (stratified sample),837,Sales Force Developer,4489909483,enterprise_it,"Salesforce Developer, Project-Consultant, Technical Transformation",5
+four_categories,Jaccard average linkage (stratified sample),868,Sales Force Developer,4470330670,enterprise_it,Salesforce Developer with python,5
+four_categories,Jaccard average linkage (stratified sample),891,Analytics Engineers,4487841582,data_bi,Analytics Engineer,5
+four_categories,Jaccard average linkage (stratified sample),906,Business Intelligence Analyst; Reporting Analyst,4491766399,data_bi,Data Analyst - Optum Insight - Remote,5
+four_categories,Jaccard average linkage (stratified sample),967,Analytics Engineers,4460431108,data_bi,Analytics Engineer 5 - Cloud Games Infrastructure Data Products,5
+four_categories,Jaccard average linkage (stratified sample),978,Analytics Engineers,4484122685,data_bi,Analytics Engineer,5
+four_categories,Jaccard average linkage (stratified sample),987,Sales Force Developer,4484848028,enterprise_it,"Salesforce Developer/Administrator, Graduate & Executive Education Programs",5
+four_categories,Jaccard average linkage (stratified sample),992,Site Reliability Engineer,4421255571,cloud_devops,Staff Software Engineer - Reliability (US Citizen OR Green Card Only),5
+four_categories,Jaccard average linkage (stratified sample),1020,Data Engineer,4482757390,database_data,Data Engineer III - Data Operations & Infrastructure,5
+four_categories,Jaccard average linkage (stratified sample),1021,Quality Assurance Automation Engineer,4481765699,qa_testing,Senior SDET,5
+four_categories,Jaccard average linkage (stratified sample),1033,Network Engineer,4479796882,cyber_network,Sr. Network Engineer,5
+four_categories,Jaccard average linkage (stratified sample),1044,Cybersecurity Analyst; Information Security Analyst,4490929882,cyber_network,IT Security Analyst,5
+four_categories,Jaccard average linkage (stratified sample),1070,Data Architect,4469904886,database_data,Solutions Architect - Data Engineering,5
+four_categories,Jaccard average linkage (stratified sample),1076,Mobile App Developer,4447908313,software,Software Engineer/Mobile Engineer Graduate (Ads Core Demonstration) - 2027 Start,5
+four_categories,Jaccard average linkage (stratified sample),1079,Security Engineeer,4492020899,cyber_network,Senior Cyber Security Engineer,5
+four_categories,Jaccard average linkage (stratified sample),1083,Quality Assurance Engineer; Software Test Engineer,4489001528,qa_testing,Software Quality Assurance Senior Test Engineer,5
+four_categories,Jaccard average linkage (stratified sample),1096,Computer Vision Engineer,4488493635,ai_ml,C++ Engineer (Computer Vision/Embedded Systems),5
+four_categories,Jaccard average linkage (stratified sample),1103,Mobile App Developer,4477736092,software,"Senior iOS Engineer, Crypto Perpetuals",5
+four_categories,Jaccard average linkage (stratified sample),1104,Computer Vision Engineer,4468170083,ai_ml,Deep Learning Data Scientist II,5
+four_categories,Jaccard average linkage (stratified sample),1137,Data Scientist,4493253812,ai_ml,Data Scientist,5
+four_categories,Jaccard average linkage (stratified sample),1148,Cybersecurity Analyst; Information Security Analyst,4424433928,cyber_network,Senior CND Analyst,5
+four_categories,Jaccard average linkage (stratified sample),1177,Quality Assurance Automation Engineer; Quality Assurance Engineer; Software Test Engineer,4491576620,qa_testing,Sr QA Automation Eng-Mobile,5
+four_categories,Jaccard average linkage (stratified sample),1214,Quality Assurance Automation Engineer; Software Test Engineer,4479861169,qa_testing,Test Engineering Senior Associate,5
+four_categories,Jaccard average linkage (stratified sample),1250,SAP Consultant,4472654094,enterprise_it,SAP FICO Consultant,5
+four_categories,Jaccard average linkage (stratified sample),1314,Security Engineeer,4446865245,cyber_network,Cybersecurity Engineer II (application security),5
+four_categories,Jaccard average linkage (stratified sample),1330,Data Architect,4473940814,database_data,Data Architect - Investment Data & Analytics,5
+four_categories,Jaccard average linkage (stratified sample),1378,Business Intelligence Developer,4488960200,data_bi,BI Developer,5
+four_categories,Jaccard average linkage (stratified sample),1398,Network Engineer,4472776114,cyber_network,Network Transport Engineer,5
+four_categories,Jaccard average linkage (stratified sample),1439,Sales Force Developer,4482182767,enterprise_it,Lead Salesforce Developer,5
+four_categories,Jaccard average linkage (stratified sample),1440,Back End Developer,4456302204,software,Staff Full Stack Software Engineer (Backend) - Time Products,5
+four_categories,Jaccard average linkage (stratified sample),1494,Business Intelligence Analyst,4490711817,data_bi,"Senior Analyst, Business Intelligence & Analytics, Omni",5
+four_categories,Jaccard average linkage (stratified sample),1529,Full Stack Developer,4455049623,software,Senior Full Stack Software Engineer,5
+four_categories,Jaccard average linkage (stratified sample),1547,Database+Administrator,4489982156,database_data,Senior Oracle Database Administrator,5
+four_categories,Jaccard average linkage (stratified sample),1582,Database Developer; Database+Administrator,4484790742,database_data,Senior PostgreSQL Database Engineer - Top Secret,5
+four_categories,Jaccard average linkage (stratified sample),1603,Database Developer,4462548379,database_data,SQL Server Developer,5
+four_categories,Jaccard average linkage (stratified sample),1604,Devops Engineer,4488254120,cloud_devops,Lunar DevOps Engineer - Level III,5
+four_categories,Jaccard average linkage (stratified sample),1662,Data Architect,4477059924,database_data,Data Architect III,5
+four_categories,Jaccard average linkage (stratified sample),1694,Data Architect,4487084077,database_data,Enterprise Data Architect,5
+four_categories,Jaccard average linkage (stratified sample),1702,Analytics Engineers,4489840682,database_data,AI & Data Engineer - Hospital Patient Monitoring,5
+four_categories,Jaccard average linkage (stratified sample),1712,Full Stack Developer,4468161569,software,Entry Level Full Stack Developer- $65K-$116K + 15% 401k,5
+four_categories,Jaccard average linkage (stratified sample),1875,Sales Force Developer,4489948614,enterprise_it,Salesfore Developer _Local to Houston Tx,5
+four_categories,Jaccard average linkage (stratified sample),1877,Data Scientist,4405258843,ai_ml,"Staff Data Scientist, Ecosystem Health",5
+four_categories,Jaccard average linkage (stratified sample),1911,Analytics Engineers,4482144377,data_bi,"Analytics Engineer II (Microsoft Fabric, Epic Cogito, Power BI)",5
+four_categories,Jaccard average linkage (stratified sample),1928,Full Stack Developer,4488959800,software,Full Stack Engineer Sr Stf - E5,5
+four_categories,Jaccard average linkage (stratified sample),1929,Back End Developer,4486464095,software,Software Engineer - Backend,5
+four_categories,Jaccard average linkage (stratified sample),1943,Computer Vision Engineer,4459031636,ai_ml,Senior Perception Engineer,5
+four_categories,Jaccard average linkage (stratified sample),1968,Database+Administrator,4477300617,database_data,Cloud DBA,5
+four_categories,Jaccard average linkage (stratified sample),2016,Cybersecurity Analyst; Information Security Analyst,4484810983,cyber_network,Cybersecurity Analyst,5
+four_categories,Jaccard average linkage (stratified sample),2033,Full Stack Developer,4402728408,software,Software Engineer (Full Stack Enterprise),5
+four_categories,Jaccard average linkage (stratified sample),2085,Quality Assurance Automation Engineer,4451400685,qa_testing,Senior Testing Engineer,5
+four_categories,Jaccard average linkage (stratified sample),2119,Devops Engineer,4436835817,cloud_devops,DevOps / Platform Engineer (Level II),5
+four_categories,Jaccard average linkage (stratified sample),2156,Full Stack Developer,4491855014,software,Full Stack Engineer,5
+four_categories,Jaccard average linkage (stratified sample),2171,Cloud Engineer; Infrastructure Engineer; Platform Engineer,4482002997,cloud_devops,Senior Cloud Engineer,5
+four_categories,Jaccard average linkage (stratified sample),2224,NLP Engineer,4489154247,ai_ml,"Applied AI Scientist, Small Language Model and AI Training",5
+four_categories,Jaccard average linkage (stratified sample),2226,Data Engineer,4490111009,database_data,Data Engineer-Data Integration,5
+four_categories,Jaccard average linkage (stratified sample),2229,Security Engineeer,4470679230,cyber_network,Security Engineer,5
+four_categories,Jaccard average linkage (stratified sample),2239,Database Developer; Database+Administrator,4481019517,database_data,Sr. Database Engineer,5
+four_categories,Jaccard average linkage (stratified sample),2250,Computer Vision Engineer,4487335106,ai_ml,Principal Software Algorithm Engineer - Digital Cytology AI,5
+four_categories,Jaccard average linkage (stratified sample),2254,Security Engineeer,4488967798,cyber_network,Cyber Systems Security Engineering Sr,5
+four_categories,Jaccard average linkage (stratified sample),2318,Quality Assurance Engineer; Software Test Engineer,4491175454,qa_testing,Software Quality Assurance Engineer - Cloud Web Platforms,5
+four_categories,Jaccard average linkage (stratified sample),2398,Computer Vision Engineer,4447326895,ai_ml,Senior Machine Learning Perception Engineer - Fallback Driving System,5
+four_categories,Jaccard average linkage (stratified sample),2407,Business Intelligence Analyst; Data Analyst; Reporting Analyst,4489783089,data_bi,Data Analyst,5
+four_categories,Jaccard average linkage (stratified sample),2441,Network Engineer,4466503896,cyber_network,Cisco Network Engineer,5
+four_categories,Jaccard average linkage (stratified sample),2482,Quality Assurance Engineer; Software Test Engineer,4492207861,qa_testing,R&D Test Engineer,5
+four_categories,Jaccard average linkage (stratified sample),2484,Analytics Engineers,4489886284,data_bi,Data and Analytics Engineer,5
+four_categories,Jaccard average linkage (stratified sample),2511,SAP Consultant,4402288886,enterprise_it,Sr. SAP QM Consultant,5
+four_categories,Jaccard average linkage (stratified sample),2515,Quality Assurance Automation Engineer; Software Test Engineer,4488653024,qa_testing,QA Automation Test Engineer,5
+four_categories,Jaccard average linkage (stratified sample),2538,Quality Assurance Automation Engineer; Quality Assurance Engineer; Software Test Engineer,4473915358,qa_testing,Senior Quality Assurance Engineer,5
+four_categories,Jaccard average linkage (stratified sample),2541,Data Architect,4483903227,database_data,Senior Snowflake Data Architect (MDM),5
+four_categories,Jaccard average linkage (stratified sample),2552,AI Engineer; Machine Learning Engineer,4491614995,ai_ml,A/AI Machine Learning Engineering Sr - E3,5
+four_categories,Jaccard average linkage (stratified sample),2585,Network Engineer,4484252233,cyber_network,Principal Network Engineer,5
+four_categories,Jaccard average linkage (stratified sample),2638,Security Engineeer,4486882925,cyber_network,Security Engineer (Senior/Lead) - MeshMesh,5
+four_categories,Jaccard average linkage (stratified sample),2665,Software Test Engineer,4474140704,qa_testing,QA Test Analyst,5
+four_categories,Jaccard average linkage (stratified sample),2668,Data Architect,4474517297,database_data,Senior Data Architect,5
+four_categories,Jaccard average linkage (stratified sample),2696,Computer Vision Engineer,4492785516,ai_ml,Vision Systems Engineer,5
+four_categories,Jaccard average linkage (stratified sample),2719,Quality Assurance Automation Engineer; Quality Assurance Engineer,4491887163,qa_testing,Lead_QA Engineer Selenium,5
+four_categories,Jaccard average linkage (stratified sample),2753,Sales Force Developer,4490203178,enterprise_it,Salesforce Developer,5
+four_categories,Jaccard average linkage (stratified sample),2760,Frontend Developer,4487582435,software,"Front End Engineer II, Amazon Connect - Contact Control Panel",5
+four_categories,Jaccard average linkage (stratified sample),2791,ERP Consultant; SAP Consultant,4490150388,enterprise_it,SAP S/4HANA PTP/MM Consultant (Public Cloud),5
+four_categories,Jaccard average linkage (stratified sample),2804,Sales Force Developer,4486271406,enterprise_it,Salesforce Application Developer,5
+four_categories,Jaccard average linkage (stratified sample),2818,Sales Force Developer,4476941500,enterprise_it,Salesforce AI Engineer,5
+four_categories,Jaccard average linkage (stratified sample),2823,Network Engineer,4467142046,cyber_network,Senior Network Engineer,5
+four_categories,Jaccard average linkage (stratified sample),2860,Data Scientist,4487791215,ai_ml,"Data Scientist, Mid",5
+four_categories,Jaccard average linkage (stratified sample),2881,Infrastructure Engineer,4487010219,cloud_devops,HPC Infrastructure Engineer - Classified Environment,5
+four_categories,Jaccard average linkage (stratified sample),2889,Quality Assurance Automation Engineer,4487071704,qa_testing,Senior Test Automation Engineer,5
+four_categories,Jaccard average linkage (stratified sample),2890,Mobile App Developer,4491071677,software,"Software Dev Engineer II, Prime Video Ads",5
+four_categories,Jaccard average linkage (stratified sample),2916,Quality Assurance Engineer; Software Test Engineer,4478178365,qa_testing,Sr. Software Quality Assurance Engineer,5
+four_categories,Jaccard average linkage (stratified sample),2930,NLP Engineer,4480503662,ai_ml,Generative AI Applications Engineer (Agents & RAG),5
+four_categories,Jaccard average linkage (stratified sample),2941,Quality Assurance Engineer,4467956191,qa_testing,Quality Assurance Engineer,5
+four_categories,Jaccard average linkage (stratified sample),2956,Data Analyst,4474359457,data_bi,"Data Analyst, Marketing (Hybrid)",5
+four_categories,Jaccard average linkage (stratified sample),2963,Site Reliability Engineer,4480716616,cloud_devops,Site Reliability Engineer,5
+four_categories,Jaccard average linkage (stratified sample),2982,Database+Administrator,4413493026,enterprise_it,Senior Oracle Cloud Database Administrator,5
+four_categories,Jaccard average linkage (stratified sample),2985,Analytics Engineers,4485785618,database_data,"Data Engineer, Product",5
+four_categories,Jaccard average linkage (stratified sample),2988,Back End Developer,4434077728,software,Software Engineer III- Back End,5
+four_categories,Jaccard average linkage (stratified sample),3036,Site Reliability Engineer,4484898667,cloud_devops,Cloud Site Reliability Engineer - DCS Cloud,5
+four_categories,Jaccard average linkage (stratified sample),3037,Computer Vision Engineer,4490893994,ai_ml,A/AI Machine Learning Engineering Sr - E3,5
+four_categories,Jaccard average linkage (stratified sample),3059,Software Engineer,4486844709,software,Full Stack Software Engineer III - Java/React/AWS,5
+four_categories,Jaccard average linkage (stratified sample),3069,Software Test Engineer,4485910436,qa_testing,Software QA Tester,5
+four_categories,Jaccard average linkage (stratified sample),3144,Database Developer,4446686650,database_data,TSQL Developer,5
+four_categories,Jaccard average linkage (stratified sample),3158,Back End Developer; Software Engineer,4474838389,software,Software Developer 3,5
+four_categories,Jaccard average linkage (stratified sample),3187,Data Engineer,4490793681,database_data,Software Data Engineer,5
+four_categories,Jaccard average linkage (stratified sample),3198,Infrastructure Engineer,4439426465,cloud_devops,Platform Infrastructure Engineer,5
+four_categories,Jaccard average linkage (stratified sample),3237,Platform Engineer,4393485989,cloud_devops,Platform Engineer (Hybrid) - 28016,5
+four_categories,Jaccard average linkage (stratified sample),3245,ERP Consultant,4475056014,enterprise_it,NetSuite Senior Consultant,5
+four_categories,Jaccard average linkage (stratified sample),3248,Security Engineeer,4489563984,cyber_network,Cyber Systems Security Engineering Sr - E3,5
+four_categories,Jaccard average linkage (stratified sample),3264,AI Engineer,4397276661,ai_ml,Machine Learning Engineer - College Graduate,5
+four_categories,Jaccard average linkage (stratified sample),3274,Data Engineer,4491093218,database_data,Data Engineer - Data & AI Solution,5
+four_categories,Jaccard average linkage (stratified sample),3292,Quality Assurance Engineer; Software Test Engineer,4487074507,qa_testing,QA Engineer,5
+four_categories,Jaccard average linkage (stratified sample),3294,Business Intelligence Analyst,4483925600,data_bi,Senior Data Analytics Engineer,5
+four_categories,Jaccard average linkage (stratified sample),3297,Cloud Engineer; Infrastructure Engineer,4492415494,cloud_devops,Cloud Engineer,5
+four_categories,Jaccard average linkage (stratified sample),3325,Full Stack Developer,4487557007,software,"Senior Software Engineer, Full Stack",5
+four_categories,Jaccard average linkage (stratified sample),3333,Computer Vision Engineer,4483874778,ai_ml,Computer Vision Scientist,5
+four_categories,Jaccard average linkage (stratified sample),3341,Analytics Engineers,4484749796,data_bi,"Senior Analytics Engineer, Topps Digital",5
+four_categories,Jaccard average linkage (stratified sample),3344,Computer Vision Engineer,4486799015,ai_ml,"Applied AI Engineer, Computer Vision & Data Science",5
+four_categories,Jaccard average linkage (stratified sample),3369,Reporting Analyst,4483909330,data_bi,Reporting Analyst - North America Customer Development,5
+four_categories,Jaccard average linkage (stratified sample),3407,Data Architect,4489662457,database_data,Data Architect,5
+four_categories,Jaccard average linkage (stratified sample),3431,Analytics Engineers,4486431305,cyber_network,"Business Intelligence Engineer, Vulnerability Management and Remediation",5
+four_categories,Jaccard average linkage (stratified sample),3439,Analytics Engineers,4473576095,database_data,"Data Engineer, Studios Analytics",5
+four_categories,Jaccard average linkage (stratified sample),3446,NLP Engineer,4481695021,ai_ml,AI Engineer,5
+four_categories,Jaccard average linkage (stratified sample),3448,Frontend Developer,4425851475,software,"Senior Software Engineer, Frontend",5
+four_categories,Jaccard average linkage (stratified sample),3466,Quality Assurance Engineer; Software Test Engineer,4455797482,qa_testing,Quality Assurance Engineer II - AMZ27490.1,5
+four_categories,Jaccard average linkage (stratified sample),3494,Software Engineer,4455904267,database_data,"Software Development Engineer, AWS IAM Distributed Database System",5
+four_categories,Jaccard average linkage (stratified sample),3546,Sales Force Developer,4483829166,enterprise_it,Salesforce Developer,5
+four_categories,Jaccard average linkage (stratified sample),3547,Cloud Engineer; Infrastructure Engineer,4487791170,cloud_devops,AWS CloudOps Engineer,5
+four_categories,Jaccard average linkage (stratified sample),3549,Sales Force Developer,4488143798,enterprise_it,"Salesforce Developer & Administrator, Ads Services",5
+four_categories,Jaccard average linkage (stratified sample),3553,Database Developer,4490572730,database_data,Senior Database Engineer,5
+four_categories,Jaccard average linkage (stratified sample),3557,Quality Assurance Engineer,4441000854,qa_testing,Software Quality Assurance Engineer II,5
+four_categories,Jaccard average linkage (stratified sample),3563,Analytics Engineers,4484012014,database_data,Data Engineer,5
+four_categories,Jaccard average linkage (stratified sample),3568,Sales Force Developer,4488583447,enterprise_it,Principal SalesForce Developer,5
+four_categories,Jaccard average linkage (stratified sample),3569,Frontend Developer,4474620326,software,Staff Software Engineer - Frontend,5
+four_categories,Jaccard average linkage (stratified sample),3580,Quality Assurance Automation Engineer,4491004475,qa_testing,Software Development Engineer in Test (SDET),5
+four_categories,Jaccard average linkage (stratified sample),3603,Reporting Analyst,4483305128,data_bi,"Analyst, Medical Economics & Analytics",5
+four_categories,Jaccard average linkage (stratified sample),3613,Software Engineer,4455915521,software,"Software Development Engineer II, AWS WorkSpaces",5
+four_categories,Jaccard average linkage (stratified sample),3633,Cloud Engineer,4389786084,cloud_devops,Cloud Engineer / IS Systems Engineering,5
+four_categories,Jaccard average linkage (stratified sample),3669,Computer Vision Engineer,4478589674,ai_ml,Senior Perception Engineer,5
+four_categories,Jaccard average linkage (stratified sample),3670,Data Architect,4478551355,database_data,Lead Data Architect WS,5
+four_categories,Jaccard average linkage (stratified sample),3721,Quality Assurance Engineer; Software Test Engineer,4486085591,qa_testing,Software Quality Assurance Engineer,5
+four_categories,Jaccard average linkage (stratified sample),3754,Business Intelligence Analyst; Data Analyst,4491216989,data_bi,"Analyst, Business Intelligence - Stores",5
+four_categories,Jaccard average linkage (stratified sample),3757,ERP Consultant; SAP Consultant,4471615405,enterprise_it,Sr. SAP FICO Consultant,5
+four_categories,Jaccard average linkage (stratified sample),3763,Sales Force Developer,4471744774,enterprise_it,Senior Salesforce Engineer (Remote),5
+four_categories,Jaccard average linkage (stratified sample),3864,Mobile App Developer,4491559502,software,iOS Developer,5
+four_categories,Jaccard average linkage (stratified sample),3870,Software Engineer,4491031878,software,Software Engineer III - Java/AWS/Kafka,5
+four_categories,Jaccard average linkage (stratified sample),3890,Data Architect,4486059618,database_data,"Director, Supply Chain Lead Data Architect",5
+four_categories,Jaccard average linkage (stratified sample),3898,Sales Force Developer,4489900224,enterprise_it,"Senior Salesforce Engineer, Quote-to-Cash",5
+four_categories,Jaccard average linkage (stratified sample),3914,Computer Vision Engineer,4483590734,ai_ml,ML/CV Engineer,5
+four_categories,Jaccard average linkage (stratified sample),3924,Full Stack Developer; Software Engineer,4320236263,software,Software Engineer - Full Stack,5
+four_categories,Jaccard average linkage (stratified sample),3997,Computer Vision Engineer,4441128307,ai_ml,"Senior Software Engineer, Spatial Intelligence and Foundation Models",5
+four_categories,Jaccard average linkage (stratified sample),4005,Infrastructure Engineer,4487858293,cloud_devops,DevOps Engineer,5
+four_categories,Jaccard average linkage (stratified sample),4026,Data Architect,4474130097,database_data,Data Architect,5
+four_categories,Jaccard average linkage (stratified sample),4063,NLP Engineer,4484719275,ai_ml,Principal AI Engineer,5
+four_categories,Jaccard average linkage (stratified sample),4064,Database+Administrator,4471966483,database_data,Database Administrator,5
+four_categories,Jaccard average linkage (stratified sample),4099,Quality Assurance Automation Engineer; Quality Assurance Engineer,4491562720,qa_testing,Quality Assurance Automation Engineer,5
+four_categories,Jaccard average linkage (stratified sample),4123,SAP Consultant,4460041350,enterprise_it,SAP IBP Consultant,5
+four_categories,Jaccard average linkage (stratified sample),4148,Analytics Engineers,4480124005,data_bi,"Business Intelligence Engineer - AWS, AWS DC Construction",5
+four_categories,Jaccard average linkage (stratified sample),4150,Frontend Developer,4480998608,software,Software Developer - UI/UX,5
+four_categories,Jaccard average linkage (stratified sample),4187,Database+Administrator,4487954768,database_data,Progress OpenEdge Database Administrator (DBA) - 71210151,5
+four_categories,Jaccard average linkage (stratified sample),4213,Site Reliability Engineer,4453837215,cloud_devops,Staff Production Operations Engineer,5
+four_categories,Jaccard average linkage (stratified sample),4220,Site Reliability Engineer,4490772169,cloud_devops,"Site Reliability Engineer, Tech Infra - USDS",5
+four_categories,Jaccard average linkage (stratified sample),4246,Data Analyst,4492224427,data_bi,Principle RDT Data Analyst,5
+four_categories,Jaccard average linkage (stratified sample),4278,Quality Assurance Automation Engineer,4489282855,qa_testing,Automated Test Engineer (Hybrid Telework) - TS/SCI /w poly required,5
+four_categories,Jaccard average linkage (stratified sample),4296,Business Intelligence Developer,4489392127,data_bi,Lead BI Developer,5
+four_categories,Jaccard average linkage (stratified sample),4303,Data Engineer,4473069977,database_data,Data Engineer,5
+four_categories,Jaccard average linkage (stratified sample),4304,Quality Assurance Automation Engineer; Quality Assurance Engineer; Software Test Engineer,4486514502,qa_testing,Senior Software QA Engineer,5
+four_categories,Jaccard average linkage (stratified sample),4308,Software Engineer,4485658082,cyber_network,"Software Development Engineer II, Amazon Foundational Security Services, AFSS Identity",5
+four_categories,Jaccard average linkage (stratified sample),4316,Analytics Engineers,4490054856,data_bi,Lead Analytics Engineer,5
+four_categories,Jaccard average linkage (stratified sample),4346,Analytics Engineers,4490568306,ai_ml,"Staff/Senior Analytics Engineer, Data Science & Analytics (DSA)",5
+four_categories,Jaccard average linkage (stratified sample),4363,Sales Force Developer,4485909750,enterprise_it,Salesforce Developer,5
+four_categories,Jaccard average linkage (stratified sample),4374,Mobile App Developer,4444735405,software,"Principal iOS Engineer, New York",5
+four_categories,Jaccard average linkage (stratified sample),4376,Network Engineer,4487979422,cyber_network,"Network Engineer (Palo Alto, Cisco, Azure)",5
+four_categories,Jaccard average linkage (stratified sample),4447,Network Engineer,4477011519,cyber_network,Senior Network Engineer,5
+four_categories,Jaccard average linkage (stratified sample),4501,Sales Force Developer,4490397521,enterprise_it,Salesforce Developer,5
+four_categories,Jaccard average linkage (stratified sample),4505,Computer Vision Engineer,4484781492,ai_ml,Machine Learning Engineer (TS/SCI),5
+four_categories,Jaccard average linkage (stratified sample),4511,Database+Administrator,4483079102,database_data,Senior Database Administrator,5
+four_categories,Jaccard average linkage (stratified sample),4597,Quality Assurance Automation Engineer; Software Test Engineer,4491586994,qa_testing,Sr. Software Engineer in Test,5
+four_categories,Jaccard average linkage (stratified sample),4600,Network Engineer,4464875800,cyber_network,Senior Network Engineer II,5
+four_categories,Jaccard average linkage (stratified sample),4652,Sales Force Developer,4491369769,enterprise_it,Salesforce Developer,5
+four_categories,Jaccard average linkage (stratified sample),4658,Software Test Engineer,4489386967,qa_testing,QA Analyst - API - Remote,5
+four_categories,Jaccard average linkage (stratified sample),4694,Data Analyst; Reporting Analyst,4484740088,data_bi,Data Analyst,5
+four_categories,Jaccard average linkage (stratified sample),4731,Site Reliability Engineer,4489410700,cloud_devops,"Staff SRE, Site Experience",5
+four_categories,Jaccard average linkage (stratified sample),4751,Infrastructure Engineer,4486287263,cloud_devops,Senior System Engineer,5
+four_categories,Jaccard average linkage (stratified sample),4758,Sales Force Developer,4466408066,enterprise_it,Staff Salesforce Developer,5
+four_categories,Jaccard average linkage (stratified sample),4860,Mobile App Developer,4475599182,software,Software Engineer-Level 2-Mobility,5
+four_categories,Jaccard average linkage (stratified sample),4890,Software Engineer,4491031047,cyber_network,"Software Dev Engineer II, Access Management Services, Amazon Foundational Security Services",5
+four_categories,Jaccard average linkage (stratified sample),4891,Cybersecurity Analyst; Information Security Analyst,4485674412,cyber_network,Senior SOC Operations Analyst (DoD TS Clearance),5
+four_categories,Jaccard average linkage (stratified sample),4901,Software Engineer,4469205601,software,"Software Development Engineer II, AWS WorkSpaces, AWS WorkSpaces Control Plane Backend",5
+four_categories,Jaccard average linkage (stratified sample),4908,Full Stack Developer; Software Engineer,4482254339,software,Senior Full Stack Engineer,5
+four_categories,Jaccard average linkage (stratified sample),4914,Machine Learning Engineer,4483326662,ai_ml,Machine Learning Engineer 4 - Machine Learning Experiences (MLX),5
+four_categories,Jaccard average linkage (stratified sample),4923,Quality Assurance Engineer; Software Test Engineer,4477323250,qa_testing,Sr. QA Test Engineer (Quality Assurance),5
+four_categories,Jaccard average linkage (stratified sample),4944,Sales Force Developer,4484814681,enterprise_it,Salesforce Developer,5
+four_categories,Jaccard average linkage (stratified sample),4975,SAP Consultant,4478921494,enterprise_it,SAP - IS-U FI-CA - Senior - Consulting - Location OPEN,5
+four_categories,Jaccard average linkage (stratified sample),5000,Data Scientist,4475780652,ai_ml,Data Scientist-Sr,5
+four_categories,Jaccard average linkage (stratified sample),5033,Database Developer,4491416969,database_data,SQL Server developer,5
+four_categories,Jaccard average linkage (stratified sample),5036,Devops Engineer,4492720508,cloud_devops,DevOps Software Engineer - TS/SCI Cleared,5
+four_categories,Jaccard average linkage (stratified sample),5051,Platform Engineer,4456264454,cloud_devops,"Senior Software Engineer, Infrastructure Platform",5
+four_categories,Jaccard average linkage (stratified sample),5075,Analytics Engineers,4484905514,data_bi,Staff Business Analytics Engineer,5
+four_categories,Jaccard average linkage (stratified sample),5092,Security Engineeer,4491725560,cyber_network,Senior Security Engineer,5
+four_categories,Jaccard average linkage (stratified sample),5093,Infrastructure Engineer,4487791131,cloud_devops,"Platform Engineer, Senior",5
+four_categories,Jaccard average linkage (stratified sample),5102,Site Reliability Engineer,4488704521,cloud_devops,"Senior Member of Technical Staff, Platform Engineer (Infra)",5
+four_categories,Jaccard average linkage (stratified sample),5104,Data Analyst,4486810203,data_bi,Enterprise Data Analyst,5
+four_categories,Jaccard average linkage (stratified sample),5118,Software Test Engineer,4484235968,qa_testing,Quality Assurance Analyst I,5
+four_categories,Jaccard average linkage (stratified sample),5132,Business Intelligence Analyst,4481031344,data_bi,Business Intelligence Manager (IC),5
+four_categories,Jaccard average linkage (stratified sample),5155,Site Reliability Engineer,4446297009,cloud_devops,Site Reliability Engineer Graduate (Global SRE) - 2027 Start,5
+four_categories,Jaccard average linkage (stratified sample),5160,Data Analyst,4491553980,data_bi,Data Analyst - Data Center,5
+four_categories,Jaccard average linkage (stratified sample),5208,Mobile App Developer,4489694655,software,"Software Engineer, Mobile",5
+four_categories,Jaccard average linkage (stratified sample),5220,Data Scientist,4467274164,ai_ml,Senior Data Scientist,5
+four_categories,Jaccard average linkage (stratified sample),5271,Infrastructure Engineer,4492821090,cloud_devops,System Engineer,5
+four_categories,Jaccard average linkage (stratified sample),5279,ERP Consultant,4275259618,enterprise_it,SAP Consultant - PP,5
+four_categories,Jaccard average linkage (stratified sample),5301,Computer Vision Engineer,4491854915,ai_ml,Computer Vision Engineer,5
+four_categories,Jaccard average linkage (stratified sample),5342,Frontend Developer,4487345915,software,React/Nodejs Developer,5
+four_categories,Jaccard average linkage (stratified sample),5343,Cloud Engineer; Platform Engineer,4492910941,cloud_devops,AWS Cloud Engineer - Software Engineering Solutions - Top Secret Clearance,5
+four_categories,Jaccard average linkage (stratified sample),5344,Reporting Analyst,4489107527,data_bi,Client Reporting Senior Analyst- Global Credit Operations,5
+four_categories,Jaccard average linkage (stratified sample),5378,Devops Engineer,4487773708,cloud_devops,"DevOps Engineer, Senior",5
+four_categories,Jaccard average linkage (stratified sample),5409,Sales Force Developer,4492050161,enterprise_it,Salesforce Developer,5
+four_categories,Jaccard average linkage (stratified sample),5452,Mobile App Developer,4480489824,software,iOS Software Engineer III,5
+four_categories,Jaccard average linkage (stratified sample),5461,Quality Assurance Engineer; Software Test Engineer,4485273640,qa_testing,"Quality Assurance Engineer II, Amazon Leo",5
+four_categories,Jaccard average linkage (stratified sample),5507,Sales Force Developer,4482723073,enterprise_it,Senior GTM Systems Engineer (Salesforce),5
+four_categories,Jaccard average linkage (stratified sample),5513,Quality Assurance Engineer,4490666191,qa_testing,Manufacturing Quality Assurance Engineer,5
+four_categories,Jaccard average linkage (stratified sample),5531,Quality Assurance Automation Engineer,4487443766,qa_testing,Sr Software Test Automation Engineer,5
+four_categories,Jaccard average linkage (stratified sample),5550,NLP Engineer,4439913104,ai_ml,AI Engineer - Automated Channels Transformation,5
+four_categories,Jaccard average linkage (stratified sample),5560,Site Reliability Engineer,4487261111,cloud_devops,Sr. Site Reliability Engineer - Digital Assets,5
+four_categories,Jaccard average linkage (stratified sample),5573,SAP Consultant,4487007152,enterprise_it,Sr. SAP S/4HANA Functional Consultant - U.S. Citizenship Required,5
+four_categories,Jaccard average linkage (stratified sample),5574,Full Stack Developer,4490463629,software,"Senior Software Engineer, Full Stack - Product Engineering",5
+four_categories,Jaccard average linkage (stratified sample),5600,AI Engineer; Machine Learning Engineer,4489050949,ai_ml,AI Engineer,5
+four_categories,Jaccard average linkage (stratified sample),5606,Data Analyst,4490969387,data_bi,Senior Clinical Data Analyst,5
+four_categories,Jaccard average linkage (stratified sample),5630,Full Stack Developer,4476526659,software,"Application Software Engineer, Employee Experience",5
+four_categories,Jaccard average linkage (stratified sample),5672,Cloud Engineer; Platform Engineer,4480800052,cloud_devops,AWS Cloud Engineer - Software Engineering - Top Secret Clearance,5
+four_categories,Jaccard average linkage (stratified sample),5692,Network Engineer,4472017793,cyber_network,"Network Engineer - Mid-SR, TS/SCI with FSP - $150K-$270K + 15% 401k",5
+four_categories,Jaccard average linkage (stratified sample),5708,Quality Assurance Automation Engineer; Quality Assurance Engineer; Software Test Engineer,4487548896,qa_testing,Sr. Software QA Engineer,5
+four_categories,Jaccard average linkage (stratified sample),5763,Cybersecurity Analyst; Information Security Analyst,4465151560,cyber_network,"Sr. Analyst, Cybersecurity",5
+four_categories,Jaccard average linkage (stratified sample),5808,Data Architect,4479409797,database_data,"Sr. Architect, IT-Data Architecture",5
+four_categories,Jaccard average linkage (stratified sample),5834,Data Scientist,4460621531,ai_ml,"Senior Data Scientist, Home Lending",5
+four_categories,Jaccard average linkage (stratified sample),5866,Software Test Engineer,4483281688,qa_testing,Software Development Engineer in Test (SDET),5
+four_categories,Jaccard average linkage (stratified sample),5937,AI Engineer,4449534864,ai_ml,Machine Learning Engineer Graduate (E-Commerce) - 2027 Start,5
+four_categories,Jaccard average linkage (stratified sample),5951,Computer Vision Engineer,4446285190,ai_ml,Algorithm Engineer (Image Processing/Computer Vision),5
+four_categories,Jaccard average linkage (stratified sample),5957,Back End Developer,4351127032,software,Senior Software Engineer,5
+four_categories,Jaccard average linkage (stratified sample),5976,Database Developer,4488992293,database_data,Lead Oracle Developer,5
+four_categories,Jaccard average linkage (stratified sample),5996,Sales Force Developer,4486488365,enterprise_it,Junior Salesforce Developer,5
+four_categories,Jaccard average linkage (stratified sample),6006,Database+Administrator,4490767315,database_data,TCEQ - Sr. Database Administrator,5
+four_categories,Jaccard average linkage (stratified sample),6020,Cloud Engineer; Infrastructure Engineer,4490149555,cloud_devops,Systems Engineer II - Cloud Engineer,5
+four_categories,Jaccard average linkage (stratified sample),6026,Sales Force Developer,4459047453,enterprise_it,Lead Salesforce Developer,5
+four_categories,Jaccard average linkage (stratified sample),6035,Quality Assurance Engineer; Software Test Engineer,4466251228,qa_testing,Quality Assurance Automation Engineer,5
+four_categories,Jaccard average linkage (stratified sample),6054,Network Engineer,4465123636,cyber_network,Network Engineer T4,5
+four_categories,Jaccard average linkage (stratified sample),6058,Sales Force Developer,4489061236,enterprise_it,Salesforce Developer,5
+four_categories,Jaccard average linkage (stratified sample),6064,Site Reliability Engineer,4488457308,cloud_devops,Principal Site Reliability Engineer,5
+four_categories,Jaccard average linkage (stratified sample),6098,ERP Consultant,4487296030,enterprise_it,SAP PP Functional Consultant,5
+four_categories,Jaccard average linkage (stratified sample),6099,Data Scientist,4487792073,ai_ml,"Data Scientist, Mid",5
+four_categories,Jaccard average linkage (stratified sample),6106,Sales Force Developer,4490774331,enterprise_it,"Salesforce Engineer , Amazon Leo Government",5
+four_categories,Jaccard average linkage (stratified sample),6153,Business Intelligence Analyst; Reporting Analyst,4490903493,data_bi,Financial Systems and Business Intelligence Analyst,5
+four_categories,Jaccard average linkage (stratified sample),6161,Business Intelligence Analyst; Reporting Analyst,4492231208,data_bi,Business Intelligence Analyst,5
+four_categories,Jaccard average linkage (stratified sample),6174,Business Intelligence Analyst,4485604656,data_bi,Business Intelligence Analyst,5
+four_categories,Jaccard average linkage (stratified sample),6193,NLP Engineer,4481799283,ai_ml,Associate Generative AI Engineer,5
+four_categories,Jaccard average linkage (stratified sample),6229,Computer Vision Engineer,4483142615,ai_ml,"Senior Staff Software Engineer, Perception",5
+four_categories,Jaccard average linkage (stratified sample),6253,Site Reliability Engineer,4490776004,cloud_devops,"Site Reliability Engineer, Tech Infra",5
+four_categories,Jaccard average linkage (stratified sample),6258,Quality Assurance Automation Engineer,4490789273,software,Senior Software Quality Engineer (Rest Assured or Karate),5
+four_categories,Jaccard average linkage (stratified sample),6265,Business Intelligence Developer,4491882743,data_bi,Business Intelligence Developer,5
+four_categories,Jaccard average linkage (stratified sample),6274,Sales Force Developer,4484585222,enterprise_it,Senior Salesforce Developer,5
+four_categories,Jaccard average linkage (stratified sample),6294,NLP Engineer,4490928245,ai_ml,Sr. AI Engineer - NYC NY,5
+four_categories,Jaccard average linkage (stratified sample),6309,Database+Administrator,4490110434,database_data,Application Database Administrator-RDBMS,5
+four_categories,Jaccard average linkage (stratified sample),6320,Frontend Developer,4476052226,software,Frontend Web Developer,5
+four_categories,Jaccard average linkage (stratified sample),6343,Cloud Engineer,4479356812,cloud_devops,"Sr. Cloud Engineer (AWS, GCP)",5
+four_categories,Jaccard average linkage (stratified sample),6344,Quality Assurance Engineer; Software Test Engineer,4479050037,qa_testing,Lead Test Engineer,5
+four_categories,Jaccard average linkage (stratified sample),6353,Sales Force Developer,4370458733,enterprise_it,SALESFORCE DEVELOPER - DATA MIGRATION SPECIALIST,5
+four_categories,Jaccard average linkage (stratified sample),6385,Business Intelligence Analyst; Data Analyst,4488960799,data_bi,Data Analyst Sr - E3,5
+four_categories,Jaccard average linkage (stratified sample),6396,Cloud Engineer,4469609767,cloud_devops,Cloud Platform Engineer,5
+four_categories,Jaccard average linkage (stratified sample),6515,Quality Assurance Engineer; Software Test Engineer,4481382949,qa_testing,QA Engineer,5
+four_categories,Jaccard average linkage (stratified sample),6522,Network Engineer,4482004085,cyber_network,Senior Network Engineer,5
+four_categories,Jaccard average linkage (stratified sample),6529,Reporting Analyst,4480532502,data_bi,ESG Data Analyst,5
+four_categories,Jaccard average linkage (stratified sample),6530,Infrastructure Engineer,4492420342,cloud_devops,Cloud Engineer,5
+four_categories,Jaccard average linkage (stratified sample),1007,Network Engineer,4484150202,cyber_network,Network Engineer,6
+four_categories,Jaccard average linkage (stratified sample),1607,Cybersecurity Analyst; Information Security Analyst,4465231702,cyber_network,Senior Cybersecurity Analyst,6
+four_categories,Jaccard average linkage (stratified sample),2243,Network Engineer,4488017586,cyber_network,Senior Network Engineer,7
+four_categories,Jaccard average linkage (stratified sample),2527,Security Engineeer,4465183574,cyber_network,Cybersecurity Engineer,7
+six_categories,Jaccard average linkage (stratified sample),42,Cybersecurity Analyst; Information Security Analyst,4453627300,cyber_network,Defense Cyber Analyst,0
+six_categories,Jaccard average linkage (stratified sample),5051,Platform Engineer,4456264454,cloud_devops,"Senior Software Engineer, Infrastructure Platform",1
+six_categories,Jaccard average linkage (stratified sample),477,Sales Force Developer,4471759189,enterprise_it,Salesforce Administrator,2
+six_categories,Jaccard average linkage (stratified sample),837,Sales Force Developer,4489909483,enterprise_it,"Salesforce Developer, Project-Consultant, Technical Transformation",2
+six_categories,Jaccard average linkage (stratified sample),987,Sales Force Developer,4484848028,enterprise_it,"Salesforce Developer/Administrator, Graduate & Executive Education Programs",2
+six_categories,Jaccard average linkage (stratified sample),1875,Sales Force Developer,4489948614,enterprise_it,Salesfore Developer _Local to Houston Tx,2
+six_categories,Jaccard average linkage (stratified sample),2753,Sales Force Developer,4490203178,enterprise_it,Salesforce Developer,2
+six_categories,Jaccard average linkage (stratified sample),2804,Sales Force Developer,4486271406,enterprise_it,Salesforce Application Developer,2
+six_categories,Jaccard average linkage (stratified sample),3546,Sales Force Developer,4483829166,enterprise_it,Salesforce Developer,2
+six_categories,Jaccard average linkage (stratified sample),3568,Sales Force Developer,4488583447,enterprise_it,Principal SalesForce Developer,2
+six_categories,Jaccard average linkage (stratified sample),3763,Sales Force Developer,4471744774,enterprise_it,Senior Salesforce Engineer (Remote),2
+six_categories,Jaccard average linkage (stratified sample),3898,Sales Force Developer,4489900224,enterprise_it,"Senior Salesforce Engineer, Quote-to-Cash",2
+six_categories,Jaccard average linkage (stratified sample),4363,Sales Force Developer,4485909750,enterprise_it,Salesforce Developer,2
+six_categories,Jaccard average linkage (stratified sample),4501,Sales Force Developer,4490397521,enterprise_it,Salesforce Developer,2
+six_categories,Jaccard average linkage (stratified sample),4652,Sales Force Developer,4491369769,enterprise_it,Salesforce Developer,2
+six_categories,Jaccard average linkage (stratified sample),4758,Sales Force Developer,4466408066,enterprise_it,Staff Salesforce Developer,2
+six_categories,Jaccard average linkage (stratified sample),4944,Sales Force Developer,4484814681,enterprise_it,Salesforce Developer,2
+six_categories,Jaccard average linkage (stratified sample),5409,Sales Force Developer,4492050161,enterprise_it,Salesforce Developer,2
+six_categories,Jaccard average linkage (stratified sample),5507,Sales Force Developer,4482723073,enterprise_it,Senior GTM Systems Engineer (Salesforce),2
+six_categories,Jaccard average linkage (stratified sample),5996,Sales Force Developer,4486488365,enterprise_it,Junior Salesforce Developer,2
+six_categories,Jaccard average linkage (stratified sample),6026,Sales Force Developer,4459047453,enterprise_it,Lead Salesforce Developer,2
+six_categories,Jaccard average linkage (stratified sample),6058,Sales Force Developer,4489061236,enterprise_it,Salesforce Developer,2
+six_categories,Jaccard average linkage (stratified sample),6274,Sales Force Developer,4484585222,enterprise_it,Senior Salesforce Developer,2
+six_categories,Jaccard average linkage (stratified sample),6353,Sales Force Developer,4370458733,enterprise_it,SALESFORCE DEVELOPER - DATA MIGRATION SPECIALIST,2
+six_categories,Jaccard average linkage (stratified sample),25,ERP Consultant; SAP Consultant,4488414871,enterprise_it,SAP FI Functional Consultant,3
+six_categories,Jaccard average linkage (stratified sample),366,ERP Consultant,4488710057,enterprise_it,"EPM/ERP Functional or Technical Senior Consultant - State, Local, and Higher Education",3
+six_categories,Jaccard average linkage (stratified sample),1250,SAP Consultant,4472654094,enterprise_it,SAP FICO Consultant,3
+six_categories,Jaccard average linkage (stratified sample),2511,SAP Consultant,4402288886,enterprise_it,Sr. SAP QM Consultant,3
+six_categories,Jaccard average linkage (stratified sample),2791,ERP Consultant; SAP Consultant,4490150388,enterprise_it,SAP S/4HANA PTP/MM Consultant (Public Cloud),3
+six_categories,Jaccard average linkage (stratified sample),3757,ERP Consultant; SAP Consultant,4471615405,enterprise_it,Sr. SAP FICO Consultant,3
+six_categories,Jaccard average linkage (stratified sample),4123,SAP Consultant,4460041350,enterprise_it,SAP IBP Consultant,3
+six_categories,Jaccard average linkage (stratified sample),4860,Mobile App Developer,4475599182,software,Software Engineer-Level 2-Mobility,3
+six_categories,Jaccard average linkage (stratified sample),4975,SAP Consultant,4478921494,enterprise_it,SAP - IS-U FI-CA - Senior - Consulting - Location OPEN,3
+six_categories,Jaccard average linkage (stratified sample),5279,ERP Consultant,4275259618,enterprise_it,SAP Consultant - PP,3
+six_categories,Jaccard average linkage (stratified sample),5573,SAP Consultant,4487007152,enterprise_it,Sr. SAP S/4HANA Functional Consultant - U.S. Citizenship Required,3
+six_categories,Jaccard average linkage (stratified sample),6098,ERP Consultant,4487296030,enterprise_it,SAP PP Functional Consultant,3
+six_categories,Jaccard average linkage (stratified sample),530,Quality Assurance Engineer,4477607239,qa_testing,Quality Assurance Engineer - J0051839,4
+six_categories,Jaccard average linkage (stratified sample),5461,Quality Assurance Engineer; Software Test Engineer,4485273640,qa_testing,"Quality Assurance Engineer II, Amazon Leo",4
+six_categories,Jaccard average linkage (stratified sample),5513,Quality Assurance Engineer,4490666191,qa_testing,Manufacturing Quality Assurance Engineer,4
+six_categories,Jaccard average linkage (stratified sample),2,Business Intelligence Analyst; Data Analyst; Reporting Analyst,4474996157,data_bi,Data Analyst,5
+six_categories,Jaccard average linkage (stratified sample),7,Site Reliability Engineer,4483839774,cloud_devops,"Member of Technical Staff (Site Reliability Engineer, Cloud Infrastructure)",5
+six_categories,Jaccard average linkage (stratified sample),39,Site Reliability Engineer,4491379558,cloud_devops,Oracle Senior Site Reliability Engineer - Sovereign Cloud,5
+six_categories,Jaccard average linkage (stratified sample),52,Database+Administrator,4489811771,database_data,Database Administrator with Security Clearance,5
+six_categories,Jaccard average linkage (stratified sample),81,Business Intelligence Analyst,4486657230,data_bi,Business Intelligence Analyst,5
+six_categories,Jaccard average linkage (stratified sample),86,Infrastructure Engineer,4481608448,cloud_devops,Senior IT Cloud and Infrastructure Engineer,5
+six_categories,Jaccard average linkage (stratified sample),125,Data Analyst,4492208102,data_bi,Data Analyst,5
+six_categories,Jaccard average linkage (stratified sample),166,Mobile App Developer,4450871498,software,Senior Engineer,5
+six_categories,Jaccard average linkage (stratified sample),201,Quality Assurance Engineer; Software Test Engineer,4450358077,qa_testing,QA Engineer,5
+six_categories,Jaccard average linkage (stratified sample),207,Platform Engineer,4376964529,cloud_devops,Platform Engineer (Hybrid) - 27029,5
+six_categories,Jaccard average linkage (stratified sample),254,Computer Vision Engineer,4486082824,ai_ml,Staff / Principal Perception Engineer - Physical AI & Autonomous Robotics,5
+six_categories,Jaccard average linkage (stratified sample),283,Database+Administrator,4490352484,database_data,Database Administrator (Postgres & SQL Server),5
+six_categories,Jaccard average linkage (stratified sample),291,Data Analyst,4434902127,data_bi,Data Analyst - eCommerce Analytics,5
+six_categories,Jaccard average linkage (stratified sample),351,Devops Engineer,4491759487,cloud_devops,"Tacoma, Washington - Sr DevOps Engineer (Active Secret Clearance)",5
+six_categories,Jaccard average linkage (stratified sample),397,Mobile App Developer,4441563570,software,"(USA) Staff, Software Engineer",5
+six_categories,Jaccard average linkage (stratified sample),425,Site Reliability Engineer,4486520332,cloud_devops,Cloud Site Reliability Engineer - DCS Cloud,5
+six_categories,Jaccard average linkage (stratified sample),430,Computer Vision Engineer,4433800940,ai_ml,Algorithm Engineer,5
+six_categories,Jaccard average linkage (stratified sample),440,Site Reliability Engineer,4491096461,ai_ml,"Site Reliability Engineer, Applied Machine Learning - USDS",5
+six_categories,Jaccard average linkage (stratified sample),478,Quality Assurance Automation Engineer,4479748039,qa_testing,Quality Automation Engineer 2,5
+six_categories,Jaccard average linkage (stratified sample),491,Data Analyst,4488068135,data_bi,NC3 Data Analyst,5
+six_categories,Jaccard average linkage (stratified sample),508,Database+Administrator,4480171106,database_data,Oracle Applications DBA Senior Consultant,5
+six_categories,Jaccard average linkage (stratified sample),545,Full Stack Developer; Software Engineer,4455945487,software,"Full Stack Software Engineer, Operations Software (Starlink)",5
+six_categories,Jaccard average linkage (stratified sample),550,Data Scientist,4488958789,ai_ml,Data Scientist Sr - E3,5
+six_categories,Jaccard average linkage (stratified sample),570,Quality Assurance Automation Engineer; Software Test Engineer,4482230256,qa_testing,Automation Engineer - QA Test Automation,5
+six_categories,Jaccard average linkage (stratified sample),573,Data Analyst; Reporting Analyst,4485905368,data_bi,Data Analyst,5
+six_categories,Jaccard average linkage (stratified sample),578,Site Reliability Engineer,4493200744,cloud_devops,Principal Production Engineer,5
+six_categories,Jaccard average linkage (stratified sample),597,Quality Assurance Automation Engineer; Software Test Engineer,4419495076,qa_testing,Automation Test Engineer,5
+six_categories,Jaccard average linkage (stratified sample),728,Business Intelligence Analyst; Reporting Analyst,4474660810,data_bi,Business Intelligence Analyst II,5
+six_categories,Jaccard average linkage (stratified sample),741,Business Intelligence Developer,4486836952,database_data,PowerBI Database Engineer,5
+six_categories,Jaccard average linkage (stratified sample),743,Frontend Developer,4486401351,software,React Developer,5
+six_categories,Jaccard average linkage (stratified sample),804,Data Engineer,4488620251,database_data,Data Engineer,5
+six_categories,Jaccard average linkage (stratified sample),832,Business Intelligence Developer,4481383229,data_bi,Senior Power BI Developer,5
+six_categories,Jaccard average linkage (stratified sample),868,Sales Force Developer,4470330670,enterprise_it,Salesforce Developer with python,5
+six_categories,Jaccard average linkage (stratified sample),891,Analytics Engineers,4487841582,data_bi,Analytics Engineer,5
+six_categories,Jaccard average linkage (stratified sample),906,Business Intelligence Analyst; Reporting Analyst,4491766399,data_bi,Data Analyst - Optum Insight - Remote,5
+six_categories,Jaccard average linkage (stratified sample),967,Analytics Engineers,4460431108,data_bi,Analytics Engineer 5 - Cloud Games Infrastructure Data Products,5
+six_categories,Jaccard average linkage (stratified sample),978,Analytics Engineers,4484122685,data_bi,Analytics Engineer,5
+six_categories,Jaccard average linkage (stratified sample),992,Site Reliability Engineer,4421255571,cloud_devops,Staff Software Engineer - Reliability (US Citizen OR Green Card Only),5
+six_categories,Jaccard average linkage (stratified sample),1020,Data Engineer,4482757390,database_data,Data Engineer III - Data Operations & Infrastructure,5
+six_categories,Jaccard average linkage (stratified sample),1021,Quality Assurance Automation Engineer,4481765699,qa_testing,Senior SDET,5
+six_categories,Jaccard average linkage (stratified sample),1070,Data Architect,4469904886,database_data,Solutions Architect - Data Engineering,5
+six_categories,Jaccard average linkage (stratified sample),1083,Quality Assurance Engineer; Software Test Engineer,4489001528,qa_testing,Software Quality Assurance Senior Test Engineer,5
+six_categories,Jaccard average linkage (stratified sample),1096,Computer Vision Engineer,4488493635,ai_ml,C++ Engineer (Computer Vision/Embedded Systems),5
+six_categories,Jaccard average linkage (stratified sample),1104,Computer Vision Engineer,4468170083,ai_ml,Deep Learning Data Scientist II,5
+six_categories,Jaccard average linkage (stratified sample),1137,Data Scientist,4493253812,ai_ml,Data Scientist,5
+six_categories,Jaccard average linkage (stratified sample),1177,Quality Assurance Automation Engineer; Quality Assurance Engineer; Software Test Engineer,4491576620,qa_testing,Sr QA Automation Eng-Mobile,5
+six_categories,Jaccard average linkage (stratified sample),1214,Quality Assurance Automation Engineer; Software Test Engineer,4479861169,qa_testing,Test Engineering Senior Associate,5
+six_categories,Jaccard average linkage (stratified sample),1330,Data Architect,4473940814,database_data,Data Architect - Investment Data & Analytics,5
+six_categories,Jaccard average linkage (stratified sample),1378,Business Intelligence Developer,4488960200,data_bi,BI Developer,5
+six_categories,Jaccard average linkage (stratified sample),1439,Sales Force Developer,4482182767,enterprise_it,Lead Salesforce Developer,5
+six_categories,Jaccard average linkage (stratified sample),1440,Back End Developer,4456302204,software,Staff Full Stack Software Engineer (Backend) - Time Products,5
+six_categories,Jaccard average linkage (stratified sample),1494,Business Intelligence Analyst,4490711817,data_bi,"Senior Analyst, Business Intelligence & Analytics, Omni",5
+six_categories,Jaccard average linkage (stratified sample),1529,Full Stack Developer,4455049623,software,Senior Full Stack Software Engineer,5
+six_categories,Jaccard average linkage (stratified sample),1547,Database+Administrator,4489982156,database_data,Senior Oracle Database Administrator,5
+six_categories,Jaccard average linkage (stratified sample),1582,Database Developer; Database+Administrator,4484790742,database_data,Senior PostgreSQL Database Engineer - Top Secret,5
+six_categories,Jaccard average linkage (stratified sample),1603,Database Developer,4462548379,database_data,SQL Server Developer,5
+six_categories,Jaccard average linkage (stratified sample),1604,Devops Engineer,4488254120,cloud_devops,Lunar DevOps Engineer - Level III,5
+six_categories,Jaccard average linkage (stratified sample),1662,Data Architect,4477059924,database_data,Data Architect III,5
+six_categories,Jaccard average linkage (stratified sample),1694,Data Architect,4487084077,database_data,Enterprise Data Architect,5
+six_categories,Jaccard average linkage (stratified sample),1702,Analytics Engineers,4489840682,database_data,AI & Data Engineer - Hospital Patient Monitoring,5
+six_categories,Jaccard average linkage (stratified sample),1712,Full Stack Developer,4468161569,software,Entry Level Full Stack Developer- $65K-$116K + 15% 401k,5
+six_categories,Jaccard average linkage (stratified sample),1877,Data Scientist,4405258843,ai_ml,"Staff Data Scientist, Ecosystem Health",5
+six_categories,Jaccard average linkage (stratified sample),1911,Analytics Engineers,4482144377,data_bi,"Analytics Engineer II (Microsoft Fabric, Epic Cogito, Power BI)",5
+six_categories,Jaccard average linkage (stratified sample),1928,Full Stack Developer,4488959800,software,Full Stack Engineer Sr Stf - E5,5
+six_categories,Jaccard average linkage (stratified sample),1929,Back End Developer,4486464095,software,Software Engineer - Backend,5
+six_categories,Jaccard average linkage (stratified sample),1943,Computer Vision Engineer,4459031636,ai_ml,Senior Perception Engineer,5
+six_categories,Jaccard average linkage (stratified sample),1968,Database+Administrator,4477300617,database_data,Cloud DBA,5
+six_categories,Jaccard average linkage (stratified sample),2033,Full Stack Developer,4402728408,software,Software Engineer (Full Stack Enterprise),5
+six_categories,Jaccard average linkage (stratified sample),2085,Quality Assurance Automation Engineer,4451400685,qa_testing,Senior Testing Engineer,5
+six_categories,Jaccard average linkage (stratified sample),2119,Devops Engineer,4436835817,cloud_devops,DevOps / Platform Engineer (Level II),5
+six_categories,Jaccard average linkage (stratified sample),2156,Full Stack Developer,4491855014,software,Full Stack Engineer,5
+six_categories,Jaccard average linkage (stratified sample),2224,NLP Engineer,4489154247,ai_ml,"Applied AI Scientist, Small Language Model and AI Training",5
+six_categories,Jaccard average linkage (stratified sample),2226,Data Engineer,4490111009,database_data,Data Engineer-Data Integration,5
+six_categories,Jaccard average linkage (stratified sample),2239,Database Developer; Database+Administrator,4481019517,database_data,Sr. Database Engineer,5
+six_categories,Jaccard average linkage (stratified sample),2250,Computer Vision Engineer,4487335106,ai_ml,Principal Software Algorithm Engineer - Digital Cytology AI,5
+six_categories,Jaccard average linkage (stratified sample),2318,Quality Assurance Engineer; Software Test Engineer,4491175454,qa_testing,Software Quality Assurance Engineer - Cloud Web Platforms,5
+six_categories,Jaccard average linkage (stratified sample),2398,Computer Vision Engineer,4447326895,ai_ml,Senior Machine Learning Perception Engineer - Fallback Driving System,5
+six_categories,Jaccard average linkage (stratified sample),2407,Business Intelligence Analyst; Data Analyst; Reporting Analyst,4489783089,data_bi,Data Analyst,5
+six_categories,Jaccard average linkage (stratified sample),2482,Quality Assurance Engineer; Software Test Engineer,4492207861,qa_testing,R&D Test Engineer,5
+six_categories,Jaccard average linkage (stratified sample),2484,Analytics Engineers,4489886284,data_bi,Data and Analytics Engineer,5
+six_categories,Jaccard average linkage (stratified sample),2515,Quality Assurance Automation Engineer; Software Test Engineer,4488653024,qa_testing,QA Automation Test Engineer,5
+six_categories,Jaccard average linkage (stratified sample),2538,Quality Assurance Automation Engineer; Quality Assurance Engineer; Software Test Engineer,4473915358,qa_testing,Senior Quality Assurance Engineer,5
+six_categories,Jaccard average linkage (stratified sample),2541,Data Architect,4483903227,database_data,Senior Snowflake Data Architect (MDM),5
+six_categories,Jaccard average linkage (stratified sample),2552,AI Engineer; Machine Learning Engineer,4491614995,ai_ml,A/AI Machine Learning Engineering Sr - E3,5
+six_categories,Jaccard average linkage (stratified sample),2638,Security Engineeer,4486882925,cyber_network,Security Engineer (Senior/Lead) - MeshMesh,5
+six_categories,Jaccard average linkage (stratified sample),2665,Software Test Engineer,4474140704,qa_testing,QA Test Analyst,5
+six_categories,Jaccard average linkage (stratified sample),2668,Data Architect,4474517297,database_data,Senior Data Architect,5
+six_categories,Jaccard average linkage (stratified sample),2696,Computer Vision Engineer,4492785516,ai_ml,Vision Systems Engineer,5
+six_categories,Jaccard average linkage (stratified sample),2719,Quality Assurance Automation Engineer; Quality Assurance Engineer,4491887163,qa_testing,Lead_QA Engineer Selenium,5
+six_categories,Jaccard average linkage (stratified sample),2760,Frontend Developer,4487582435,software,"Front End Engineer II, Amazon Connect - Contact Control Panel",5
+six_categories,Jaccard average linkage (stratified sample),2818,Sales Force Developer,4476941500,enterprise_it,Salesforce AI Engineer,5
+six_categories,Jaccard average linkage (stratified sample),2860,Data Scientist,4487791215,ai_ml,"Data Scientist, Mid",5
+six_categories,Jaccard average linkage (stratified sample),2881,Infrastructure Engineer,4487010219,cloud_devops,HPC Infrastructure Engineer - Classified Environment,5
+six_categories,Jaccard average linkage (stratified sample),2889,Quality Assurance Automation Engineer,4487071704,qa_testing,Senior Test Automation Engineer,5
+six_categories,Jaccard average linkage (stratified sample),2916,Quality Assurance Engineer; Software Test Engineer,4478178365,qa_testing,Sr. Software Quality Assurance Engineer,5
+six_categories,Jaccard average linkage (stratified sample),2930,NLP Engineer,4480503662,ai_ml,Generative AI Applications Engineer (Agents & RAG),5
+six_categories,Jaccard average linkage (stratified sample),2941,Quality Assurance Engineer,4467956191,qa_testing,Quality Assurance Engineer,5
+six_categories,Jaccard average linkage (stratified sample),2956,Data Analyst,4474359457,data_bi,"Data Analyst, Marketing (Hybrid)",5
+six_categories,Jaccard average linkage (stratified sample),2963,Site Reliability Engineer,4480716616,cloud_devops,Site Reliability Engineer,5
+six_categories,Jaccard average linkage (stratified sample),2982,Database+Administrator,4413493026,enterprise_it,Senior Oracle Cloud Database Administrator,5
+six_categories,Jaccard average linkage (stratified sample),2985,Analytics Engineers,4485785618,database_data,"Data Engineer, Product",5
+six_categories,Jaccard average linkage (stratified sample),2988,Back End Developer,4434077728,software,Software Engineer III- Back End,5
+six_categories,Jaccard average linkage (stratified sample),3036,Site Reliability Engineer,4484898667,cloud_devops,Cloud Site Reliability Engineer - DCS Cloud,5
+six_categories,Jaccard average linkage (stratified sample),3037,Computer Vision Engineer,4490893994,ai_ml,A/AI Machine Learning Engineering Sr - E3,5
+six_categories,Jaccard average linkage (stratified sample),3059,Software Engineer,4486844709,software,Full Stack Software Engineer III - Java/React/AWS,5
+six_categories,Jaccard average linkage (stratified sample),3069,Software Test Engineer,4485910436,qa_testing,Software QA Tester,5
+six_categories,Jaccard average linkage (stratified sample),3144,Database Developer,4446686650,database_data,TSQL Developer,5
+six_categories,Jaccard average linkage (stratified sample),3158,Back End Developer; Software Engineer,4474838389,software,Software Developer 3,5
+six_categories,Jaccard average linkage (stratified sample),3187,Data Engineer,4490793681,database_data,Software Data Engineer,5
+six_categories,Jaccard average linkage (stratified sample),3237,Platform Engineer,4393485989,cloud_devops,Platform Engineer (Hybrid) - 28016,5
+six_categories,Jaccard average linkage (stratified sample),3245,ERP Consultant,4475056014,enterprise_it,NetSuite Senior Consultant,5
+six_categories,Jaccard average linkage (stratified sample),3264,AI Engineer,4397276661,ai_ml,Machine Learning Engineer - College Graduate,5
+six_categories,Jaccard average linkage (stratified sample),3274,Data Engineer,4491093218,database_data,Data Engineer - Data & AI Solution,5
+six_categories,Jaccard average linkage (stratified sample),3292,Quality Assurance Engineer; Software Test Engineer,4487074507,qa_testing,QA Engineer,5
+six_categories,Jaccard average linkage (stratified sample),3294,Business Intelligence Analyst,4483925600,data_bi,Senior Data Analytics Engineer,5
+six_categories,Jaccard average linkage (stratified sample),3297,Cloud Engineer; Infrastructure Engineer,4492415494,cloud_devops,Cloud Engineer,5
+six_categories,Jaccard average linkage (stratified sample),3325,Full Stack Developer,4487557007,software,"Senior Software Engineer, Full Stack",5
+six_categories,Jaccard average linkage (stratified sample),3333,Computer Vision Engineer,4483874778,ai_ml,Computer Vision Scientist,5
+six_categories,Jaccard average linkage (stratified sample),3341,Analytics Engineers,4484749796,data_bi,"Senior Analytics Engineer, Topps Digital",5
+six_categories,Jaccard average linkage (stratified sample),3344,Computer Vision Engineer,4486799015,ai_ml,"Applied AI Engineer, Computer Vision & Data Science",5
+six_categories,Jaccard average linkage (stratified sample),3369,Reporting Analyst,4483909330,data_bi,Reporting Analyst - North America Customer Development,5
+six_categories,Jaccard average linkage (stratified sample),3407,Data Architect,4489662457,database_data,Data Architect,5
+six_categories,Jaccard average linkage (stratified sample),3431,Analytics Engineers,4486431305,cyber_network,"Business Intelligence Engineer, Vulnerability Management and Remediation",5
+six_categories,Jaccard average linkage (stratified sample),3439,Analytics Engineers,4473576095,database_data,"Data Engineer, Studios Analytics",5
+six_categories,Jaccard average linkage (stratified sample),3446,NLP Engineer,4481695021,ai_ml,AI Engineer,5
+six_categories,Jaccard average linkage (stratified sample),3448,Frontend Developer,4425851475,software,"Senior Software Engineer, Frontend",5
+six_categories,Jaccard average linkage (stratified sample),3494,Software Engineer,4455904267,database_data,"Software Development Engineer, AWS IAM Distributed Database System",5
+six_categories,Jaccard average linkage (stratified sample),3549,Sales Force Developer,4488143798,enterprise_it,"Salesforce Developer & Administrator, Ads Services",5
+six_categories,Jaccard average linkage (stratified sample),3553,Database Developer,4490572730,database_data,Senior Database Engineer,5
+six_categories,Jaccard average linkage (stratified sample),3557,Quality Assurance Engineer,4441000854,qa_testing,Software Quality Assurance Engineer II,5
+six_categories,Jaccard average linkage (stratified sample),3563,Analytics Engineers,4484012014,database_data,Data Engineer,5
+six_categories,Jaccard average linkage (stratified sample),3569,Frontend Developer,4474620326,software,Staff Software Engineer - Frontend,5
+six_categories,Jaccard average linkage (stratified sample),3580,Quality Assurance Automation Engineer,4491004475,qa_testing,Software Development Engineer in Test (SDET),5
+six_categories,Jaccard average linkage (stratified sample),3603,Reporting Analyst,4483305128,data_bi,"Analyst, Medical Economics & Analytics",5
+six_categories,Jaccard average linkage (stratified sample),3633,Cloud Engineer,4389786084,cloud_devops,Cloud Engineer / IS Systems Engineering,5
+six_categories,Jaccard average linkage (stratified sample),3669,Computer Vision Engineer,4478589674,ai_ml,Senior Perception Engineer,5
+six_categories,Jaccard average linkage (stratified sample),3670,Data Architect,4478551355,database_data,Lead Data Architect WS,5
+six_categories,Jaccard average linkage (stratified sample),3721,Quality Assurance Engineer; Software Test Engineer,4486085591,qa_testing,Software Quality Assurance Engineer,5
+six_categories,Jaccard average linkage (stratified sample),3754,Business Intelligence Analyst; Data Analyst,4491216989,data_bi,"Analyst, Business Intelligence - Stores",5
+six_categories,Jaccard average linkage (stratified sample),3864,Mobile App Developer,4491559502,software,iOS Developer,5
+six_categories,Jaccard average linkage (stratified sample),3870,Software Engineer,4491031878,software,Software Engineer III - Java/AWS/Kafka,5
+six_categories,Jaccard average linkage (stratified sample),3890,Data Architect,4486059618,database_data,"Director, Supply Chain Lead Data Architect",5
+six_categories,Jaccard average linkage (stratified sample),3914,Computer Vision Engineer,4483590734,ai_ml,ML/CV Engineer,5
+six_categories,Jaccard average linkage (stratified sample),3924,Full Stack Developer; Software Engineer,4320236263,software,Software Engineer - Full Stack,5
+six_categories,Jaccard average linkage (stratified sample),3997,Computer Vision Engineer,4441128307,ai_ml,"Senior Software Engineer, Spatial Intelligence and Foundation Models",5
+six_categories,Jaccard average linkage (stratified sample),4005,Infrastructure Engineer,4487858293,cloud_devops,DevOps Engineer,5
+six_categories,Jaccard average linkage (stratified sample),4026,Data Architect,4474130097,database_data,Data Architect,5
+six_categories,Jaccard average linkage (stratified sample),4063,NLP Engineer,4484719275,ai_ml,Principal AI Engineer,5
+six_categories,Jaccard average linkage (stratified sample),4064,Database+Administrator,4471966483,database_data,Database Administrator,5
+six_categories,Jaccard average linkage (stratified sample),4099,Quality Assurance Automation Engineer; Quality Assurance Engineer,4491562720,qa_testing,Quality Assurance Automation Engineer,5
+six_categories,Jaccard average linkage (stratified sample),4148,Analytics Engineers,4480124005,data_bi,"Business Intelligence Engineer - AWS, AWS DC Construction",5
+six_categories,Jaccard average linkage (stratified sample),4150,Frontend Developer,4480998608,software,Software Developer - UI/UX,5
+six_categories,Jaccard average linkage (stratified sample),4213,Site Reliability Engineer,4453837215,cloud_devops,Staff Production Operations Engineer,5
+six_categories,Jaccard average linkage (stratified sample),4220,Site Reliability Engineer,4490772169,cloud_devops,"Site Reliability Engineer, Tech Infra - USDS",5
+six_categories,Jaccard average linkage (stratified sample),4246,Data Analyst,4492224427,data_bi,Principle RDT Data Analyst,5
+six_categories,Jaccard average linkage (stratified sample),4278,Quality Assurance Automation Engineer,4489282855,qa_testing,Automated Test Engineer (Hybrid Telework) - TS/SCI /w poly required,5
+six_categories,Jaccard average linkage (stratified sample),4296,Business Intelligence Developer,4489392127,data_bi,Lead BI Developer,5
+six_categories,Jaccard average linkage (stratified sample),4303,Data Engineer,4473069977,database_data,Data Engineer,5
+six_categories,Jaccard average linkage (stratified sample),4304,Quality Assurance Automation Engineer; Quality Assurance Engineer; Software Test Engineer,4486514502,qa_testing,Senior Software QA Engineer,5
+six_categories,Jaccard average linkage (stratified sample),4308,Software Engineer,4485658082,cyber_network,"Software Development Engineer II, Amazon Foundational Security Services, AFSS Identity",5
+six_categories,Jaccard average linkage (stratified sample),4316,Analytics Engineers,4490054856,data_bi,Lead Analytics Engineer,5
+six_categories,Jaccard average linkage (stratified sample),4346,Analytics Engineers,4490568306,ai_ml,"Staff/Senior Analytics Engineer, Data Science & Analytics (DSA)",5
+six_categories,Jaccard average linkage (stratified sample),4374,Mobile App Developer,4444735405,software,"Principal iOS Engineer, New York",5
+six_categories,Jaccard average linkage (stratified sample),4505,Computer Vision Engineer,4484781492,ai_ml,Machine Learning Engineer (TS/SCI),5
+six_categories,Jaccard average linkage (stratified sample),4511,Database+Administrator,4483079102,database_data,Senior Database Administrator,5
+six_categories,Jaccard average linkage (stratified sample),4597,Quality Assurance Automation Engineer; Software Test Engineer,4491586994,qa_testing,Sr. Software Engineer in Test,5
+six_categories,Jaccard average linkage (stratified sample),4658,Software Test Engineer,4489386967,qa_testing,QA Analyst - API - Remote,5
+six_categories,Jaccard average linkage (stratified sample),4694,Data Analyst; Reporting Analyst,4484740088,data_bi,Data Analyst,5
+six_categories,Jaccard average linkage (stratified sample),4731,Site Reliability Engineer,4489410700,cloud_devops,"Staff SRE, Site Experience",5
+six_categories,Jaccard average linkage (stratified sample),4751,Infrastructure Engineer,4486287263,cloud_devops,Senior System Engineer,5
+six_categories,Jaccard average linkage (stratified sample),4890,Software Engineer,4491031047,cyber_network,"Software Dev Engineer II, Access Management Services, Amazon Foundational Security Services",5
+six_categories,Jaccard average linkage (stratified sample),4901,Software Engineer,4469205601,software,"Software Development Engineer II, AWS WorkSpaces, AWS WorkSpaces Control Plane Backend",5
+six_categories,Jaccard average linkage (stratified sample),4908,Full Stack Developer; Software Engineer,4482254339,software,Senior Full Stack Engineer,5
+six_categories,Jaccard average linkage (stratified sample),4914,Machine Learning Engineer,4483326662,ai_ml,Machine Learning Engineer 4 - Machine Learning Experiences (MLX),5
+six_categories,Jaccard average linkage (stratified sample),4923,Quality Assurance Engineer; Software Test Engineer,4477323250,qa_testing,Sr. QA Test Engineer (Quality Assurance),5
+six_categories,Jaccard average linkage (stratified sample),5000,Data Scientist,4475780652,ai_ml,Data Scientist-Sr,5
+six_categories,Jaccard average linkage (stratified sample),5033,Database Developer,4491416969,database_data,SQL Server developer,5
+six_categories,Jaccard average linkage (stratified sample),5036,Devops Engineer,4492720508,cloud_devops,DevOps Software Engineer - TS/SCI Cleared,5
+six_categories,Jaccard average linkage (stratified sample),5075,Analytics Engineers,4484905514,data_bi,Staff Business Analytics Engineer,5
+six_categories,Jaccard average linkage (stratified sample),5093,Infrastructure Engineer,4487791131,cloud_devops,"Platform Engineer, Senior",5
+six_categories,Jaccard average linkage (stratified sample),5102,Site Reliability Engineer,4488704521,cloud_devops,"Senior Member of Technical Staff, Platform Engineer (Infra)",5
+six_categories,Jaccard average linkage (stratified sample),5104,Data Analyst,4486810203,data_bi,Enterprise Data Analyst,5
+six_categories,Jaccard average linkage (stratified sample),5118,Software Test Engineer,4484235968,qa_testing,Quality Assurance Analyst I,5
+six_categories,Jaccard average linkage (stratified sample),5132,Business Intelligence Analyst,4481031344,data_bi,Business Intelligence Manager (IC),5
+six_categories,Jaccard average linkage (stratified sample),5155,Site Reliability Engineer,4446297009,cloud_devops,Site Reliability Engineer Graduate (Global SRE) - 2027 Start,5
+six_categories,Jaccard average linkage (stratified sample),5160,Data Analyst,4491553980,data_bi,Data Analyst - Data Center,5
+six_categories,Jaccard average linkage (stratified sample),5208,Mobile App Developer,4489694655,software,"Software Engineer, Mobile",5
+six_categories,Jaccard average linkage (stratified sample),5220,Data Scientist,4467274164,ai_ml,Senior Data Scientist,5
+six_categories,Jaccard average linkage (stratified sample),5231,Back End Developer,4488812512,software,"Sr. Software Engineer, Robotaxi & Optimus",5
+six_categories,Jaccard average linkage (stratified sample),5301,Computer Vision Engineer,4491854915,ai_ml,Computer Vision Engineer,5
+six_categories,Jaccard average linkage (stratified sample),5342,Frontend Developer,4487345915,software,React/Nodejs Developer,5
+six_categories,Jaccard average linkage (stratified sample),5343,Cloud Engineer; Platform Engineer,4492910941,cloud_devops,AWS Cloud Engineer - Software Engineering Solutions - Top Secret Clearance,5
+six_categories,Jaccard average linkage (stratified sample),5344,Reporting Analyst,4489107527,data_bi,Client Reporting Senior Analyst- Global Credit Operations,5
+six_categories,Jaccard average linkage (stratified sample),5378,Devops Engineer,4487773708,cloud_devops,"DevOps Engineer, Senior",5
+six_categories,Jaccard average linkage (stratified sample),5452,Mobile App Developer,4480489824,software,iOS Software Engineer III,5
+six_categories,Jaccard average linkage (stratified sample),5531,Quality Assurance Automation Engineer,4487443766,qa_testing,Sr Software Test Automation Engineer,5
+six_categories,Jaccard average linkage (stratified sample),5550,NLP Engineer,4439913104,ai_ml,AI Engineer - Automated Channels Transformation,5
+six_categories,Jaccard average linkage (stratified sample),5560,Site Reliability Engineer,4487261111,cloud_devops,Sr. Site Reliability Engineer - Digital Assets,5
+six_categories,Jaccard average linkage (stratified sample),5574,Full Stack Developer,4490463629,software,"Senior Software Engineer, Full Stack - Product Engineering",5
+six_categories,Jaccard average linkage (stratified sample),5600,AI Engineer; Machine Learning Engineer,4489050949,ai_ml,AI Engineer,5
+six_categories,Jaccard average linkage (stratified sample),5606,Data Analyst,4490969387,data_bi,Senior Clinical Data Analyst,5
+six_categories,Jaccard average linkage (stratified sample),5630,Full Stack Developer,4476526659,software,"Application Software Engineer, Employee Experience",5
+six_categories,Jaccard average linkage (stratified sample),5672,Cloud Engineer; Platform Engineer,4480800052,cloud_devops,AWS Cloud Engineer - Software Engineering - Top Secret Clearance,5
+six_categories,Jaccard average linkage (stratified sample),5708,Quality Assurance Automation Engineer; Quality Assurance Engineer; Software Test Engineer,4487548896,qa_testing,Sr. Software QA Engineer,5
+six_categories,Jaccard average linkage (stratified sample),5808,Data Architect,4479409797,database_data,"Sr. Architect, IT-Data Architecture",5
+six_categories,Jaccard average linkage (stratified sample),5834,Data Scientist,4460621531,ai_ml,"Senior Data Scientist, Home Lending",5
+six_categories,Jaccard average linkage (stratified sample),5866,Software Test Engineer,4483281688,qa_testing,Software Development Engineer in Test (SDET),5
+six_categories,Jaccard average linkage (stratified sample),5937,AI Engineer,4449534864,ai_ml,Machine Learning Engineer Graduate (E-Commerce) - 2027 Start,5
+six_categories,Jaccard average linkage (stratified sample),5951,Computer Vision Engineer,4446285190,ai_ml,Algorithm Engineer (Image Processing/Computer Vision),5
+six_categories,Jaccard average linkage (stratified sample),5957,Back End Developer,4351127032,software,Senior Software Engineer,5
+six_categories,Jaccard average linkage (stratified sample),5976,Database Developer,4488992293,database_data,Lead Oracle Developer,5
+six_categories,Jaccard average linkage (stratified sample),6006,Database+Administrator,4490767315,database_data,TCEQ - Sr. Database Administrator,5
+six_categories,Jaccard average linkage (stratified sample),6020,Cloud Engineer; Infrastructure Engineer,4490149555,cloud_devops,Systems Engineer II - Cloud Engineer,5
+six_categories,Jaccard average linkage (stratified sample),6035,Quality Assurance Engineer; Software Test Engineer,4466251228,qa_testing,Quality Assurance Automation Engineer,5
+six_categories,Jaccard average linkage (stratified sample),6064,Site Reliability Engineer,4488457308,cloud_devops,Principal Site Reliability Engineer,5
+six_categories,Jaccard average linkage (stratified sample),6099,Data Scientist,4487792073,ai_ml,"Data Scientist, Mid",5
+six_categories,Jaccard average linkage (stratified sample),6106,Sales Force Developer,4490774331,enterprise_it,"Salesforce Engineer , Amazon Leo Government",5
+six_categories,Jaccard average linkage (stratified sample),6153,Business Intelligence Analyst; Reporting Analyst,4490903493,data_bi,Financial Systems and Business Intelligence Analyst,5
+six_categories,Jaccard average linkage (stratified sample),6161,Business Intelligence Analyst; Reporting Analyst,4492231208,data_bi,Business Intelligence Analyst,5
+six_categories,Jaccard average linkage (stratified sample),6174,Business Intelligence Analyst,4485604656,data_bi,Business Intelligence Analyst,5
+six_categories,Jaccard average linkage (stratified sample),6193,NLP Engineer,4481799283,ai_ml,Associate Generative AI Engineer,5
+six_categories,Jaccard average linkage (stratified sample),6229,Computer Vision Engineer,4483142615,ai_ml,"Senior Staff Software Engineer, Perception",5
+six_categories,Jaccard average linkage (stratified sample),6253,Site Reliability Engineer,4490776004,cloud_devops,"Site Reliability Engineer, Tech Infra",5
+six_categories,Jaccard average linkage (stratified sample),6258,Quality Assurance Automation Engineer,4490789273,software,Senior Software Quality Engineer (Rest Assured or Karate),5
+six_categories,Jaccard average linkage (stratified sample),6265,Business Intelligence Developer,4491882743,data_bi,Business Intelligence Developer,5
+six_categories,Jaccard average linkage (stratified sample),6294,NLP Engineer,4490928245,ai_ml,Sr. AI Engineer - NYC NY,5
+six_categories,Jaccard average linkage (stratified sample),6309,Database+Administrator,4490110434,database_data,Application Database Administrator-RDBMS,5
+six_categories,Jaccard average linkage (stratified sample),6320,Frontend Developer,4476052226,software,Frontend Web Developer,5
+six_categories,Jaccard average linkage (stratified sample),6343,Cloud Engineer,4479356812,cloud_devops,"Sr. Cloud Engineer (AWS, GCP)",5
+six_categories,Jaccard average linkage (stratified sample),6344,Quality Assurance Engineer; Software Test Engineer,4479050037,qa_testing,Lead Test Engineer,5
+six_categories,Jaccard average linkage (stratified sample),6385,Business Intelligence Analyst; Data Analyst,4488960799,data_bi,Data Analyst Sr - E3,5
+six_categories,Jaccard average linkage (stratified sample),6396,Cloud Engineer,4469609767,cloud_devops,Cloud Platform Engineer,5
+six_categories,Jaccard average linkage (stratified sample),6515,Quality Assurance Engineer; Software Test Engineer,4481382949,qa_testing,QA Engineer,5
+six_categories,Jaccard average linkage (stratified sample),6529,Reporting Analyst,4480532502,data_bi,ESG Data Analyst,5
+six_categories,Jaccard average linkage (stratified sample),6530,Infrastructure Engineer,4492420342,cloud_devops,Cloud Engineer,5
+six_categories,Jaccard average linkage (stratified sample),1076,Mobile App Developer,4447908313,software,Software Engineer/Mobile Engineer Graduate (Ads Core Demonstration) - 2027 Start,6
+six_categories,Jaccard average linkage (stratified sample),1103,Mobile App Developer,4477736092,software,"Senior iOS Engineer, Crypto Perpetuals",6
+six_categories,Jaccard average linkage (stratified sample),2890,Mobile App Developer,4491071677,software,"Software Dev Engineer II, Prime Video Ads",6
+six_categories,Jaccard average linkage (stratified sample),3466,Quality Assurance Engineer; Software Test Engineer,4455797482,qa_testing,Quality Assurance Engineer II - AMZ27490.1,6
+six_categories,Jaccard average linkage (stratified sample),64,Cybersecurity Analyst; Information Security Analyst,4491438915,cyber_network,Cyber Security Analyst,7
+six_categories,Jaccard average linkage (stratified sample),172,Cybersecurity Analyst; Information Security Analyst,4456582141,cyber_network,(USA) Senior Intrusion Analyst,7
+six_categories,Jaccard average linkage (stratified sample),405,Platform Engineer,4453511585,software,"Senior Software Engineer, Federal Platform",7
+six_categories,Jaccard average linkage (stratified sample),462,Network Engineer,4426691070,cyber_network,Network Engineer III,7
+six_categories,Jaccard average linkage (stratified sample),636,Security Engineeer,4483585150,cyber_network,Senior Software Engineer (Security Team),7
+six_categories,Jaccard average linkage (stratified sample),659,Network Engineer,4479849640,cyber_network,Senior Network Engineer,7
+six_categories,Jaccard average linkage (stratified sample),1007,Network Engineer,4484150202,cyber_network,Network Engineer,7
+six_categories,Jaccard average linkage (stratified sample),1033,Network Engineer,4479796882,cyber_network,Sr. Network Engineer,7
+six_categories,Jaccard average linkage (stratified sample),1044,Cybersecurity Analyst; Information Security Analyst,4490929882,cyber_network,IT Security Analyst,7
+six_categories,Jaccard average linkage (stratified sample),1079,Security Engineeer,4492020899,cyber_network,Senior Cyber Security Engineer,7
+six_categories,Jaccard average linkage (stratified sample),1148,Cybersecurity Analyst; Information Security Analyst,4424433928,cyber_network,Senior CND Analyst,7
+six_categories,Jaccard average linkage (stratified sample),1314,Security Engineeer,4446865245,cyber_network,Cybersecurity Engineer II (application security),7
+six_categories,Jaccard average linkage (stratified sample),1398,Network Engineer,4472776114,cyber_network,Network Transport Engineer,7
+six_categories,Jaccard average linkage (stratified sample),1607,Cybersecurity Analyst; Information Security Analyst,4465231702,cyber_network,Senior Cybersecurity Analyst,7
+six_categories,Jaccard average linkage (stratified sample),2016,Cybersecurity Analyst; Information Security Analyst,4484810983,cyber_network,Cybersecurity Analyst,7
+six_categories,Jaccard average linkage (stratified sample),2171,Cloud Engineer; Infrastructure Engineer; Platform Engineer,4482002997,cloud_devops,Senior Cloud Engineer,7
+six_categories,Jaccard average linkage (stratified sample),2229,Security Engineeer,4470679230,cyber_network,Security Engineer,7
+six_categories,Jaccard average linkage (stratified sample),2243,Network Engineer,4488017586,cyber_network,Senior Network Engineer,7
+six_categories,Jaccard average linkage (stratified sample),2254,Security Engineeer,4488967798,cyber_network,Cyber Systems Security Engineering Sr,7
+six_categories,Jaccard average linkage (stratified sample),2441,Network Engineer,4466503896,cyber_network,Cisco Network Engineer,7
+six_categories,Jaccard average linkage (stratified sample),2527,Security Engineeer,4465183574,cyber_network,Cybersecurity Engineer,7
+six_categories,Jaccard average linkage (stratified sample),2585,Network Engineer,4484252233,cyber_network,Principal Network Engineer,7
+six_categories,Jaccard average linkage (stratified sample),2823,Network Engineer,4467142046,cyber_network,Senior Network Engineer,7
+six_categories,Jaccard average linkage (stratified sample),3198,Infrastructure Engineer,4439426465,cloud_devops,Platform Infrastructure Engineer,7
+six_categories,Jaccard average linkage (stratified sample),3248,Security Engineeer,4489563984,cyber_network,Cyber Systems Security Engineering Sr - E3,7
+six_categories,Jaccard average linkage (stratified sample),3281,Security Engineeer,4486538165,cyber_network,"Engineer, Cybersecurity",7
+six_categories,Jaccard average linkage (stratified sample),3547,Cloud Engineer; Infrastructure Engineer,4487791170,cloud_devops,AWS CloudOps Engineer,7
+six_categories,Jaccard average linkage (stratified sample),3613,Software Engineer,4455915521,software,"Software Development Engineer II, AWS WorkSpaces",7
+six_categories,Jaccard average linkage (stratified sample),4139,Cybersecurity Analyst,4483717158,cyber_network,Senior Security Operations Analyst III,7
+six_categories,Jaccard average linkage (stratified sample),4187,Database+Administrator,4487954768,database_data,Progress OpenEdge Database Administrator (DBA) - 71210151,7
+six_categories,Jaccard average linkage (stratified sample),4376,Network Engineer,4487979422,cyber_network,"Network Engineer (Palo Alto, Cisco, Azure)",7
+six_categories,Jaccard average linkage (stratified sample),4447,Network Engineer,4477011519,cyber_network,Senior Network Engineer,7
+six_categories,Jaccard average linkage (stratified sample),4539,Information Security Analyst,4480520038,cyber_network,Senior Information Security Analyst,7
+six_categories,Jaccard average linkage (stratified sample),4600,Network Engineer,4464875800,cyber_network,Senior Network Engineer II,7
+six_categories,Jaccard average linkage (stratified sample),4891,Cybersecurity Analyst; Information Security Analyst,4485674412,cyber_network,Senior SOC Operations Analyst (DoD TS Clearance),7
+six_categories,Jaccard average linkage (stratified sample),5092,Security Engineeer,4491725560,cyber_network,Senior Security Engineer,7
+six_categories,Jaccard average linkage (stratified sample),5271,Infrastructure Engineer,4492821090,cloud_devops,System Engineer,7
+six_categories,Jaccard average linkage (stratified sample),5355,Cybersecurity Analyst; Information Security Analyst,4485791054,cyber_network,Senior IT Security Analyst,7
+six_categories,Jaccard average linkage (stratified sample),5692,Network Engineer,4472017793,cyber_network,"Network Engineer - Mid-SR, TS/SCI with FSP - $150K-$270K + 15% 401k",7
+six_categories,Jaccard average linkage (stratified sample),5763,Cybersecurity Analyst; Information Security Analyst,4465151560,cyber_network,"Sr. Analyst, Cybersecurity",7
+six_categories,Jaccard average linkage (stratified sample),6054,Network Engineer,4465123636,cyber_network,Network Engineer T4,7
+six_categories,Jaccard average linkage (stratified sample),6522,Network Engineer,4482004085,cyber_network,Senior Network Engineer,7

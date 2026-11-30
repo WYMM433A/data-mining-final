@@ -1,0 +1,11 @@
+category_view,algorithm,sampled_groups,k,jaccard_silhouette,family_purity_after_clustering,family_NMI_after_clustering
+four_categories,Jaccard average linkage (stratified sample),320,5,0.0551,0.1469,0.088
+four_categories,Jaccard average linkage (stratified sample),320,8,0.0561,0.1531,0.099
+four_categories,Jaccard average linkage (stratified sample),320,10,0.0569,0.1531,0.0968
+four_categories,Jaccard average linkage (stratified sample),320,12,0.0638,0.1656,0.1201
+four_categories,Jaccard average linkage (stratified sample),320,15,0.0577,0.1875,0.1482
+six_categories,Jaccard average linkage (stratified sample),320,5,0.033,0.175,0.1266
+six_categories,Jaccard average linkage (stratified sample),320,8,0.0452,0.3625,0.407
+six_categories,Jaccard average linkage (stratified sample),320,10,0.0474,0.3656,0.4005
+six_categories,Jaccard average linkage (stratified sample),320,12,0.0653,0.4813,0.4835
+six_categories,Jaccard average linkage (stratified sample),320,15,0.0866,0.6781,0.6074

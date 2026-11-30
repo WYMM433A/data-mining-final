@@ -1,0 +1,413 @@
+category_view,cluster,keyword,keyword_description_groups,keyword_share_of_cluster,job_family,family_description_groups,family_share_of_cluster
+four_categories,0,Network Engineer,206,0.3718,cyber_network,383,0.6913
+four_categories,0,Infrastructure Engineer,132,0.2383,cloud_devops,143,0.2581
+four_categories,0,Information Security Analyst,92,0.1661,qa_testing,10,0.0181
+four_categories,0,Cybersecurity Analyst,88,0.1588,database_data,9,0.0162
+four_categories,0,Security Engineeer,74,0.1336,software,6,0.0108
+four_categories,0,Cloud Engineer,22,0.0397,ai_ml,2,0.0036
+four_categories,0,Database+Administrator,8,0.0144,data_bi,1,0.0018
+four_categories,0,Software Test Engineer,7,0.0126,,,
+four_categories,0,Quality Assurance Engineer,7,0.0126,,,
+four_categories,0,Devops Engineer,6,0.0108,,,
+four_categories,0,Quality Assurance Automation Engineer,4,0.0072,,,
+four_categories,0,Back End Developer,2,0.0036,,,
+four_categories,0,Site Reliability Engineer,2,0.0036,,,
+four_categories,0,Platform Engineer,2,0.0036,,,
+four_categories,0,AI Engineer,1,0.0018,,,
+four_categories,0,Computer Vision Engineer,1,0.0018,,,
+four_categories,0,Data Architect,1,0.0018,,,
+four_categories,0,Mobile App Developer,1,0.0018,,,
+four_categories,0,Data Analyst,1,0.0018,,,
+four_categories,0,Reporting Analyst,1,0.0018,,,
+four_categories,0,Software Engineer,1,0.0018,,,
+four_categories,1,Analytics Engineers,155,0.3326,database_data,227,0.4871
+four_categories,1,Data Architect,111,0.2382,data_bi,185,0.397
+four_categories,1,Data Engineer,78,0.1674,ai_ml,40,0.0858
+four_categories,1,Business Intelligence Developer,31,0.0665,software,10,0.0215
+four_categories,1,Data Analyst,29,0.0622,qa_testing,2,0.0043
+four_categories,1,Data Scientist,24,0.0515,cyber_network,1,0.0021
+four_categories,1,Business Intelligence Analyst,23,0.0494,cloud_devops,1,0.0021
+four_categories,1,Database Developer,10,0.0215,,,
+four_categories,1,Reporting Analyst,9,0.0193,,,
+four_categories,1,AI Engineer,6,0.0129,,,
+four_categories,1,Machine Learning Engineer,4,0.0086,,,
+four_categories,1,Database+Administrator,3,0.0064,,,
+four_categories,1,NLP Engineer,2,0.0043,,,
+four_categories,1,Back End Developer,1,0.0021,,,
+four_categories,1,Frontend Developer,1,0.0021,,,
+four_categories,1,Full Stack Developer,1,0.0021,,,
+four_categories,1,Mobile App Developer,1,0.0021,,,
+four_categories,1,Quality Assurance Automation Engineer,1,0.0021,,,
+four_categories,1,Quality Assurance Engineer,1,0.0021,,,
+four_categories,1,Sales Force Developer,1,0.0021,,,
+four_categories,1,Software Engineer,1,0.0021,,,
+four_categories,2,Frontend Developer,227,0.5136,software,394,0.8914
+four_categories,2,Full Stack Developer,113,0.2557,ai_ml,14,0.0317
+four_categories,2,Mobile App Developer,30,0.0679,cloud_devops,12,0.0271
+four_categories,2,Software Engineer,21,0.0475,qa_testing,10,0.0226
+four_categories,2,Back End Developer,10,0.0226,cyber_network,7,0.0158
+four_categories,2,Platform Engineer,7,0.0158,database_data,4,0.009
+four_categories,2,NLP Engineer,7,0.0158,data_bi,1,0.0023
+four_categories,2,Quality Assurance Engineer,7,0.0158,,,
+four_categories,2,Software Test Engineer,7,0.0158,,,
+four_categories,2,Quality Assurance Automation Engineer,6,0.0136,,,
+four_categories,2,Security Engineeer,5,0.0113,,,
+four_categories,2,Site Reliability Engineer,5,0.0113,,,
+four_categories,2,AI Engineer,4,0.009,,,
+four_categories,2,Database Developer,4,0.009,,,
+four_categories,2,Data Scientist,2,0.0045,,,
+four_categories,2,Business Intelligence Analyst,1,0.0023,,,
+four_categories,2,Cloud Engineer,1,0.0023,,,
+four_categories,2,Infrastructure Engineer,1,0.0023,,,
+four_categories,2,Data Analyst,1,0.0023,,,
+four_categories,2,Computer Vision Engineer,1,0.0023,,,
+four_categories,3,Database+Administrator,214,0.1656,database_data,496,0.3839
+four_categories,3,Database Developer,212,0.1641,software,185,0.1432
+four_categories,3,Cybersecurity Analyst,85,0.0658,ai_ml,180,0.1393
+four_categories,3,Information Security Analyst,81,0.0627,cyber_network,176,0.1362
+four_categories,3,Back End Developer,80,0.0619,enterprise_it,86,0.0666
+four_categories,3,NLP Engineer,72,0.0557,cloud_devops,60,0.0464
+four_categories,3,Data Architect,59,0.0457,data_bi,55,0.0426
+four_categories,3,ERP Consultant,52,0.0402,qa_testing,54,0.0418
+four_categories,3,Data Engineer,51,0.0395,,,
+four_categories,3,Data Scientist,47,0.0364,,,
+four_categories,3,Security Engineeer,47,0.0364,,,
+four_categories,3,AI Engineer,43,0.0333,,,
+four_categories,3,Full Stack Developer,41,0.0317,,,
+four_categories,3,SAP Consultant,36,0.0279,,,
+four_categories,3,Site Reliability Engineer,35,0.0271,,,
+four_categories,3,Software Engineer,33,0.0255,,,
+four_categories,3,Software Test Engineer,30,0.0232,,,
+four_categories,3,Network Engineer,29,0.0224,,,
+four_categories,3,Quality Assurance Engineer,29,0.0224,,,
+four_categories,3,Machine Learning Engineer,25,0.0193,,,
+four_categories,3,Data Analyst,23,0.0178,,,
+four_categories,3,Quality Assurance Automation Engineer,22,0.017,,,
+four_categories,3,Computer Vision Engineer,17,0.0132,,,
+four_categories,3,Analytics Engineers,17,0.0132,,,
+four_categories,3,Business Intelligence Developer,17,0.0132,,,
+four_categories,3,Infrastructure Engineer,15,0.0116,,,
+four_categories,3,Mobile App Developer,14,0.0108,,,
+four_categories,3,Platform Engineer,11,0.0085,,,
+four_categories,3,Reporting Analyst,11,0.0085,,,
+four_categories,3,Business Intelligence Analyst,9,0.007,,,
+four_categories,3,Cloud Engineer,4,0.0031,,,
+four_categories,3,Devops Engineer,3,0.0023,,,
+four_categories,3,Frontend Developer,2,0.0015,,,
+four_categories,4,Computer Vision Engineer,131,0.4352,ai_ml,160,0.5316
+four_categories,4,Software Engineer,35,0.1163,software,67,0.2226
+four_categories,4,Site Reliability Engineer,29,0.0963,cloud_devops,35,0.1163
+four_categories,4,Back End Developer,16,0.0532,qa_testing,21,0.0698
+four_categories,4,Data Scientist,14,0.0465,cyber_network,12,0.0399
+four_categories,4,Software Test Engineer,13,0.0432,database_data,5,0.0166
+four_categories,4,NLP Engineer,12,0.0399,enterprise_it,1,0.0033
+four_categories,4,AI Engineer,11,0.0365,,,
+four_categories,4,Quality Assurance Automation Engineer,9,0.0299,,,
+four_categories,4,Security Engineeer,7,0.0233,,,
+four_categories,4,Platform Engineer,7,0.0233,,,
+four_categories,4,Quality Assurance Engineer,6,0.0199,,,
+four_categories,4,Machine Learning Engineer,6,0.0199,,,
+four_categories,4,Mobile App Developer,4,0.0133,,,
+four_categories,4,Analytics Engineers,3,0.01,,,
+four_categories,4,Frontend Developer,3,0.01,,,
+four_categories,4,Devops Engineer,2,0.0066,,,
+four_categories,4,Infrastructure Engineer,2,0.0066,,,
+four_categories,4,Network Engineer,2,0.0066,,,
+four_categories,4,Cybersecurity Analyst,1,0.0033,,,
+four_categories,4,Cloud Engineer,1,0.0033,,,
+four_categories,4,Database Developer,1,0.0033,,,
+four_categories,4,Data Architect,1,0.0033,,,
+four_categories,4,Information Security Analyst,1,0.0033,,,
+four_categories,4,Sales Force Developer,1,0.0033,,,
+four_categories,5,Quality Assurance Automation Engineer,189,0.6117,qa_testing,280,0.9061
+four_categories,5,Software Test Engineer,163,0.5275,software,21,0.068
+four_categories,5,Quality Assurance Engineer,133,0.4304,ai_ml,4,0.0129
+four_categories,5,Software Engineer,5,0.0162,database_data,2,0.0065
+four_categories,5,Back End Developer,4,0.0129,cloud_devops,1,0.0032
+four_categories,5,Full Stack Developer,2,0.0065,enterprise_it,1,0.0032
+four_categories,5,Data Engineer,2,0.0065,,,
+four_categories,5,Database Developer,2,0.0065,,,
+four_categories,5,AI Engineer,1,0.0032,,,
+four_categories,5,Frontend Developer,1,0.0032,,,
+four_categories,5,Mobile App Developer,1,0.0032,,,
+four_categories,5,Site Reliability Engineer,1,0.0032,,,
+four_categories,6,Mobile App Developer,162,0.8804,software,179,0.9728
+four_categories,6,Software Engineer,9,0.0489,cloud_devops,3,0.0163
+four_categories,6,Back End Developer,9,0.0489,ai_ml,1,0.0054
+four_categories,6,Full Stack Developer,5,0.0272,qa_testing,1,0.0054
+four_categories,6,Site Reliability Engineer,3,0.0163,,,
+four_categories,6,Computer Vision Engineer,1,0.0054,,,
+four_categories,6,Quality Assurance Automation Engineer,1,0.0054,,,
+four_categories,7,Sales Force Developer,172,0.9556,enterprise_it,171,0.95
+four_categories,7,Quality Assurance Engineer,2,0.0111,qa_testing,3,0.0167
+four_categories,7,Quality Assurance Automation Engineer,2,0.0111,software,3,0.0167
+four_categories,7,AI Engineer,1,0.0056,ai_ml,1,0.0056
+four_categories,7,ERP Consultant,1,0.0056,cyber_network,1,0.0056
+four_categories,7,Machine Learning Engineer,1,0.0056,data_bi,1,0.0056
+four_categories,7,Full Stack Developer,1,0.0056,,,
+four_categories,7,Reporting Analyst,1,0.0056,,,
+four_categories,7,Security Engineeer,1,0.0056,,,
+four_categories,7,Software Test Engineer,1,0.0056,,,
+four_categories,8,Reporting Analyst,159,0.2799,data_bi,459,0.8081
+four_categories,8,Business Intelligence Analyst,154,0.2711,database_data,62,0.1092
+four_categories,8,Data Analyst,150,0.2641,ai_ml,15,0.0264
+four_categories,8,Business Intelligence Developer,150,0.2641,enterprise_it,13,0.0229
+four_categories,8,Data Architect,25,0.044,qa_testing,6,0.0106
+four_categories,8,Analytics Engineers,25,0.044,cyber_network,6,0.0106
+four_categories,8,Database Developer,18,0.0317,software,6,0.0106
+four_categories,8,Data Scientist,11,0.0194,cloud_devops,1,0.0018
+four_categories,8,Data Engineer,9,0.0158,,,
+four_categories,8,Quality Assurance Engineer,5,0.0088,,,
+four_categories,8,Information Security Analyst,4,0.007,,,
+four_categories,8,Sales Force Developer,4,0.007,,,
+four_categories,8,SAP Consultant,3,0.0053,,,
+four_categories,8,Cybersecurity Analyst,3,0.0053,,,
+four_categories,8,Security Engineeer,2,0.0035,,,
+four_categories,8,ERP Consultant,2,0.0035,,,
+four_categories,8,Back End Developer,1,0.0018,,,
+four_categories,8,Database+Administrator,1,0.0018,,,
+four_categories,9,Computer Vision Engineer,122,0.338,ai_ml,352,0.9751
+four_categories,9,Machine Learning Engineer,118,0.3269,software,4,0.0111
+four_categories,9,AI Engineer,82,0.2271,database_data,2,0.0055
+four_categories,9,NLP Engineer,68,0.1884,cloud_devops,1,0.0028
+four_categories,9,Data Scientist,22,0.0609,data_bi,1,0.0028
+four_categories,9,Data Engineer,1,0.0028,cyber_network,1,0.0028
+four_categories,9,Data Architect,1,0.0028,,,
+four_categories,9,Analytics Engineers,1,0.0028,,,
+four_categories,9,Platform Engineer,1,0.0028,,,
+four_categories,10,Site Reliability Engineer,215,0.1824,cloud_devops,776,0.6582
+four_categories,10,Devops Engineer,211,0.179,software,158,0.134
+four_categories,10,Cloud Engineer,197,0.1671,cyber_network,127,0.1077
+four_categories,10,Platform Engineer,157,0.1332,ai_ml,72,0.0611
+four_categories,10,Infrastructure Engineer,111,0.0941,database_data,29,0.0246
+four_categories,10,Security Engineeer,82,0.0696,qa_testing,13,0.011
+four_categories,10,Back End Developer,66,0.056,enterprise_it,3,0.0025
+four_categories,10,Software Engineer,44,0.0373,data_bi,1,0.0008
+four_categories,10,Full Stack Developer,39,0.0331,,,
+four_categories,10,AI Engineer,20,0.017,,,
+four_categories,10,Cybersecurity Analyst,19,0.0161,,,
+four_categories,10,Information Security Analyst,19,0.0161,,,
+four_categories,10,NLP Engineer,19,0.0161,,,
+four_categories,10,Network Engineer,18,0.0153,,,
+four_categories,10,Machine Learning Engineer,15,0.0127,,,
+four_categories,10,Database+Administrator,12,0.0102,,,
+four_categories,10,Software Test Engineer,9,0.0076,,,
+four_categories,10,Quality Assurance Engineer,6,0.0051,,,
+four_categories,10,Data Engineer,5,0.0042,,,
+four_categories,10,Quality Assurance Automation Engineer,4,0.0034,,,
+four_categories,10,Database Developer,4,0.0034,,,
+four_categories,10,Computer Vision Engineer,4,0.0034,,,
+four_categories,10,Data Architect,4,0.0034,,,
+four_categories,10,Data Scientist,3,0.0025,,,
+four_categories,10,Frontend Developer,2,0.0017,,,
+four_categories,10,Mobile App Developer,2,0.0017,,,
+four_categories,10,Sales Force Developer,1,0.0008,,,
+four_categories,11,Data Scientist,110,0.3679,ai_ml,150,0.5017
+four_categories,11,Data Analyst,66,0.2207,data_bi,113,0.3779
+four_categories,11,Analytics Engineers,25,0.0836,database_data,16,0.0535
+four_categories,11,Business Intelligence Analyst,25,0.0836,cyber_network,7,0.0234
+four_categories,11,Machine Learning Engineer,17,0.0569,software,7,0.0234
+four_categories,11,Reporting Analyst,13,0.0435,qa_testing,6,0.0201
+four_categories,11,NLP Engineer,12,0.0401,,,
+four_categories,11,AI Engineer,11,0.0368,,,
+four_categories,11,Business Intelligence Developer,11,0.0368,,,
+four_categories,11,Computer Vision Engineer,6,0.0201,,,
+four_categories,11,Data Architect,5,0.0167,,,
+four_categories,11,Database Developer,5,0.0167,,,
+four_categories,11,Cybersecurity Analyst,4,0.0134,,,
+four_categories,11,Quality Assurance Engineer,4,0.0134,,,
+four_categories,11,Data Engineer,4,0.0134,,,
+four_categories,11,Information Security Analyst,4,0.0134,,,
+four_categories,11,Back End Developer,3,0.01,,,
+four_categories,11,Database+Administrator,3,0.01,,,
+four_categories,11,Quality Assurance Automation Engineer,2,0.0067,,,
+four_categories,11,Software Test Engineer,2,0.0067,,,
+four_categories,11,Network Engineer,1,0.0033,,,
+four_categories,11,Platform Engineer,1,0.0033,,,
+four_categories,11,Software Engineer,1,0.0033,,,
+six_categories,0,Database+Administrator,230,0.4968,database_data,393,0.8488
+six_categories,0,Database Developer,194,0.419,software,25,0.054
+six_categories,0,Infrastructure Engineer,11,0.0238,cloud_devops,13,0.0281
+six_categories,0,Software Test Engineer,10,0.0216,data_bi,11,0.0238
+six_categories,0,Data Engineer,5,0.0108,qa_testing,10,0.0216
+six_categories,0,Quality Assurance Engineer,5,0.0108,enterprise_it,7,0.0151
+six_categories,0,Business Intelligence Developer,5,0.0108,cyber_network,4,0.0086
+six_categories,0,Back End Developer,5,0.0108,,,
+six_categories,0,Quality Assurance Automation Engineer,4,0.0086,,,
+six_categories,0,Data Architect,4,0.0086,,,
+six_categories,0,Software Engineer,3,0.0065,,,
+six_categories,0,Reporting Analyst,3,0.0065,,,
+six_categories,0,Cybersecurity Analyst,2,0.0043,,,
+six_categories,0,Analytics Engineers,2,0.0043,,,
+six_categories,0,Information Security Analyst,2,0.0043,,,
+six_categories,0,Data Analyst,2,0.0043,,,
+six_categories,0,Network Engineer,2,0.0043,,,
+six_categories,0,Devops Engineer,1,0.0022,,,
+six_categories,0,Full Stack Developer,1,0.0022,,,
+six_categories,0,SAP Consultant,1,0.0022,,,
+six_categories,1,Sales Force Developer,173,0.6732,enterprise_it,249,0.9689
+six_categories,1,ERP Consultant,52,0.2023,qa_testing,4,0.0156
+six_categories,1,SAP Consultant,37,0.144,software,2,0.0078
+six_categories,1,Quality Assurance Engineer,4,0.0156,ai_ml,1,0.0039
+six_categories,1,Database Developer,2,0.0078,data_bi,1,0.0039
+six_categories,1,Data Architect,1,0.0039,,,
+six_categories,1,AI Engineer,1,0.0039,,,
+six_categories,1,Business Intelligence Developer,1,0.0039,,,
+six_categories,1,Quality Assurance Automation Engineer,1,0.0039,,,
+six_categories,1,Machine Learning Engineer,1,0.0039,,,
+six_categories,1,Full Stack Developer,1,0.0039,,,
+six_categories,1,Software Test Engineer,1,0.0039,,,
+six_categories,2,Data Scientist,212,0.5922,ai_ml,246,0.6872
+six_categories,2,Data Analyst,49,0.1369,data_bi,84,0.2346
+six_categories,2,Analytics Engineers,25,0.0698,software,12,0.0335
+six_categories,2,Machine Learning Engineer,24,0.067,database_data,7,0.0196
+six_categories,2,Business Intelligence Analyst,11,0.0307,cyber_network,5,0.014
+six_categories,2,Business Intelligence Developer,9,0.0251,qa_testing,4,0.0112
+six_categories,2,Back End Developer,7,0.0196,,,
+six_categories,2,AI Engineer,7,0.0196,,,
+six_categories,2,Reporting Analyst,5,0.014,,,
+six_categories,2,NLP Engineer,5,0.014,,,
+six_categories,2,Mobile App Developer,5,0.014,,,
+six_categories,2,Quality Assurance Engineer,3,0.0084,,,
+six_categories,2,Software Test Engineer,3,0.0084,,,
+six_categories,2,Software Engineer,3,0.0084,,,
+six_categories,2,Data Architect,2,0.0056,,,
+six_categories,2,Database Developer,2,0.0056,,,
+six_categories,2,Data Engineer,2,0.0056,,,
+six_categories,2,Computer Vision Engineer,1,0.0028,,,
+six_categories,2,Frontend Developer,1,0.0028,,,
+six_categories,2,Security Engineeer,1,0.0028,,,
+six_categories,3,Data Analyst,193,0.3509,data_bi,501,0.9109
+six_categories,3,Reporting Analyst,184,0.3345,database_data,24,0.0436
+six_categories,3,Business Intelligence Analyst,182,0.3309,ai_ml,8,0.0145
+six_categories,3,Business Intelligence Developer,126,0.2291,qa_testing,5,0.0091
+six_categories,3,Analytics Engineers,18,0.0327,enterprise_it,5,0.0091
+six_categories,3,Database Developer,12,0.0218,software,5,0.0091
+six_categories,3,Data Scientist,5,0.0091,cyber_network,2,0.0036
+six_categories,3,Quality Assurance Engineer,4,0.0073,,,
+six_categories,3,Data Architect,3,0.0055,,,
+six_categories,3,Information Security Analyst,2,0.0036,,,
+six_categories,3,Cybersecurity Analyst,1,0.0018,,,
+six_categories,3,Data Engineer,1,0.0018,,,
+six_categories,3,SAP Consultant,1,0.0018,,,
+six_categories,3,Sales Force Developer,1,0.0018,,,
+six_categories,3,Software Test Engineer,1,0.0018,,,
+six_categories,4,Data Architect,195,0.3081,database_data,389,0.6145
+six_categories,4,Analytics Engineers,180,0.2844,data_bi,217,0.3428
+six_categories,4,Data Engineer,138,0.218,software,10,0.0158
+six_categories,4,Business Intelligence Developer,68,0.1074,ai_ml,8,0.0126
+six_categories,4,Database Developer,29,0.0458,enterprise_it,6,0.0095
+six_categories,4,Data Analyst,25,0.0395,cyber_network,2,0.0032
+six_categories,4,Business Intelligence Analyst,19,0.03,cloud_devops,1,0.0016
+six_categories,4,Back End Developer,2,0.0032,,,
+six_categories,4,Database+Administrator,2,0.0032,,,
+six_categories,4,Reporting Analyst,2,0.0032,,,
+six_categories,4,Sales Force Developer,1,0.0016,,,
+six_categories,4,Software Engineer,1,0.0016,,,
+six_categories,5,Devops Engineer,220,0.2842,cloud_devops,663,0.8566
+six_categories,5,Cloud Engineer,213,0.2752,cyber_network,39,0.0504
+six_categories,5,Infrastructure Engineer,171,0.2209,software,39,0.0504
+six_categories,5,Platform Engineer,103,0.1331,database_data,18,0.0233
+six_categories,5,Site Reliability Engineer,55,0.0711,ai_ml,8,0.0103
+six_categories,5,Security Engineeer,31,0.0401,qa_testing,6,0.0078
+six_categories,5,Software Engineer,11,0.0142,data_bi,1,0.0013
+six_categories,5,Back End Developer,11,0.0142,,,
+six_categories,5,Database+Administrator,7,0.009,,,
+six_categories,5,Full Stack Developer,5,0.0065,,,
+six_categories,5,Software Test Engineer,4,0.0052,,,
+six_categories,5,Database Developer,4,0.0052,,,
+six_categories,5,Data Engineer,3,0.0039,,,
+six_categories,5,Network Engineer,2,0.0026,,,
+six_categories,5,Quality Assurance Engineer,2,0.0026,,,
+six_categories,5,Mobile App Developer,2,0.0026,,,
+six_categories,5,NLP Engineer,2,0.0026,,,
+six_categories,5,Quality Assurance Automation Engineer,2,0.0026,,,
+six_categories,5,AI Engineer,1,0.0013,,,
+six_categories,5,Computer Vision Engineer,1,0.0013,,,
+six_categories,5,Frontend Developer,1,0.0013,,,
+six_categories,6,Computer Vision Engineer,279,0.4003,ai_ml,664,0.9527
+six_categories,6,NLP Engineer,174,0.2496,software,29,0.0416
+six_categories,6,AI Engineer,157,0.2253,cyber_network,2,0.0029
+six_categories,6,Machine Learning Engineer,154,0.2209,database_data,2,0.0029
+six_categories,6,Data Scientist,14,0.0201,,,
+six_categories,6,Site Reliability Engineer,3,0.0043,,,
+six_categories,6,Back End Developer,2,0.0029,,,
+six_categories,6,Full Stack Developer,2,0.0029,,,
+six_categories,6,Data Engineer,1,0.0014,,,
+six_categories,6,Data Architect,1,0.0014,,,
+six_categories,6,Infrastructure Engineer,1,0.0014,,,
+six_categories,6,Mobile App Developer,1,0.0014,,,
+six_categories,6,Platform Engineer,1,0.0014,,,
+six_categories,6,Security Engineeer,1,0.0014,,,
+six_categories,6,Software Engineer,1,0.0014,,,
+six_categories,7,Network Engineer,252,0.766,cyber_network,271,0.8237
+six_categories,7,Infrastructure Engineer,49,0.1489,cloud_devops,47,0.1429
+six_categories,7,Cybersecurity Analyst,9,0.0274,qa_testing,10,0.0304
+six_categories,7,Quality Assurance Engineer,8,0.0243,software,1,0.003
+six_categories,7,Information Security Analyst,8,0.0243,,,
+six_categories,7,Security Engineeer,5,0.0152,,,
+six_categories,7,Cloud Engineer,4,0.0122,,,
+six_categories,7,Quality Assurance Automation Engineer,4,0.0122,,,
+six_categories,7,Software Test Engineer,4,0.0122,,,
+six_categories,8,Quality Assurance Automation Engineer,216,0.5714,qa_testing,341,0.9021
+six_categories,8,Software Test Engineer,195,0.5159,software,30,0.0794
+six_categories,8,Quality Assurance Engineer,157,0.4153,database_data,3,0.0079
+six_categories,8,Mobile App Developer,5,0.0132,ai_ml,2,0.0053
+six_categories,8,Frontend Developer,4,0.0106,cloud_devops,1,0.0026
+six_categories,8,Back End Developer,4,0.0106,enterprise_it,1,0.0026
+six_categories,8,Database Developer,2,0.0053,,,
+six_categories,8,Full Stack Developer,2,0.0053,,,
+six_categories,8,Software Engineer,2,0.0053,,,
+six_categories,8,AI Engineer,1,0.0026,,,
+six_categories,8,Cloud Engineer,1,0.0026,,,
+six_categories,8,Infrastructure Engineer,1,0.0026,,,
+six_categories,9,Information Security Analyst,189,0.4935,cyber_network,369,0.9634
+six_categories,9,Cybersecurity Analyst,188,0.4909,cloud_devops,9,0.0235
+six_categories,9,Security Engineeer,163,0.4256,ai_ml,2,0.0052
+six_categories,9,Infrastructure Engineer,8,0.0209,software,2,0.0052
+six_categories,9,Cloud Engineer,3,0.0078,data_bi,1,0.0026
+six_categories,9,Machine Learning Engineer,2,0.0052,,,
+six_categories,9,Data Analyst,1,0.0026,,,
+six_categories,9,Full Stack Developer,1,0.0026,,,
+six_categories,9,Platform Engineer,1,0.0026,,,
+six_categories,10,Frontend Developer,229,0.3635,software,599,0.9508
+six_categories,10,Mobile App Developer,189,0.3,ai_ml,10,0.0159
+six_categories,10,Full Stack Developer,150,0.2381,qa_testing,8,0.0127
+six_categories,10,Software Engineer,33,0.0524,database_data,5,0.0079
+six_categories,10,Back End Developer,12,0.019,cloud_devops,4,0.0063
+six_categories,10,Quality Assurance Engineer,6,0.0095,cyber_network,3,0.0048
+six_categories,10,Software Test Engineer,5,0.0079,data_bi,1,0.0016
+six_categories,10,Quality Assurance Automation Engineer,4,0.0063,,,
+six_categories,10,Database Developer,4,0.0063,,,
+six_categories,10,NLP Engineer,4,0.0063,,,
+six_categories,10,AI Engineer,3,0.0048,,,
+six_categories,10,Platform Engineer,3,0.0048,,,
+six_categories,10,Analytics Engineers,1,0.0016,,,
+six_categories,10,Database+Administrator,1,0.0016,,,
+six_categories,10,Data Scientist,1,0.0016,,,
+six_categories,10,Security Engineeer,1,0.0016,,,
+six_categories,10,Sales Force Developer,1,0.0016,,,
+six_categories,11,Site Reliability Engineer,232,0.3397,cloud_devops,295,0.4319
+six_categories,11,Back End Developer,149,0.2182,software,286,0.4187
+six_categories,11,Software Engineer,96,0.1406,ai_ml,42,0.0615
+six_categories,11,Platform Engineer,78,0.1142,cyber_network,24,0.0351
+six_categories,11,Full Stack Developer,40,0.0586,qa_testing,18,0.0264
+six_categories,11,Infrastructure Engineer,20,0.0293,database_data,11,0.0161
+six_categories,11,Security Engineeer,16,0.0234,enterprise_it,7,0.0102
+six_categories,11,Mobile App Developer,13,0.019,,,
+six_categories,11,Quality Assurance Engineer,11,0.0161,,,
+six_categories,11,AI Engineer,10,0.0146,,,
+six_categories,11,Software Test Engineer,9,0.0132,,,
+six_categories,11,Quality Assurance Automation Engineer,9,0.0132,,,
+six_categories,11,NLP Engineer,7,0.0102,,,
+six_categories,11,Database Developer,7,0.0102,,,
+six_categories,11,Machine Learning Engineer,5,0.0073,,,
+six_categories,11,Cloud Engineer,4,0.0059,,,
+six_categories,11,ERP Consultant,3,0.0044,,,
+six_categories,11,Sales Force Developer,3,0.0044,,,
+six_categories,11,Computer Vision Engineer,2,0.0029,,,
+six_categories,11,Data Architect,1,0.0015,,,
+six_categories,11,Database+Administrator,1,0.0015,,,
+six_categories,11,Data Scientist,1,0.0015,,,
+six_categories,11,Devops Engineer,1,0.0015,,,
+six_categories,11,Frontend Developer,1,0.0015,,,
