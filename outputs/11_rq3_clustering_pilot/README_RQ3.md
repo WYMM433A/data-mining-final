@@ -1,10 +1,13 @@
 # RQ3 clustering pilot
 
-Uses all 6,135 description groups for TF-IDF + randomized SVD + K-means,
+Uses all 5,881 description groups for TF-IDF + randomized SVD + K-means,
 and a stratified sample of 40 groups per job family for
-Jaccard average-linkage hierarchical clustering. It compares four skill categories
-with all six. Job titles and job families are not clustering features; they appear
-only afterward to help interpret clusters.
+Jaccard average-linkage hierarchical clustering. The primary `all_matrix_skills`
+view uses all 460 skill columns in the current matrix, matching
+the feature selection used by the RQ1 association-rule script. The four- and
+six-category views are taxonomy-based comparisons with 253
+and 313 mapped skills. Job titles and job families are not
+clustering features; they appear only afterward to help interpret clusters.
 
 K-means tests k=5, 8, 10, 12, 15 with 3 random starts.
 The k=8 profile files are for comparison and readability, not a claim that eight
@@ -14,6 +17,7 @@ cluster profiles, not used as automatic proof of real job types.
 
 Files:
 
+- clustering_feature_columns.json — exact feature names and counts used for each view.
 - kmeans_k_selection_metrics.csv — inertia, sampled silhouette, run stability, and
   post-cluster family alignment for each k.
 - kmeans_profiles_k8.csv — full-data k=8 cluster sizes, common/distinctive skills,
@@ -38,5 +42,7 @@ Files:
 - hierarchical_jaccard_sample_profiles.csv — skill profiles in sample clusters.
 - hierarchical_jaccard_sample_assignments_k8.csv — sample-level labels at k=8.
 
-These outputs are an exploratory answer to RQ3, not a final validated set of job
-profiles. Review cluster stability and examples before naming profiles.
+The full-matrix view uses every skill column in the current description-level
+matrix. These outputs are an exploratory
+answer to RQ3, not a final validated set of job profiles. Review cluster stability
+and examples before naming profiles.

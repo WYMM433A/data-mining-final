@@ -75,6 +75,20 @@ CATEGORY_COLORS = {
     "Technical Practices": "#9C3B4A",
 }
 BAR_COLOR = "#1F6F8B"
+RQ3_CLUSTER_COLORS = [
+    "#1F77B4",
+    "#FF7F0E",
+    "#2CA02C",
+    "#D62728",
+    "#9467BD",
+    "#8C564B",
+    "#E377C2",
+    "#7F7F7F",
+    "#BCBD22",
+    "#17BECF",
+    "#4E79A7",
+    "#F28E2B",
+]
 DEFAULT_NODE = "#5E6A73"
 
 PAGES = [
@@ -465,13 +479,20 @@ def style_figure(fig: go.Figure, height: int) -> go.Figure:
     return fig
 
 
-def horizontal_bars(labels: list[str], values: list[float], texts: list[str], x_title: str, height: int) -> go.Figure:
+def horizontal_bars(
+    labels: list[str],
+    values: list[float],
+    texts: list[str],
+    x_title: str,
+    height: int,
+    bar_colors: list[str] | None = None,
+) -> go.Figure:
     fig = go.Figure(
         go.Bar(
             x=values,
             y=labels,
             orientation="h",
-            marker_color=BAR_COLOR,
+            marker_color=BAR_COLOR if bar_colors is None else bar_colors,
             text=texts,
             textposition="outside",
             cliponaxis=False,
@@ -1073,8 +1094,9 @@ def page_explorer(bundle: dict) -> None:
 def page_gap(bundle: dict) -> None:
     st.title("Skill gap demo")
     st.markdown(
-        "Paste a skill list or a short CV snippet. The matcher looks for the 391 dictionary "
-        "skills, then compares them with the skills that family actually requests."
+        "Paste a skill list or a short CV snippet. The matcher looks for the "
+        f"{len(bundle['skill_cols']):,} skill columns in the current matrix, "
+        "then compares them with the skills that family actually requests."
     )
     st.caption(
         "This ranks missing skills by how often the family mentions them. "
@@ -1271,6 +1293,35 @@ def _skill_phrase(items: list[dict], limit: int = 3) -> str:
     return ", ".join(names[:-1]) + " and " + names[-1]
 
 
+RQ3_CLUSTER_NAMES_K12_SIX = {
+    0: "Database administration",
+    1: "Salesforce & enterprise platforms",
+    2: "Data science & machine learning",
+    3: "Data analysis & BI",
+    4: "Data engineering & modelling",
+    5: "Cloud / DevOps platform",
+    6: "ML / AI engineering",
+    7: "Network infrastructure & automation",
+    8: "Test automation",
+    9: "Security operations",
+    10: "Front-end web",
+    11: "Backend / SRE & distributed systems",
+}
+
+
+def _cluster_profile_name(
+    cluster_id: int,
+    category_view: str,
+    profile_k: int,
+    distinctive_skills: list[dict],
+) -> str:
+    if category_view == "six_categories" and profile_k == 12:
+        name = RQ3_CLUSTER_NAMES_K12_SIX.get(cluster_id)
+        if name is not None:
+            return name
+    return _skill_phrase(distinctive_skills, 2)
+
+
 def _four_six_agreement(path: Path) -> dict | None:
     """ARI between the four- and six-category k=12 labels on the same groups."""
     try:
@@ -1397,7 +1448,12 @@ def _cluster_card(
     size = int(row["description_groups"])
     share = float(row["share_of_dataset"])
     top_lift = next((item["lift"] for item in distinctive if item["lift"] is not None), None)
-    label = _skill_phrase(distinctive, 2)
+    label = _cluster_profile_name(
+        int(row["cluster"]),
+        str(row["category_view"]),
+        int(row["k"]),
+        distinctive,
+    )
     with st.container(border=True):
         st.markdown(f"**Cluster {int(row['cluster'])} · {label}**")
         bar = share / max_share if max_share else 0.0
@@ -1435,17 +1491,7 @@ def _cluster_card(
         counts = parse_family_counts(row["family_counts_after_clustering"])
         if examples or counts:
             with st.expander("Family mix and example titles"):
-                if counts:
-                    mix = pd.DataFrame({
-                        "Job family": [family_label(code) for code, _ in counts],
-                        "Description groups": [count for _, count in counts],
-                        "Share of cluster": [count / size if size else 0 for _, count in counts],
-                    })
-                    show_table(
-                        mix,
-                        config={"Share of cluster": st.column_config.NumberColumn(format="%.1%")},
-                        height=min(48 + 36 * len(mix), 320),
-                    )
+                
                 if examples:
                     example_frame = pd.DataFrame({
                         "Job id": [item["job_id"] for item in examples],
@@ -1701,7 +1747,12 @@ def page_rq3(rq3: dict) -> None:
     ordered = profiles.sort_values("description_groups", ascending=False)
     labels = []
     for record in ordered.to_dict("records"):
-        phrase = _skill_phrase(parse_distinctive_skills(record["most_distinctive_skills"]), 2)
+        phrase = _cluster_profile_name(
+            int(record["cluster"]),
+            view,
+            int(profile_k),
+            parse_distinctive_skills(record["most_distinctive_skills"]),
+        )
         labels.append(f"Cluster {int(record['cluster'])} · {phrase}")
     st.plotly_chart(
         horizontal_bars(
@@ -1712,16 +1763,26 @@ def page_rq3(rq3: dict) -> None:
             )],
             "Description groups",
             height=max(320, 46 * len(ordered) + 80),
+            bar_colors=[
+                RQ3_CLUSTER_COLORS[int(cluster) % len(RQ3_CLUSTER_COLORS)]
+                for cluster in ordered["cluster"]
+            ],
         ),
         width="stretch",
     )
     largest = ordered.iloc[0]
     largest_skills = parse_distinctive_skills(largest["most_distinctive_skills"])
+    largest_name = _cluster_profile_name(
+        int(largest["cluster"]),
+        view,
+        int(profile_k),
+        largest_skills,
+    )
     lift_text = ""
     if largest_skills and largest_skills[0]["lift"] is not None:
         lift_text = f" Its highest listed lift is ×{largest_skills[0]['lift']:.1f}."
     st.markdown(
-        f"The largest cluster in this view is **Cluster {int(largest['cluster'])}** "
+        f"The largest cluster in this view is **Cluster {int(largest['cluster'])} · {largest_name}** "
         f"({int(largest['description_groups']):,} groups, {float(largest['share_of_dataset']):.1%}). "
         f"The skills that most separate it are {_skill_phrase(largest_skills, 3)}."
         + lift_text
@@ -1815,7 +1876,12 @@ def page_rq3(rq3: dict) -> None:
         match = k12_profiles.loc[k12_profiles["cluster"] == cluster_id]
         if match.empty:
             return f"Cluster {cluster_id}"
-        phrase = _skill_phrase(parse_distinctive_skills(match.iloc[0]["most_distinctive_skills"]), 2)
+        phrase = _cluster_profile_name(
+            cluster_id,
+            view,
+            12,
+            parse_distinctive_skills(match.iloc[0]["most_distinctive_skills"]),
+        )
         size = int(match.iloc[0]["description_groups"])
         return f"Cluster {cluster_id} · {phrase} · {size:,}"
 

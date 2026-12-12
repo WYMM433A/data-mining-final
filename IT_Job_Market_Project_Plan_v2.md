@@ -8,9 +8,9 @@
 
 ---
 
-## Current status (updated 2026-11-26)
+## Current status (updated 2026-12-12)
 
-Steps 5.1–5.10 (collection through the job-skill matrix) are **done**. The rest of this document is still the project's design and is accurate as written, except where a step below has an **Actual:** note — those mark the few places where the real implementation used different file names or a different method than originally planned, so the reasoning in each step's "what/why/how" still applies even though the exact file to open has changed.
+Steps 5.1–5.10 (collection through the job-skill matrix) are **done**. The matrix CSVs were updated again on 12 December 2026. RQ1 and RQ3 were rerun on that snapshot and remain exploratory. RQ2 similarity was rerun on the description-level matrix. RQ4 is not started. The design below is still accurate, except where a step has an **Actual:** note or this status table gives a later number.
 
 | Stage | Status | Key numbers |
 |---|---|---|
@@ -19,11 +19,15 @@ Steps 5.1–5.10 (collection through the job-skill matrix) are **done**. The res
 | Step 5.4 — deduplication | Done (extended beyond the original plan) | 6,458 unique description groups after an added Step 4b pass; see the Step 5.4 note |
 | Step 5.5 — job family from title | Done | 8 families + `other`, rules in `resources/title_family_rules.csv` |
 | Step 5.6 — text cleaning | Done | boilerplate and repeated company templates removed, protected sentences logged |
-| Step 5.7 — skill dictionary | Done, by a different method than planned | **419 mining skills** (423 total incl. 4 excluded) in `outputs/09_job_skill_matrix/skill_shortlist_final.csv`; see the Step 5.7 note |
+| Step 5.7 — skill dictionary | File not updated with the December matrix | Shortlist still has **419 mining skills**. 147 current matrix columns are absent from it; see the Step 5.7 note for the earlier build |
 | Step 5.8 — extraction | Done | `outputs/06_skill_extraction_v2/` |
 | Step 5.9 — validation | Done | Precision 89.8%, Recall 97.0%, **F1 93.3%** on 120 postings — clears the 85% target; see the Step 5.9 note on rescoring |
-| Step 5.10 — job-skill matrix | Done | description-level **6,125 rows × 391 columns** (main view), listing-level 8,363 rows × 391 columns (check view) |
-| Step 5.11 and RQ1–RQ4 (Section 5.11, Section 6) | **Not started** | This is the next work: descriptive stats, then association rules, similarity, clustering, and the decision tree |
+| Step 5.10 — job-skill matrix | Done, CSVs updated 12 Dec 2026 | description-level **5,881 rows × 460 columns**, listing-level **7,857 × 460**. The 6,125 × 391 figures further down describe the earlier build |
+| Step 5.11 descriptive stats | Partial | Family counts, density, and skill totals are in `matrix_summary.txt`. Length, skewness, and a full per-family top-30 write-up are not redone |
+| RQ1 association rules | Exploratory, refreshed 12 Dec 2026 | 6,317 description-level rules; listing-level check saved separately |
+| RQ2 similarity | Refreshed on the description-level matrix | 44,466 unique pairs in `outputs/12_similarity/`; 8,858 cross job families |
+| RQ3 clustering | Exploratory, refreshed 12 Dec 2026 | 5,881 groups, 460 skills; k=12 profiles saved, k=15 scores higher |
+| RQ4 titles vs. skills | **Not started** | Decision tree and title-versus-profile comparison |
 
 **Start here for RQ1–RQ4 work:** `outputs/09_job_skill_matrix/job_skill_matrix_description_level.csv` (main analysis view) and `_listing_level.csv` (duplicate-effect check), both already filtered and using canonical skill names as columns.
 
@@ -214,7 +218,7 @@ Generated files are grouped by the step that creates them. Later scripts read in
 | `jobs.csv` | `outputs/04_text_cleaning_and_groups/jobs_desc.csv` (one row per unique description, **use this for mining**) and `jobs_listing.csv` (one row per posting, has `job_id`) | `description_clean` keeps skill/qualification-bearing sentences; `description_similarity` strips all repeated templates for similarity work |
 | `skills.csv` | `outputs/09_job_skill_matrix/skill_shortlist_final.csv` (dictionary: `canonical_skill`, `category`, `mining_status`, `family_adjacent`, `parent`, `reason`) + `outputs/06_skill_extraction_v2/skills_summary.csv` (real counts: `n_descriptions`, `n_listings`, `share_of_descriptions`) | No `skill_id`; `canonical_skill` is the key everywhere |
 | `job_skills.csv` | `outputs/06_skill_extraction_v2/job_skill_groups.csv` (description-group level) and `job_skill_listing.csv` (listing level, has `job_id`) | Both have `canonical_skill`, `category`, `mining_status`, `match_alias`, and an `evidence` snippet — the link-table design is unchanged, only the name and the description/listing split |
-| `job_skill_matrix.csv` | `outputs/09_job_skill_matrix/job_skill_matrix_description_level.csv` (main view) and `_listing_level.csv` (check view), plus matching `.npz` sparse versions, `matrix_columns_*.json`, `matrix_summary.txt` | Both views share the exact same 391 columns, computed once from the description-level population, so they are directly comparable |
+| `job_skill_matrix.csv` | `outputs/09_job_skill_matrix/job_skill_matrix_description_level.csv` (main view) and `_listing_level.csv` (check view), plus matching `.npz` sparse versions, `matrix_columns_*.json`, `matrix_summary.txt` | The 12 December 2026 files share the same 460 columns. The first build used 391 |
 
 Everything else in this section (why three files, not one flat table; `job_id`/`skill_id`-style keys) is unchanged in the real data — only the file names differ from the original plan.
 
@@ -333,7 +337,7 @@ For every description: normalize text, search each skill and alias with word bou
 - **Filter rows:** jobs with fewer than 3 skills are kept in the data but excluded from clustering and classification.
 - **Check:** matrix dimensions and sparsity (share of zeros). Expect hundreds of columns that are mostly zero. This is normal.
 
-**Status: Done, column filter changed from the plan.** `scripts/09_build_matrix_v2.py` → `outputs/09_job_skill_matrix/job_skill_matrix_description_level.csv` (main view, **6,125 rows × 391 columns**) and `_listing_level.csv` (check view, 8,363 rows × 391 columns) — both views share exactly the same 391 columns, computed once from the description-level population so the two views stay directly comparable. **Actual column filter:** the planned 1–2% relative-share floor was replaced with a low **absolute** floor (≥15 occurrences) — the relative floor was cutting real, hand-curated skills (e.g. PHP, Django, ChatGPT) that happened to be rarer but were already confirmed genuine by evidence review, so a relative floor was double-penalizing them. The ≤60% ceiling was kept but never actually triggered (the most common skill, `Artificial Intelligence (AI)`, tops out around 51%). Row filter (≥3 skills, `job_family != other`) matches the plan. 28 dictionary skills didn't clear the 15-occurrence floor (real but too rare to use as matrix columns, not an error).
+**Status: Done, then the CSVs were updated again.** The build script first wrote a 6,125 × 391 description view and an 8,363 × 391 listing view. A later dictionary pass produced 6,135 × 412. The files in the repo on 12 December 2026 are **5,881 × 460** and **7,857 × 460**, and those are the files the refreshed analyses use. The two views still share one column set. The original build note follows. `scripts/09_build_matrix_v2.py` first wrote `outputs/09_job_skill_matrix/job_skill_matrix_description_level.csv` (main view, **6,125 rows × 391 columns**) and `_listing_level.csv` (check view, 8,363 rows × 391 columns) — both views shared exactly the same 391 columns, computed once from the description-level population so the two views stayed directly comparable. **Actual column filter:** the planned 1–2% relative-share floor was replaced with a low **absolute** floor (≥15 occurrences) — the relative floor was cutting real, hand-curated skills (e.g. PHP, Django, ChatGPT) that happened to be rarer but were already confirmed genuine by evidence review, so a relative floor was double-penalizing them. The ≤60% ceiling was kept but never actually triggered (the most common skill, `Artificial Intelligence (AI)`, tops out around 51%). Row filter (≥3 skills, `job_family != other`) matches the plan. 28 dictionary skills didn't clear the 15-occurrence floor (real but too rare to use as matrix columns, not an error).
 
 ### Step 5.11 — Descriptive analysis (Member 3, with Member 1)
 Use the basic statistics from Lectures 3–4 where they answer a real question:
@@ -345,13 +349,13 @@ Use the basic statistics from Lectures 3–4 where they answer a real question:
 
 Outputs feed the dashboard overview page and the data-quality report.
 
-**Status: Not started.** This is the next step — use `job_skill_matrix_description_level.csv` as the input.
+**Status: Partial.** The 12 December matrix summary records rows per family, density, and the top 20 skills for both views. Description length, skewness, and a written top-30-by-family report are still open.
 
 ---
 
 ## 6. The data-mining methods in detail
 
-**Status: not started.** Input is ready at `outputs/09_job_skill_matrix/job_skill_matrix_description_level.csv` (main view, 6,125 × 391) and `_listing_level.csv` (check view, 8,363 × 391) — both already use canonical skill names as columns and share the same column set, so no further preprocessing is required before beginning RQ1.
+**Status: RQ1–RQ3 have exploratory outputs refreshed on 12 December 2026. RQ4 is not started.** The input is `outputs/09_job_skill_matrix/job_skill_matrix_description_level.csv` (main view, 5,881 × 460) and `_listing_level.csv` (check view, 7,857 × 460). Both use canonical skill names as columns and share the same column set.
 
 ### 6.1 Association rules (RQ1) — Owner: Member 2
 

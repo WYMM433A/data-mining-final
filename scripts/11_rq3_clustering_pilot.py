@@ -19,7 +19,6 @@ ROOT = Path(__file__).resolve().parents[1]
 MATRIX_DIR = ROOT / "outputs" / "09_job_skill_matrix"
 OUTPUT_DIR = ROOT / "outputs" / "11_rq3_clustering_pilot"
 MATRIX_PATH = MATRIX_DIR / "job_skill_matrix_description_level.csv"
-COLUMNS_PATH = MATRIX_DIR / "matrix_columns_description_level.json"
 SHORTLIST_PATH = MATRIX_DIR / "skill_shortlist_final.csv"
 METADATA_PATH = MATRIX_DIR / "job_metadata.csv"
 LISTINGS_PATH = ROOT / "outputs" / "04_text_cleaning_and_groups" / "jobs_listing.csv"
@@ -46,20 +45,20 @@ def slug(skill: str) -> str:
     return str(skill).replace(" ", "_").replace("/", "-")
 
 
-def get_views(shortlist: pd.DataFrame, stored_columns: list[str]) -> dict[str, list[str]]:
+def get_views(shortlist: pd.DataFrame, matrix_skill_columns: list[str]) -> dict[str, list[str]]:
     by_category: dict[str, list[str]] = {}
     for row in shortlist.loc[shortlist.mining_status.eq("include")].to_dict("records"):
         column = slug(row["canonical_skill"])
-        if column in stored_columns:
+        if column in matrix_skill_columns:
             by_category.setdefault(row["category"], []).append(column)
     by_category = {key: sorted(set(value)) for key, value in by_category.items()}
     return {
         "four_categories": [
-            col for col in stored_columns
+            col for col in matrix_skill_columns
             if any(col in by_category.get(cat, []) for cat in FOUR_CATEGORIES)
         ],
         "six_categories": [
-            col for col in stored_columns
+            col for col in matrix_skill_columns
             if any(col in by_category.get(cat, []) for cat in SIX_CATEGORIES)
         ],
     }
@@ -265,8 +264,12 @@ def main() -> None:
     listings = pd.read_csv(LISTINGS_PATH, usecols=["id", "description_group_id"], encoding="utf-8-sig")
     search_terms = pd.read_csv(SEARCH_TERMS_PATH, usecols=["id", "search_term"], encoding="utf-8-sig")
     shortlist = pd.read_csv(SHORTLIST_PATH, encoding="utf-8-sig")
-    stored_columns = json.loads(COLUMNS_PATH.read_text(encoding="utf-8-sig"))
-    views = get_views(shortlist, stored_columns)
+    meta_cols = {"job_id", "description_group_id", "job_family"}
+    matrix_skill_columns = [col for col in matrix.columns if col not in meta_cols]
+    if not matrix_skill_columns:
+        raise ValueError(f"No skill columns found in {MATRIX_PATH}")
+    views = get_views(shortlist, matrix_skill_columns)
+    views["all_matrix_skills"] = matrix_skill_columns
 
     metadata = metadata.copy()
     metadata["description_group_id"] = metadata.description_group_id.astype(str)
@@ -289,6 +292,14 @@ def main() -> None:
     families = matrix.job_family.astype(str).to_numpy()
 
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+    feature_manifest = {
+        view: {"skill_columns": len(columns), "columns": columns}
+        for view, columns in views.items()
+    }
+    (OUTPUT_DIR / "clustering_feature_columns.json").write_text(
+        json.dumps(feature_manifest, indent=2),
+        encoding="utf-8",
+    )
     metrics_all, profiles_all, assignments_all, hier_profiles, hier_metrics, hier_assignments = [], [], [], [], [], []
     profiles_k12, assignments_k12 = [], []
     boundary_review_k12, outlier_review_k12 = [], []
@@ -565,9 +576,12 @@ def main() -> None:
 
 Uses all {len(matrix):,} description groups for TF-IDF + randomized SVD + K-means,
 and a stratified sample of {HIERARCHICAL_PER_FAMILY} groups per job family for
-Jaccard average-linkage hierarchical clustering. It compares four skill categories
-with all six. Job titles and job families are not clustering features; they appear
-only afterward to help interpret clusters.
+Jaccard average-linkage hierarchical clustering. The primary `all_matrix_skills`
+view uses all {len(matrix_skill_columns)} skill columns in the current matrix, matching
+the feature selection used by the RQ1 association-rule script. The four- and
+six-category views are taxonomy-based comparisons with {len(views["four_categories"])}
+and {len(views["six_categories"])} mapped skills. Job titles and job families are not
+clustering features; they appear only afterward to help interpret clusters.
 
 K-means tests k={", ".join(map(str, K_VALUES))} with {KMEANS_RUNS} random starts.
 The k=8 profile files are for comparison and readability, not a claim that eight
@@ -577,6 +591,7 @@ cluster profiles, not used as automatic proof of real job types.
 
 Files:
 
+- clustering_feature_columns.json — exact feature names and counts used for each view.
 - kmeans_k_selection_metrics.csv — inertia, sampled silhouette, run stability, and
   post-cluster family alignment for each k.
 - kmeans_profiles_k8.csv — full-data k=8 cluster sizes, common/distinctive skills,
@@ -601,8 +616,10 @@ Files:
 - hierarchical_jaccard_sample_profiles.csv — skill profiles in sample clusters.
 - hierarchical_jaccard_sample_assignments_k8.csv — sample-level labels at k=8.
 
-These outputs are an exploratory answer to RQ3, not a final validated set of job
-profiles. Review cluster stability and examples before naming profiles.
+The full-matrix view uses every skill column in the current description-level
+matrix. These outputs are an exploratory
+answer to RQ3, not a final validated set of job profiles. Review cluster stability
+and examples before naming profiles.
 """
     (OUTPUT_DIR / "README_RQ3.md").write_text(readme, encoding="utf-8")
     print(f"Outputs written under: {OUTPUT_DIR}")
