@@ -1,79 +1,318 @@
 === description_level view ===
-Input rows: 6458
-After excluding 'other' family: 6296
-After >=3 raw mining-eligible skills: 6130
-Final matrix rows: 6125
-Skill columns: 391
-Density: 3.6920%
-Median skills per row: 13.0
+Refreshed from the updated CSV on 2026-12-12. Upstream filter-stage counts
+are not restated, because these files were updated after the matrix build.
+Final matrix rows: 5881
+Skill columns: 460
+Distinct job_id: 5881
+Distinct description_group_id: 5881
+Density: 2.6972%
+Median skills per row: 11.0
+Mean skills per row: 12.41
+Min skills per row: 3
 Rows per family:
 job_family
-ai_ml             991
-cloud_devops     1033
-cyber_network     721
-data_bi           817
-database_data     852
-enterprise_it     268
-qa_testing        406
-software         1037
+ai_ml             966
+cloud_devops     1013
+cyber_network     652
+data_bi           771
+database_data     827
+enterprise_it     236
+qa_testing        389
+software         1027
 Top 20 skills:
-Artificial_Intelligence_(AI)    3125
-Python                          3037
-SQL                             2254
-AWS                             2087
-CI-CD                           1839
-Azure                           1474
-Machine_Learning                1449
-Agile                           1398
-Data_Visualization              1354
-Kubernetes                      1226
-Linux                           1015
-DevOps                           976
-Git                              936
+Python                          3023
+SQL                             2231
+AWS                             2075
+CI-CD                           1994
+Azure                           1471
+Machine_Learning                1422
+Agile                           1385
+Kubernetes                      1222
+Linux                           1010
 Terraform                        896
-observability                    889
-Java                             877
-orchestration                    825
-Data_Quality                     812
+Observability                    882
+Java                             868
+Git                              857
 Docker                           808
-Incident_Response                784
+Data_Modeling                    754
+GitHub                           725
+Power_BI                         684
+Infrastructure_as_Code_(IaC)     669
+ETL                              658
+JavaScript                       653
 
 === listing_level view ===
-Input rows: 8879
-After excluding 'other' family: 8712
-After >=3 raw mining-eligible skills: 8368
-Final matrix rows: 8363
-Skill columns: 391
-Density: 3.5877%
-Median skills per row: 13.0
+Refreshed from the updated CSV on 2026-12-12. Upstream filter-stage counts
+are not restated, because these files were updated after the matrix build.
+Final matrix rows: 7857
+Skill columns: 460
+Distinct job_id: 7857
+Distinct description_group_id: 5882
+Density: 2.6587%
+Median skills per row: 11.0
+Mean skills per row: 12.23
+Min skills per row: 3
 Rows per family:
 job_family
-ai_ml            1334
-cloud_devops     1333
-cyber_network     951
-data_bi           960
-database_data    1233
-enterprise_it     657
-qa_testing        483
-software         1412
+ai_ml            1306
+cloud_devops     1303
+cyber_network     850
+data_bi           912
+database_data    1208
+enterprise_it     416
+qa_testing        466
+software         1396
 Top 20 skills:
-Artificial_Intelligence_(AI)    4449
-Python                          4145
-SQL                             2855
-AWS                             2797
-CI-CD                           2382
-Azure                           2114
-Machine_Learning                2026
-Agile                           1895
-Data_Visualization              1691
-Kubernetes                      1593
-DevOps                          1264
-Linux                           1227
-observability                   1210
-Git                             1185
-Data_Science                    1184
+Python                          4130
+SQL                             2831
+AWS                             2783
+CI-CD                           2692
+Azure                           2111
+Machine_Learning                1994
+Agile                           1879
+Kubernetes                      1589
+Linux                           1220
+Observability                   1203
 Terraform                       1183
-Java                            1170
-Data_Quality                    1156
-orchestration                   1083
-Data_Modeling                   1068
+Java                            1157
+Git                             1076
+Data_Modeling                   1048
+Docker                          1011
+ETL                              990
+Statistics                       927
+Large_Language_Models_(LLMs)     889
+GitHub                           872
+Power_BI                         865
+
+=== change from the previous 6,135 x 412 analysis snapshot ===
+Description rows: 6135 -> 5881
+Listing rows: 8373 -> 7857
+Skill columns: 412 -> 460
+Columns shared with the previous snapshot: 328
+Columns removed: 84
+Columns added: 132
+Removed:
+ARM
+Access_Control
+Artificial_Intelligence_(AI)
+Azure_Synapse
+Azure_Synapse_Analytics
+Backup_and_Recovery
+Batch_Processing
+Business_Intelligence_(BI)
+CLI
+Capacity_Planning
+ChatGPT
+Cisco
+Claude
+Cloud_Security
+Configuration_Management
+Data_Analysis
+Data_Analytics
+Data_Cleaning
+Data_Engineering
+Data_Governance
+Data_Integration
+Data_Migration
+Data_Pipeline
+Data_Processing
+Data_Quality
+Data_Science
+Data_Transformation
+Database_Administration
+DevOps
+ECS
+ETL-ELT
+Fortify
+Fortinet
+Gemini
+IaC
+Incident_Response
+Jetpack
+LWC
+Model_Evaluation
+NLP
+Network_Automation
+Network_Monitoring
+Network_Security
+NoSQL
+Notion
+OpenAI
+Palo_Alto
+PowerPoint
+RAG
+Rails
+Release_Management
+Root_Cause_Analysis
+S-4HANA
+SAP
+SAP_FI
+SDK
+SRE
+System_Design
+Toad
+Visio
+Vue
+Workday
+Xray
+authentication
+containerization
+cybersecurity
+embeddings
+firewalls
+indexing
+ingestion
+lakehouse
+lineage
+microservices
+middleware
+observability
+orchestration
+patching
+provisioning
+robotics
+routing
+runbooks
+segmentation
+telemetry
+virtualization
+Added:
+AWS_CloudTrail
+AWS_EMR
+AWS_Fargate
+AWS_GuardDuty
+Access_Control_Lists
+Amazon_ECR
+Amazon_QuickSight
+Android
+Anomaly_Detection
+Apache_Iceberg
+Azure_Data_Lake_Storage
+Azure_OpenAI
+Azure_Virtual_Network
+Bamboo
+Bazel
+Behavior-Driven_Development_(BDD)
+Bicep
+CentOS
+Cisco_ACI
+Cisco_ASA
+Cisco_Catalyst
+Cisco_ISE
+Cisco_Meraki
+Cisco_Nexus
+Claude_Code
+Concurrency
+Containerization
+Cosmos_DB
+CrewAI
+DLP
+Data_Lakehouse
+Data_Lakes
+Data_Lineage
+EBS
+EIGRP
+ELT
+ETL
+EVPN
+End-to-End_Testing
+ExpressRoute
+FAISS
+Firewall
+Flux_CD
+GRE
+GitHub_Actions
+GitLab_CI
+Google_Cloud_Dataflow
+Hex
+Hyperparameter_Tuning
+IDS
+IIS
+IPS
+IPsec
+ITSM
+Infrastructure_as_Code_(IaC)
+J2EE
+JWT
+KVM
+Kanban
+LDAP
+Lightning_Web_Components
+Liquibase
+LoRA
+MDM
+MPLS
+MariaDB
+Microservices
+Microsoft_Access
+Microsoft_Purview
+Microsoft_Sentinel
+NAT
+Natural_Language_Processing_(NLP)
+Network_Access_Control
+Next-Generation_Firewall
+NoSQL_Databases
+OAuth2
+OCR
+OIDC
+Observability
+Omni
+OpenAPI
+Oracle_GoldenGate
+Parameter-Efficient_Fine-Tuning
+Penetration_Testing
+Protocol_Buffers
+QoS
+Qualys
+REST_Assured
+Rapid7
+Reinforcement_Learning
+Relational_Databases
+Retrieval-Augmented_Generation_(RAG)
+SAFe
+SAP_S-4HANA
+SDWAN
+SNMP
+SOAP_API
+SOAR
+SOSL
+SQL*Loader
+SSAS
+STP
+SVN
+Salesforce_CLI
+SaltStack
+Sigma
+SoapUI
+Statistics
+Supervised_Learning
+Swagger
+SwiftUI
+Tailwind_CSS
+Teradata
+Test-Driven_Development_(TDD)
+Threat_Modeling
+UDP
+UIKit
+Unsupervised_Learning
+VMware_vSphere
+VXLAN
+Vector_Search
+Vision-Language_Models
+Vision_Transformers
+Vitest
+Vue.js
+WebSockets
+gRPC
+iOS
+macOS
+tcpdump
+vCenter
+vLLM
+Case-only renames:
+containerization -> Containerization
+microservices -> Microservices
+observability -> Observability
+Description groups present only in the listing view: 1
+Description groups present only in the description view: 0
+Same skill columns in both views: True

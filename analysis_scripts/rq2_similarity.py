@@ -132,16 +132,16 @@ for i in range(n):
         })
 
 pairs = pd.DataFrame(records)
-print(f"Total pairs saved: {len(pairs)}")
 
 # Deduplicate so (A,B) and (B,A) appear only once (keep higher Jaccard)
 pairs["pair_key"] = pairs.apply(
-    lambda r: tuple(sorted([r["job_id_1"], r["job_id_2"]])), axis=1
+    lambda r: tuple(sorted([str(r["job_id_1"]), str(r["job_id_2"])])), axis=1
 )
 pairs = pairs.sort_values("jaccard", ascending=False).drop_duplicates("pair_key")
 pairs = pairs.drop(columns=["pair_key"])
 
 pairs.to_csv(OUT_DIR / "similar_pairs.csv", index=False)
+print(f"Unique pairs saved: {len(pairs)}")
 
 # Cross-title only
 cross = pairs[pairs["cross_title"]].copy()

@@ -1,0 +1,105 @@
+{
+  "matrix": "outputs\\09_job_skill_matrix\\job_skill_matrix_description_level.csv",
+  "matrix_sha256": "94acf9623c0bdfe345fea7ca5a364ca533a3b4cae6097102f47a17b489d532c7",
+  "matrix_rows": 5881,
+  "skill_count": 460,
+  "train_rows": 4704,
+  "test_rows": 1177,
+  "eligible_skill_count": 300,
+  "families": [
+    "ai_ml",
+    "cloud_devops",
+    "cyber_network",
+    "data_bi",
+    "database_data",
+    "enterprise_it",
+    "qa_testing",
+    "software"
+  ],
+  "train_seed": 42,
+  "train_mask_seeds": [
+    101,
+    102,
+    103
+  ],
+  "test_mask_seeds": [
+    201,
+    202,
+    203
+  ],
+  "mask_fraction": 0.3,
+  "min_train_postings": 30,
+  "model": "OneVsRestClassifier(LogisticRegression(class_weight='balanced', max_iter=1000))",
+  "sklearn_version": "1.9.1",
+  "python_version": "3.12.16",
+  "training_seconds_including_evaluation": 53.4,
+  "artifacts": {
+    "model": "outputs\\13_skill_gap\\skill_gap_model.joblib",
+    "metrics": "outputs\\13_skill_gap\\metrics_by_seed.csv"
+  },
+  "overall_metrics_by_seed": [
+    {
+      "method": "model",
+      "seed": 201,
+      "recall_at_10": 0.025682554372975473,
+      "precision_at_10": 0.009430756159728122,
+      "eligible_coverage": 0.9412309116149931
+    },
+    {
+      "method": "family_frequency",
+      "seed": 201,
+      "recall_at_10": 0.4278111985192041,
+      "precision_at_10": 0.15709430756159729,
+      "eligible_coverage": 0.9412309116149931
+    },
+    {
+      "method": "association_rules",
+      "seed": 201,
+      "recall_at_10": 0.47107820453493754,
+      "precision_at_10": 0.172982158028887,
+      "eligible_coverage": 0.9412309116149931
+    },
+    {
+      "method": "model",
+      "seed": 202,
+      "recall_at_10": 0.025219805645534474,
+      "precision_at_10": 0.009260832625318606,
+      "eligible_coverage": 0.9447015270708006
+    },
+    {
+      "method": "family_frequency",
+      "seed": 202,
+      "recall_at_10": 0.43891716797778807,
+      "precision_at_10": 0.16117247238742566,
+      "eligible_coverage": 0.9447015270708006
+    },
+    {
+      "method": "association_rules",
+      "seed": 202,
+      "recall_at_10": 0.47686256362795004,
+      "precision_at_10": 0.17510620220900594,
+      "eligible_coverage": 0.9447015270708006
+    },
+    {
+      "method": "model",
+      "seed": 203,
+      "recall_at_10": 0.03077279037482647,
+      "precision_at_10": 0.011299915038232796,
+      "eligible_coverage": 0.9377602961591855
+    },
+    {
+      "method": "family_frequency",
+      "seed": 203,
+      "recall_at_10": 0.43313280888477557,
+      "precision_at_10": 0.15904842820730672,
+      "eligible_coverage": 0.9377602961591855
+    },
+    {
+      "method": "association_rules",
+      "seed": 203,
+      "recall_at_10": 0.47639981490050903,
+      "precision_at_10": 0.17493627867459643,
+      "eligible_coverage": 0.9377602961591855
+    }
+  ]
+}
