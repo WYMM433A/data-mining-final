@@ -43,10 +43,12 @@ SIX_CATEGORIES = FOUR_CATEGORIES | {"Technical Concepts", "Technical Practices"}
 
 
 def slug(skill: str) -> str:
+    '''Skill name normalization because descrption matrix and shortlist uses different names'''
     return str(skill).replace(" ", "_").replace("/", "-")
 
 
 def get_views(shortlist: pd.DataFrame, stored_columns: list[str]) -> dict[str, list[str]]:
+    '''returns a dict of {'four_categories':[skills], 'six_categories':[skills]}'''
     by_category: dict[str, list[str]] = {}
     for row in shortlist.loc[shortlist.mining_status.eq("include")].to_dict("records"):
         column = slug(row["canonical_skill"])

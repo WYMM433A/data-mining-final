@@ -12,6 +12,7 @@ Run from the project root:
 from __future__ import annotations
 
 import math
+import hashlib
 import re
 from pathlib import Path
 
@@ -39,6 +40,14 @@ RQ3_LOW_FIT_PATH = RQ3_DIR / "kmeans_low_fit_review_k12.csv"
 RQ3_CROSSTAB_PATH = RQ3_DIR / "cluster_keyword_family_crosstab_k12.csv"
 RQ3_HIER_METRICS_PATH = RQ3_DIR / "hierarchical_jaccard_sample_metrics.csv"
 RQ3_HIER_PROFILES_PATH = RQ3_DIR / "hierarchical_jaccard_sample_profiles.csv"
+NEW_RQ3_DIR = OUT / "13_rq3_clustering"
+NEW_RQ3_METRICS_PATH = NEW_RQ3_DIR / "comparison_metrics.csv"
+NEW_RQ3_PROFILES_PATH = NEW_RQ3_DIR / "pca_k15_description_profiles.csv"
+NEW_RQ3_ASSIGNMENTS_PATH = NEW_RQ3_DIR / "assignments.csv"
+NEW_RQ3_HIER_METRICS_PATH = NEW_RQ3_DIR / "hierarchical_metrics.csv"
+NEW_RQ3_HIER_ASSIGNMENTS_PATH = NEW_RQ3_DIR / "hierarchical_assignments.csv"
+NEW_RQ3_BOUNDARY_PATH = NEW_RQ3_DIR / "pca_k15_boundary_review.csv"
+NEW_RQ3_LOW_FIT_PATH = NEW_RQ3_DIR / "pca_k15_low_fit_review.csv"
 
 META_COLS = ["job_id", "description_group_id", "job_family"]
 RULE_COLS = [
@@ -1969,6 +1978,296 @@ def page_rq3(rq3: dict) -> None:
     )
 
 
+PCA_K15_NAMES = {
+    "four_categories": [
+        "Mixed cloud platforms", "C++ and multi-language development", "Power BI data modeling",
+        "BI reporting and analytics", "Windows and security infrastructure",
+        "Software test automation", "Mixed software and infrastructure",
+        "Machine-learning frameworks", "Mobile application development",
+        "Oracle database development", "Cloud infrastructure and DevOps",
+        "Salesforce development", "Front-end web development", "Analytics data engineering",
+        "SQL Server and database systems",
+    ],
+    "six_categories": [
+        "Computer vision and machine learning", "Generative AI and LLMs",
+        "Database administration and SQL", "Cybersecurity operations",
+        "Distributed systems and observability", "Cloud infrastructure and DevOps",
+        "BI reporting and analytics", "Mobile application development",
+        "Front-end web development", "Software test automation", "Statistics and data science",
+        "Salesforce development", "Data engineering and modeling",
+        "Mixed software development", "Network infrastructure and security",
+    ],
+}
+PCA_K15_ASSIGNMENT_HASHES = {
+    "four_categories": "0d300ca2671cbfe1ea5022e146ad8c328461f777a9fa41f164e62199d781b84d",
+    "six_categories": "4807d08da7489ba1d703c9aa7367c2adb5984dd100dbc5a03f3b5fc801eee101",
+}
+
+
+def _pca_assignment_hash(frame: pd.DataFrame) -> str:
+    ordered = frame.sort_values("description_group_id")
+    text = "\n".join(
+        f"{group}:{cluster}" for group, cluster in
+        zip(ordered["description_group_id"], ordered["cluster"])
+    )
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()
+
+
+def build_new_rq3() -> dict:
+    paths = [
+        NEW_RQ3_METRICS_PATH, NEW_RQ3_PROFILES_PATH, NEW_RQ3_ASSIGNMENTS_PATH,
+        NEW_RQ3_HIER_METRICS_PATH, NEW_RQ3_HIER_ASSIGNMENTS_PATH,
+        NEW_RQ3_BOUNDARY_PATH, NEW_RQ3_LOW_FIT_PATH,
+    ]
+    missing = [str(path.relative_to(ROOT)) for path in paths if not path.exists()]
+    if missing:
+        raise FileNotFoundError(
+            "Missing new clustering results:\n" + "\n".join(missing)
+            + "\nRun python scripts\\13_rq3_clustering_pilot_method2.py."
+        )
+    metrics = pd.read_csv(NEW_RQ3_METRICS_PATH)
+    metrics = metrics.loc[metrics.data_level.eq("description") & metrics.method.eq("PCA")].copy()
+    profiles = pd.read_csv(NEW_RQ3_PROFILES_PATH)
+    profiles = profiles.loc[
+        profiles.data_level.eq("description") & profiles.method.eq("PCA") & profiles.k.eq(15)
+    ].copy()
+    assignments = pd.read_csv(
+        NEW_RQ3_ASSIGNMENTS_PATH, dtype={"job_id": str, "description_group_id": str}
+    )
+    assignments = assignments.loc[
+        assignments.data_level.eq("description") & assignments.method.eq("PCA")
+        & assignments.k.eq(15)
+    ].copy()
+    hier_metrics = pd.read_csv(NEW_RQ3_HIER_METRICS_PATH)
+    hier_metrics = hier_metrics.loc[hier_metrics.data_level.eq("description")].copy()
+    hier_assignments = pd.read_csv(
+        NEW_RQ3_HIER_ASSIGNMENTS_PATH, dtype={"job_id": str, "description_group_id": str}
+    )
+    hier_assignments = hier_assignments.loc[hier_assignments.data_level.eq("description")].copy()
+    boundary = pd.read_csv(NEW_RQ3_BOUNDARY_PATH, dtype={"job_id": str, "description_group_id": str})
+    low_fit = pd.read_csv(NEW_RQ3_LOW_FIT_PATH, dtype={"job_id": str, "description_group_id": str})
+
+    names_valid = {}
+    for view in RQ3_VIEWS:
+        metric = metrics.loc[metrics.category_view.eq(view) & metrics.k.eq(15)]
+        assigned = assignments.loc[assignments.category_view.eq(view)]
+        selected = profiles.loc[profiles.category_view.eq(view)]
+        if len(metric) != 1 or len(selected) != 15 or len(assigned) != int(metric.iloc[0]["rows"]):
+            raise ValueError(f"{view}: expected one PCA k=15 run and 15 complete profiles.")
+        if assigned.description_group_id.duplicated().any() or assigned.description_group_id.isna().any():
+            raise ValueError(f"{view}: PCA assignments must have unique description groups.")
+        actual = assigned.groupby("cluster").size().sort_index()
+        reported = selected.set_index("cluster")["rows"].sort_index()
+        if not actual.equals(reported):
+            raise ValueError(f"{view}: PCA profiles do not match saved assignments.")
+        for review, fraction in ((boundary, 0.10), (low_fit, 0.05)):
+            part = review.loc[review.category_view.eq(view)]
+            if len(part) != math.ceil(len(assigned) * fraction) or part.job_id.duplicated().any():
+                raise ValueError(f"{view}: invalid PCA review row count or duplicate jobs.")
+            checked = part.merge(
+                assigned[["job_id", "cluster"]], on="job_id", how="left", validate="one_to_one"
+            )
+            if checked.cluster.isna().any() or not checked.assigned_cluster.eq(checked.cluster).all():
+                raise ValueError(f"{view}: PCA reviews do not match saved assignments.")
+        names_valid[view] = _pca_assignment_hash(assigned) == PCA_K15_ASSIGNMENT_HASHES[view]
+
+    from sklearn.metrics import adjusted_rand_score
+    wide = assignments.pivot(index="description_group_id", columns="category_view", values="cluster")
+    if wide[RQ3_VIEWS].isna().any().any():
+        raise ValueError("The four- and six-category PCA runs must cover the same description groups.")
+    agreement = float(adjusted_rand_score(wide["four_categories"], wide["six_categories"]))
+    return {
+        "metrics": metrics, "profiles": profiles, "agreement": agreement,
+        "agreement_groups": len(wide), "names_valid": names_valid,
+        "hier_metrics": hier_metrics, "hier_assignments": hier_assignments,
+        "boundary": boundary, "low_fit": low_fit,
+    }
+
+
+@st.cache_data(show_spinner="Loading new PCA cluster results...")
+def load_new_rq3(file_versions: tuple) -> dict:
+    return build_new_rq3()
+
+
+def _pca_cluster_name(row: pd.Series, names_valid: bool) -> str:
+    view, cluster = str(row["category_view"]), int(row["cluster"])
+    if names_valid and view in PCA_K15_NAMES and 0 <= cluster < len(PCA_K15_NAMES[view]):
+        return PCA_K15_NAMES[view][cluster]
+    return str(row["suggested_name"]).replace("_", " ")
+
+
+def page_new_rq3(rq3: dict) -> None:
+    metrics = rq3["metrics"]
+    six = _metric_row(metrics, "six_categories", 15)
+    four = _metric_row(metrics, "four_categories", 15)
+    population = int(six["rows"])
+    st.title("RQ2: what profiles do skills alone reveal?")
+    st.markdown(
+        f"The new description-level data contains **{population:,} groups**. "
+        "The saved analysis applies TF-IDF, PCA and K-means with **k=15**. "
+        "Job families are used afterward for interpretation, not as clustering features."
+    )
+    st.caption(
+        f"Four categories: {int(four['skill_columns'])} skills; six categories: "
+        f"{int(six['skill_columns'])} skills. Each uses {int(six['components'])} PCA components."
+    )
+    c1, c2, c3, c4 = st.columns(4)
+    c1.metric("Six-category silhouette", f"{float(six['silhouette_tfidf']):.3f}")
+    c2.metric("Four-category silhouette", f"{float(four['silhouette_tfidf']):.3f}")
+    c3.metric("Six-category stability (ARI)", f"{float(six['mean_pairwise_ari_stability']):.3f}")
+    c4.metric("Four-category stability (ARI)", f"{float(four['mean_pairwise_ari_stability']):.3f}")
+    st.info(
+        f"The four- and six-category k=15 assignments have an ARI of "
+        f"**{rq3['agreement']:.3f}** across {rq3['agreement_groups']:,} shared groups. "
+        "The low silhouettes indicate limited separation; cluster names are interpretations."
+    )
+    st.subheader("Four- and six-category comparison")
+    st.caption(
+        f"Silhouette is measured in each view's original TF-IDF space on "
+        f"{int(six['silhouette_sample_size']):,} sampled groups. Stability is mean "
+        "pairwise ARI across three K-means starts, not agreement with job-family labels. "
+        "Different views use different feature spaces."
+    )
+    left, right = st.columns(2)
+    with left:
+        st.plotly_chart(
+            _grouped_k_bars(metrics, "silhouette_tfidf", "Sampled silhouette (TF-IDF)"),
+            width="stretch",
+        )
+    with right:
+        st.plotly_chart(
+            _grouped_k_bars(metrics, "mean_pairwise_ari_stability", "Stability (mean pairwise ARI)"),
+            width="stretch",
+        )
+    with st.expander("Full PCA k-selection table"):
+        display = metrics[[
+            "category_view", "k", "rows", "skill_columns", "components", "variance_captured",
+            "best_seed", "silhouette_tfidf", "silhouette_reduced_space",
+            "mean_pairwise_ari_stability",
+        ]].copy()
+        display["category_view"] = display["category_view"].map(RQ3_VIEW_TITLES)
+        show_table(display, height=420)
+        st.caption("Reduced-space silhouettes use PCA distances, unlike the TF-IDF scores above.")
+
+    st.subheader("Cluster profiles at k=15")
+    view = st.radio(
+        "Skill columns", RQ3_VIEWS, horizontal=True,
+        format_func=lambda code: _view_title(code, metrics), key="new_rq3_view",
+    )
+    valid_names = rq3["names_valid"][view]
+    if not valid_names:
+        st.warning(
+            "The saved cluster assignments changed since the human-readable names were reviewed. "
+            "Showing automatically suggested skill names instead; review names before reuse."
+        )
+    profiles = rq3["profiles"].loc[rq3["profiles"].category_view.eq(view)].copy()
+    profiles["display_name"] = profiles.apply(lambda row: _pca_cluster_name(row, valid_names), axis=1)
+    ordered = profiles.sort_values("rows", ascending=False)
+    st.plotly_chart(
+        horizontal_bars(
+            [f"Cluster {int(row.cluster)} · {row.display_name}" for row in ordered.itertuples()],
+            ordered["rows"].astype(int).tolist(),
+            [f"{int(n):,} ({int(n) / population:.1%})" for n in ordered["rows"]],
+            "Description groups", height=max(320, 46 * len(ordered) + 80),
+            bar_colors=[RQ3_CLUSTER_COLORS[int(c) % len(RQ3_CLUSTER_COLORS)] for c in ordered["cluster"]],
+        ), width="stretch",
+    )
+    st.caption(
+        "The suggested names are interpretations for this run, not job titles. "
+        "Distinctive skills are more prevalent in the cluster than overall and appear "
+        "in at least 15% of its groups."
+    )
+    card_columns = st.columns(2)
+    for i, row in enumerate(ordered.itertuples(index=False)):
+        with card_columns[i % 2]:
+            with st.container(border=True):
+                st.markdown(f"**Cluster {int(row.cluster)} · {row.display_name}**")
+                st.caption(f"{int(row.rows):,} description groups · {int(row.rows) / population:.1%}")
+                common = parse_common_skills(row.common_skills)
+                st.markdown("**Common skills:** " + ", ".join(
+                    f"{pretty_skill(name)} ({share:.1f}%)" for name, share in common[:6]
+                ))
+                if not _blank(row.distinctive_skills):
+                    st.caption("Distinctive: " + str(row.distinctive_skills).replace("_", " "))
+                st.caption(
+                    f"Largest family afterward: {family_label(row.largest_job_family)} "
+                    f"({float(row.largest_family_share):.0%})"
+                )
+                with st.expander("Job-family mix"):
+                    counts = parse_family_counts(row.family_counts)
+                    show_table(pd.DataFrame({
+                        "Job family": [family_label(name) for name, _ in counts],
+                        "Description groups": [count for _, count in counts],
+                    }), height=min(80 + 36 * len(counts), 400))
+
+    st.subheader("Boundary and low-fit review at k=15")
+    st.caption(
+        "Boundary cases are the 10% with the smallest relative gap between their "
+        "assigned and alternative PCA cluster centers. Low-fit cases are the 5% "
+        "farthest from their assigned center. Centers are reconstructed from the saved labels."
+    )
+    boundary = rq3["boundary"].loc[rq3["boundary"].category_view.eq(view)]
+    low_fit = rq3["low_fit"].loc[rq3["low_fit"].category_view.eq(view)]
+    b1, b2, b3, b4 = st.columns(4)
+    b1.metric("Boundary rows", f"{len(boundary):,}")
+    b2.metric("Boundary share", f"{len(boundary) / population:.1%}")
+    b3.metric("Low-fit rows", f"{len(low_fit):,}")
+    b4.metric("Low-fit share", f"{len(low_fit) / population:.1%}")
+    pairs = (
+        boundary.groupby(["assigned_cluster", "closest_alternative_cluster"]).size()
+        .rename("Description groups").reset_index()
+        .sort_values("Description groups", ascending=False)
+        .rename(columns={"assigned_cluster": "Assigned cluster",
+                         "closest_alternative_cluster": "Nearest other cluster"})
+    )
+    st.markdown("**Most common boundary pairs**")
+    show_table(pairs.head(8), height=340)
+    review_columns = st.columns(2)
+    for column, heading, frame in (
+        (review_columns[0], "Closest boundary examples", boundary),
+        (review_columns[1], "Farthest low-fit examples", low_fit),
+    ):
+        with column:
+            st.markdown(f"**{heading}**")
+            examples = frame.head(8)[[
+                "job_id", "job_family", "assigned_cluster", "closest_alternative_cluster",
+                "relative_distance_gap", "distance_to_assigned_cluster", "matched_skills",
+            ]].copy()
+            examples["job_family"] = examples["job_family"].map(family_label)
+            examples["matched_skills"] = examples["matched_skills"].map(_pretty_matched)
+            examples.columns = ["Job ID", "Job family", "Assigned cluster", "Nearest other cluster",
+                                "Distance gap", "Distance to center", "Matched skills"]
+            show_table(examples, height=360)
+
+    st.subheader("Hierarchical cross-check")
+    hier = rq3["hier_metrics"]
+    st.caption(
+        "Average-linkage clustering uses Jaccard distances on a family-stratified sample. "
+        "Its silhouette uses a different metric and sample than the PCA scores above."
+    )
+    st.plotly_chart(
+        _grouped_k_bars(hier, "jaccard_silhouette", "Jaccard silhouette (sample)"),
+        width="stretch",
+    )
+    hier_k_values = sorted(hier.loc[hier.category_view.eq(view), "k"].astype(int).unique())
+    hier_k = st.selectbox("Sample profile k", hier_k_values,
+                          index=hier_k_values.index(8) if 8 in hier_k_values else 0,
+                          key="new_rq3_hier_k")
+    sample = rq3["hier_assignments"]
+    sample = sample.loc[sample.category_view.eq(view) & sample.k.eq(hier_k)]
+    family_mix = (
+        sample.groupby(["cluster", "job_family"]).size()
+        .rename("Description groups").reset_index()
+        .sort_values(["cluster", "Description groups"], ascending=[True, False])
+    )
+    family_mix["job_family"] = family_mix["job_family"].map(family_label)
+    show_table(family_mix.rename(columns={"cluster": "Cluster", "job_family": "Job family"}), height=420)
+    st.caption(
+        "Search keywords and example titles are not available in the new clustering outputs; "
+        "old-data results are not mixed into this page."
+    )
+
+
 def main() -> None:
     st.set_page_config(
         page_title="IT Job Market Skills",
@@ -1983,6 +2282,25 @@ def main() -> None:
     if "page" in st.session_state and st.session_state["page"] not in PAGES:
         st.session_state["page"] = PAGES[0]
     page = st.sidebar.radio("Page", PAGES, key="page")
+    st.sidebar.divider()
+    st.sidebar.caption(
+        "RQ2 clusters: outputs/13_rq3_clustering (new data). "
+        "Other pages: outputs/09_job_skill_matrix and outputs/11_association_rules."
+    )
+    if page == "RQ2 · Skill clusters":
+        paths = [
+            NEW_RQ3_METRICS_PATH, NEW_RQ3_PROFILES_PATH, NEW_RQ3_ASSIGNMENTS_PATH,
+            NEW_RQ3_HIER_METRICS_PATH, NEW_RQ3_HIER_ASSIGNMENTS_PATH,
+            NEW_RQ3_BOUNDARY_PATH, NEW_RQ3_LOW_FIT_PATH,
+        ]
+        versions = tuple((str(path), path.stat().st_mtime_ns, path.stat().st_size)
+                         for path in paths if path.exists())
+        try:
+            page_new_rq3(load_new_rq3(versions))
+        except (FileNotFoundError, ValueError) as exc:
+            st.error(str(exc))
+        return
+
     try:
         bundle = load_bundle()
     except FileNotFoundError as exc:
@@ -1993,23 +2311,10 @@ def main() -> None:
         page_overview(bundle)
     elif page == "RQ1 · Skills together":
         page_rq1(bundle)
-    elif page == "RQ2 · Skill clusters":
-        try:
-            page_rq3(load_rq3())
-        except FileNotFoundError as exc:
-            st.error(str(exc))
     elif page == "Skill explorer":
         page_explorer(bundle)
     else:
         page_gap(bundle)
-
-    st.sidebar.divider()
-    st.sidebar.caption(
-        "Rules: outputs/11_association_rules. "
-        "Clusters: outputs/11_rq3_clustering_pilot. "
-        "Matrix: outputs/09_job_skill_matrix."
-    )
-
 
 if __name__ == "__main__":
     main()
