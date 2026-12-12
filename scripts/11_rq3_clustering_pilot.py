@@ -47,19 +47,20 @@ def slug(skill: str) -> str:
 
 
 def get_views(shortlist: pd.DataFrame, stored_columns: list[str]) -> dict[str, list[str]]:
+    '''returns a dict of {'four_categories':[skills], 'six_categories':[skills]}'''
     by_category: dict[str, list[str]] = {}
     for row in shortlist.loc[shortlist.mining_status.eq("include")].to_dict("records"):
         column = slug(row["canonical_skill"])
-        if column in matrix_skill_columns:
+        if column in stored_columns:
             by_category.setdefault(row["category"], []).append(column)
     by_category = {key: sorted(set(value)) for key, value in by_category.items()}
     return {
         "four_categories": [
-            col for col in matrix_skill_columns
+            col for col in stored_columns
             if any(col in by_category.get(cat, []) for cat in FOUR_CATEGORIES)
         ],
         "six_categories": [
-            col for col in matrix_skill_columns
+            col for col in stored_columns
             if any(col in by_category.get(cat, []) for cat in SIX_CATEGORIES)
         ],
     }
