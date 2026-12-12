@@ -14,6 +14,90 @@ skill requirements.
 | RQ3 | Do postings form recurring skill-based profiles when titles are ignored? |
 | RQ4 | How well do conventional job titles represent the actual skill requirements? |
 
+### RQ3 subspace clustering experiment
+
+Run `python scripts\11_rq3_clustering_method2.py` from the project root. This
+separate experiment uses the pilot's four- and six-category views and discovers
+maximal frequent combinations of **present** skills using FP-growth. Each combination
+defines a skill subspace and its cluster contains all postings with those skills;
+postings can belong to multiple clusters or none. Titles, families and search
+keywords are used only for interpretation. The matrix and skill shortlist are
+read dynamically, so no skill count is hard-coded. Skills missing from the
+included shortlist categories are reported and excluded from both views; update
+the shortlist when adding skills to the matrix.
+
+By default, a combination must occur in at least 2% of **all** description groups
+in a view and contain 2–4 skills. Change these with `--min-support`,
+`--min-skills` and `--max-skills`; lowering support or raising the maximum can
+greatly increase runtime and output size. Maximality is only within the configured
+maximum, so a four-skill result may be part of a larger frequent combination.
+This is a positive-cell, frequent-pattern subspace approach, not the full CLIQUE
+algorithm or a partitioning method. It favors common combinations, ignores
+absence of skills, and can leave rare profiles or zero-skill rows unmatched.
+Overlap and support thresholds mean cluster counts are not directly comparable
+to the pilot's K-means k or silhouette scores.
+
+Results are written separately to `outputs/11_rq3_clustering_subspace/`:
+`subspace_profiles.csv` describes each subspace and its member families;
+`subspace_memberships.csv` lists every posting–cluster membership;
+`subspace_coverage.csv` includes every posting, including unmatched ones; and
+`subspace_summary.csv` records parameters, coverage, overlap and the skills excluded
+from both views. Cluster IDs are local to each view and run. Use `--output-dir` to choose another folder.
+Inspect coverage and profiles and test different thresholds before drawing conclusions.
+
+### RQ3 PCA comparison
+
+Run `python scripts\11_rq3_pca_comparison.py`. This leaves the overlapping
+subspace analysis unchanged and compares two *partitioning* baselines: TF-IDF +
+centered PCA + K-means and TF-IDF + the pilot's randomized SVD + K-means. Both
+use the same four/six-category views, up to 30 components, k values, three seeds,
+and scikit-learn K-means settings. The best-inertia run is scored; the reported
+ARI is the mean of all pairwise agreements across the three runs, not agreement
+with job-family labels. The SVD comparison uses the pilot's reduction but
+scikit-learn K-means, so its values need not reproduce the pilot's custom K-means.
+
+The main silhouette is calculated on the same sampled postings in the original
+TF-IDF space for both methods. A second silhouette uses each method's reduced
+space; those values use different geometries and are less directly comparable.
+Neither metric evaluates the overlapping FP-growth clusters. PCA mixes skills
+and centers the data; it is not an interpretable original-skill subspace method
+and may not improve the scores.
+
+`outputs/11_rq3_pca_comparison/` contains the metrics, per-seed-pair ARI values,
+best-run assignments and a chart per category view. Each chart has stacked bars
+as requested and separate bars for direct comparison: adding silhouette and ARI
+has no statistical meaning. Use `--output-dir` to choose another folder.
+
+### RQ3 analysis with the new data
+
+Run `python scripts\13_rq3_clustering_pilot_method2.py` to analyze the dictionary
+and both binary matrices under `outputs/13_new_data/`. It matches skill columns
+to the dictionary dynamically and compares four- and six-category views. Unknown
+skills or categories are errors rather than silently omitted. Description groups
+are the main view; listings are a duplicate-sensitive check, and can share a
+description group ID.
+
+The script runs the earlier TF-IDF + PCA/SVD + K-means comparison, positive-skill
+FP-growth subspace analysis, and sampled Jaccard average-linkage clustering.
+Both reduction methods use up to 30 components and k=5, 8, 10, 12, 15, with
+three K-means seeds. Silhouette uses the same sample in each level/view, measured
+in the shared original TF-IDF space; ARI is mean agreement between random starts,
+not agreement with job-family labels. A reduced-space silhouette is also recorded,
+but its geometry differs between methods. Each level/view selects its highest
+TF-IDF silhouette; ARI breaks exact ties. This is exploratory, not proof of an
+optimal model. Job families are used only for interpretation and for stratifying
+the hierarchical sample, never as clustering features.
+
+Results go to `outputs/13_rq3_clustering/`: comparison metrics, pairwise
+stability, assignments and score charts; selected runs and profiles; and
+`cluster_names.md` with automatically suggested names based on distinctive
+skills. Names are provisional, not validated job titles. Subspace profiles,
+memberships, coverage and summaries are separate: they overlap and do not have
+comparable K-means silhouette/ARI scores. The hierarchical files contain
+sampled Jaccard results. Input matrices do not contain titles, so those are not
+used or inferred. Adjust `--min-support`, `--min-skills` or `--max-skills` for
+subspace mining, and `--input-dir` / `--output-dir` to change locations.
+
 **New to this repo? Start with [GETTING_STARTED.md](./GETTING_STARTED.md)** — a walkthrough of
 what's been done, how to read the data files, and exactly what to open next for RQ1–4.
 

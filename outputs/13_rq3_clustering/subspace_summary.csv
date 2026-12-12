@@ -1,0 +1,5 @@
+data_level,category_view,rows,skill_columns,min_support,min_skills,max_skills,clusters,rows_with_no_skills_in_view,rows_in_at_least_one_cluster,rows_in_multiple_clusters,rows_unmatched,total_memberships
+description,four_categories,5881,340,0.02,2,4,394,112,4509,3581,1372,58129
+description,six_categories,5881,460,0.02,2,4,1114,0,5430,4832,451,165607
+listing,four_categories,7857,340,0.02,2,4,349,132,5839,4524,2018,68448
+listing,six_categories,7857,460,0.02,2,4,1094,0,7194,6362,663,217489
