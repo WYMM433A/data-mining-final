@@ -1103,8 +1103,9 @@ def page_explorer(bundle: dict) -> None:
 def page_gap(bundle: dict) -> None:
     st.title("Skill gap demo")
     st.markdown(
-        "Paste a skill list or a short CV snippet. The matcher looks for the 391 dictionary "
-        "skills, then compares them with the skills that family actually requests."
+        "Paste a skill list or a short CV snippet. The matcher looks for the "
+        f"{len(bundle['skill_cols']):,} skill columns in the current matrix, "
+        "then compares them with the skills that family actually requests."
     )
     st.caption(
         "This ranks missing skills by how often the family mentions them. "

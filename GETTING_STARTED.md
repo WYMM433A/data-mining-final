@@ -88,29 +88,35 @@ One row per unique job posting (reposts already collapsed). Columns:
 - `job_family` — one of `ai_ml`, `cloud_devops`, `cyber_network`, `data_bi`, `database_data`,
   `enterprise_it`, `qa_testing`, `software` — **this is your RQ4 classification target.** Never
   use it as a feature for clustering/rules/similarity, only as a label to check results against.
-- **391 skill columns**, each 0 or 1 (e.g. `Python`, `AWS`, `Docker`, `Machine_Learning`). Spaces
+- **460 skill columns**, each 0 or 1 (e.g. `Python`, `AWS`, `Docker`, `Machine_Learning`). Spaces
   and slashes in skill names were replaced with `_` and `-` so they're valid column names.
 
-**Concrete example — row 1 of the file is job `4487789285`, titled "Data Scientist, Mid"
-(`ai_ml` family), with 15 skills turned on:** `Artificial Intelligence (AI)`, `Data Analytics`,
-`Data Quality`, `Data Science`, `Data Visualization`, `Databricks`, `ETL/ELT`, `Machine
-Learning`, `Power BI`, `PySpark`, `Python`, `Qlik`, `SQL`, `Spark`, `Tableau` — everything else is
-0 for that row. That's the shape of every row: a sparse 0/1 vector over 391 possible skills.
+**Concrete example — row 1 of the file is job `4487789285` (`ai_ml` family), with 9 skills turned on:**
+`Databricks`, `ETL`, `Machine Learning`, `Power BI`, `PySpark`, `Python`, `Qlik`, `SQL`, `Tableau`.
+Everything else is 0 for that row. That's the shape of every row: a sparse 0/1 vector over 460
+possible skills. Look the title up in `job_metadata.csv` if you need the posting name.
 
-**6,125 rows × 391 columns, density ~3.7%** — meaning on average each posting has about 14–15 of
-the 391 skills marked, and the rest are 0. That sparsity is expected and normal for this kind of
-data (see `matrix_summary.txt` for exact stats).
+The current CSV has **5,881 rows × 460 skill columns** (density about 2.70%; median 11 skills
+per posting; mean 12.4; every row has 3 to 51 skills). The listing-level CSV has **7,857 rows ×
+460 skill columns**. `matrix_summary.txt` and both `matrix_columns_*.json` files were regenerated
+from these CSVs on 12 December 2026. They replace the older 6,125 × 391 and 6,135 × 412 snapshots.
 
 ### `job_skill_matrix_listing_level.csv` — the "did deduplication matter?" check view
-Same 391 columns, same structure, but **one row per individual posting including reposts**
-(8,363 rows). The project plan asks you to run your main analyses on this too and report whether
-results change — it exists specifically for that comparison, not as a second primary dataset.
+Same 460 skill columns, same structure, but **one row per individual posting including reposts**
+(7,857 rows, 5,882 description groups). The project plan asks you to run your main analyses on
+this too and report whether results change. RQ1 has that check in
+`outputs/11_association_rules_listing/`. It is a comparison view, not a second primary dataset.
 
 ### `skill_shortlist_final.csv` — the skill dictionary
 Look up a skill's **category** here when you need to group columns (e.g. "show me only
 Programming Languages skills"). Columns: `canonical_skill`, `category`, `total_doc_freq`
-(how often it appeared, aggregate), `mining_status` (`include` = one of the 391 matrix columns),
+(how often it appeared, aggregate), `mining_status` (`include` = shortlisted for mining),
 `family_adjacent`, `parent`. Example:
+
+The current matrix and shortlist are not a one-to-one schema. The CSV has 460 skill columns.
+The shortlist still marks 419 skills as `include`, and only 313 of those names match a current
+column. Clustering's category views therefore map 253 columns in four categories and 313 in all
+six. The other matrix columns stay in the `all_matrix_skills` view.
 
 | canonical_skill | category | mining_status |
 |---|---|---|
@@ -140,7 +146,7 @@ up here:
 
 ### `matrix_summary.txt`
 Quick-reference stats for both views: row/column counts, density, top 20 skills, postings per
-family. Check this first if you just want a sanity check before loading the full CSVs.
+family. The 12 December 2026 refresh is the current description of both matrix views.
 
 ### What you *don't* need to open
 - `job_skill_groups.csv` / `job_skill_listing.csv` (in `outputs/06_skill_extraction_v2/`) — the
@@ -158,9 +164,20 @@ family. Check this first if you just want a sanity check before loading the full
 
 ## 4. What to open next, by research question
 
-All four analyses start the same way: load `job_skill_matrix_description_level.csv`, set aside
-`job_id` / `description_group_id` / `job_family` as metadata (never as features), and use the 391
-skill columns as your binary feature matrix.
+Refreshed on 12 December 2026 from the updated matrices:
+
+| Question | Status | Where |
+|---|---|---|
+| RQ1, which skills are requested together | Refreshed, exploratory | `outputs/11_association_rules/` and the listing check in `outputs/11_association_rules_listing/` |
+| RQ2, which postings are similar despite different titles | Refreshed on the description-level matrix. 44,466 unique pairs at Jaccard ≥ 0.25; 8,858 cross families. A Jaccard of 1.0 can come from a shared set of only 3–5 skills | `outputs/12_similarity/` |
+| RQ3, do skills form profiles when titles are ignored | Refreshed, exploratory | `outputs/11_rq3_clustering_pilot/` |
+| RQ4, how well titles match skill requirements | Not started | Plan sections 6.4–6.5 |
+
+`RQ3-Skill-Clusters.html` still narrates the November 6,135 × 412 clustering page. Use the CSV profiles and the dashboard for the December refresh.
+
+All analyses start the same way: load `job_skill_matrix_description_level.csv`, set aside
+`job_id` / `description_group_id` / `job_family` as metadata (never as features), and derive the
+skill columns from the current CSV. That currently gives a 5,881 × 460 binary feature matrix.
 
 ```python
 import pandas as pd
@@ -168,7 +185,7 @@ import pandas as pd
 df = pd.read_csv("outputs/09_job_skill_matrix/job_skill_matrix_description_level.csv")
 meta_cols = ["job_id", "description_group_id", "job_family"]
 skill_cols = [c for c in df.columns if c not in meta_cols]
-X = df[skill_cols]          # 6,125 x 391 binary matrix — your actual feature data
+X = df[skill_cols]          # 5,881 x 460 current binary matrix
 labels = df["job_family"]   # only for RQ4 evaluation, never a feature
 ```
 
@@ -177,9 +194,12 @@ labels = df["job_family"]   # only for RQ4 evaluation, never a feature
   within a `job_family` subset. See plan Section 6.1 for thresholds (support ~2%, lift ≥1.2).
 - **RQ2 (similarity)** — compute Jaccard/cosine between rows of `X`. Use `job_metadata.csv` to
   pull titles for any pair you want to inspect or report on. See plan Section 6.2.
-- **RQ3 (clustering)** — hierarchical (Jaccard distance) and K-means (TF-IDF + SVD) on `X`.
-  Never include `job_family` as a feature — it's only for comparing against clusters afterward.
-  See plan Section 6.3.
+- **RQ3 (clustering)** — `scripts/11_rq3_clustering_pilot.py` runs `all_matrix_skills` on
+  all 460 current columns, matching the feature selection used by RQ1. It also reports four-
+  category (253-skill) and six-category (313-skill) views as taxonomy comparisons. The exact
+  selected columns are saved in
+  `outputs/11_rq3_clustering_pilot/clustering_feature_columns.json`. Never include `job_family`
+  as a feature — it is only for comparing against clusters afterward. See plan Section 6.3.
 - **RQ4 (titles vs. skills)** — crosstab clusters against `labels`, then train a decision tree
   with `X` as features and `labels` as the target, grouping cross-validation folds by
   `description_group_id` so near-identical postings never split across train/test. See plan
@@ -192,17 +212,19 @@ results change — that's the dedup-sensitivity check the project plan asks for.
 
 ## 5. Things worth knowing before you dig in
 
-- **The two matrix views share the exact same 391 columns**, computed once from the
-  deduplicated population — they're directly comparable, by design.
-- **The dictionary is hand-curated and evidence-checked**, not a generic off-the-shelf skill
-  list. Every merge, split, or addition was checked against real posting text first. If something
-  looks off (a skill missing, two skills that seem like duplicates), check the actual job text
-  before assuming it's a mistake — and before changing the dictionary yourself, since extraction
-  and the matrix would need to be rebuilt to match.
-- **`Artificial Intelligence (AI)` has a known precision ceiling.** It's the single most common
-  skill in the matrix (appears in ~51% of postings) and some of those hits are real false
-  positives from company branding ("Shield AI") or vague marketing language — confirmed by two
-  independent validation rounds, not something to chase further.
+- **The two current matrix views share the exact same 460 columns.** They are directly comparable.
+  `matrix_summary.txt` records what changed from the previous 6,135 × 412 snapshot: 81 skill names
+  were removed, 129 were added, and 3 changed only in capitalization (`containerization`,
+  `microservices`, `observability`).
+- **The shortlist is behind the matrix.** Do not treat `skill_shortlist_final.csv` as the column
+  list. Category labels exist only for skills that file still contains.
+- **The dictionary was hand-curated and evidence-checked** on the earlier extraction pass. The
+  12 December CSVs change which skills are columns. If a skill looks missing, check the matrix
+  header and the posting text before treating it as an extraction bug.
+- **`Artificial Intelligence (AI)` is not in the current matrix.** Earlier validation found a
+  precision ceiling for that generic term. The refreshed columns also drop other broad labels
+  such as `Data Science`, `DevOps`, and `Data Analytics`. Python is now the most common skill
+  (3,023 of 5,881 description groups).
 - **Validation (93.3% F1) was scored against an earlier, slightly smaller dictionary** (372
   skills vs. the current 419) — treat it as representative of overall pipeline quality, not a
   literal up-to-the-minute number.
