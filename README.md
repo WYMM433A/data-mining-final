@@ -98,6 +98,15 @@ sampled Jaccard results. Input matrices do not contain titles, so those are not
 used or inferred. Adjust `--min-support`, `--min-skills` or `--max-skills` for
 subspace mining, and `--input-dir` / `--output-dir` to change locations.
 
+The dashboard's **RQ2 · Skill clusters** page reads the saved description-level
+PCA k=15 results, including the dedicated `pca_k15_description_profiles.csv`,
+and compares the four- and six-category views. It does not refit clustering.
+Reviewed names are shown only when the saved assignments match the reviewed
+snapshot; otherwise the page warns and uses skill-based names. The old-data
+boundary reviews are replaced with new PCA k=15 boundary and low-fit reviews;
+old-data keywords and titles are not mixed into this page. Other dashboard pages
+continue to use their existing data sources.
+
 **New to this repo? Start with [GETTING_STARTED.md](./GETTING_STARTED.md)** — a walkthrough of
 what's been done, how to read the data files, and exactly what to open next for RQ1–4.
 

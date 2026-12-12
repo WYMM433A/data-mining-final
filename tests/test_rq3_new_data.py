@@ -37,6 +37,22 @@ class NewDataClusteringTests(unittest.TestCase):
         self.assertEqual(profiles.rows.tolist(), [2, 2])
         self.assertEqual(profiles.loc[1, "largest_job_family"], "y")
 
+    def test_pca_reviews_rank_boundary_and_low_fit_rows(self):
+        matrix = pd.DataFrame({
+            "job_id": [str(i) for i in range(20)],
+            "description_group_id": [str(i) for i in range(20)],
+            "job_family": ["x"] * 20,
+        })
+        binary = pd.DataFrame({"A": [1] * 10 + [0] * 10, "B": [0] * 10 + [1] * 10})
+        coordinates = np.r_[np.arange(10), np.arange(100, 110)].reshape(-1, 1)
+        labels = np.r_[np.zeros(10, dtype=int), np.ones(10, dtype=int)]
+        boundary, low_fit = analysis.pca_review_rows(matrix, binary, coordinates, labels)
+        self.assertEqual(len(boundary), 2)
+        self.assertEqual(len(low_fit), 1)
+        self.assertEqual(set(boundary.job_id), {"9", "10"})
+        self.assertEqual(low_fit.iloc[0].job_id, "0")
+        self.assertTrue((boundary.assigned_cluster != boundary.closest_alternative_cluster).all())
+
     def test_new_dictionary_mapping_and_listing_group_duplicates(self):
         with tempfile.TemporaryDirectory() as directory:
             path = Path(directory)

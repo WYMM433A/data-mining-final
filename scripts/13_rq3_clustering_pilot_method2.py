@@ -7,7 +7,9 @@ from __future__ import annotations
 
 import argparse
 import importlib
+import math
 from pathlib import Path
+import warnings
 
 import numpy as np
 import pandas as pd
@@ -128,6 +130,58 @@ def cluster_profiles(binary: pd.DataFrame, families: pd.Series, labels: np.ndarr
     return pd.DataFrame(records)
 
 
+def profiles_for_run(matrix: pd.DataFrame, columns: list[str], selected: pd.DataFrame) -> pd.DataFrame:
+    aligned = matrix[["job_id"]].merge(
+        selected[["job_id", "cluster"]], on="job_id", how="left", validate="one_to_one"
+    )
+    if aligned.cluster.isna().any() or len(selected) != len(matrix):
+        raise ValueError("Selected run must assign every job exactly once.")
+    return cluster_profiles(matrix[columns], matrix.job_family, aligned.cluster.to_numpy())
+
+
+def pca_review_rows(
+    matrix: pd.DataFrame, binary: pd.DataFrame, coordinates: np.ndarray, labels: np.ndarray
+) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """Review closest competing clusters and largest assigned-center distances."""
+    clusters, inverse = np.unique(labels, return_inverse=True)
+    if len(clusters) < 2 or len(matrix) != len(labels) or len(binary) != len(labels):
+        raise ValueError("PCA review requires matching rows and at least two clusters.")
+    counts = np.bincount(inverse)
+    centers = np.zeros((len(clusters), coordinates.shape[1]), dtype=np.float64)
+    np.add.at(centers, inverse, coordinates)
+    centers /= counts[:, None]
+    distances = np.sqrt(np.maximum(
+        np.square(coordinates).sum(axis=1)[:, None]
+        + np.square(centers).sum(axis=1)[None, :]
+        - 2 * coordinates @ centers.T, 0,
+    ))
+    assigned_distance = distances[np.arange(len(labels)), inverse]
+    alternatives = distances.copy()
+    alternatives[np.arange(len(labels)), inverse] = np.inf
+    alternate = alternatives.argmin(axis=1)
+    alternate_distance = alternatives[np.arange(len(labels)), alternate]
+    gap = (alternate_distance - assigned_distance) / np.maximum(alternate_distance, 1e-12)
+    if np.any(gap < -1e-5):
+        warnings.warn(
+            "Some saved labels are not nearest to their reconstructed PCA centers; "
+            "negative review gaps indicate those cases.", RuntimeWarning,
+        )
+    values = binary.to_numpy(dtype=bool)
+    columns = binary.columns.to_numpy()
+    frame = matrix[METADATA_COLUMNS].copy()
+    frame["assigned_cluster"] = labels
+    frame["closest_alternative_cluster"] = clusters[alternate]
+    frame["distance_to_assigned_cluster"] = assigned_distance
+    frame["distance_to_alternative_cluster"] = alternate_distance
+    frame["relative_distance_gap"] = gap
+    frame["matched_skills"] = ["; ".join(columns[row]) for row in values]
+    boundary = frame.sort_values("relative_distance_gap", kind="stable").head(math.ceil(len(frame) * 0.10))
+    low_fit = frame.sort_values("distance_to_assigned_cluster", ascending=False, kind="stable").head(
+        math.ceil(len(frame) * 0.05)
+    )
+    return boundary, low_fit
+
+
 def hierarchical_sample(matrix: pd.DataFrame, binary: pd.DataFrame):
     rng = np.random.default_rng(pilot.SEED)
     selected = []
@@ -196,6 +250,7 @@ def main() -> None:
     metric_rows, pair_rows, assignments = [], [], []
     subspace_profiles, subspace_memberships, subspace_coverage, subspace_summaries = [], [], [], []
     hier_metrics, hier_assignments = [], []
+    boundary_reviews, low_fit_reviews = [], []
 
     with threadpool_limits(limits=1):
         for level, matrix in matrices.items():
@@ -227,6 +282,12 @@ def main() -> None:
                         assignment.insert(0, "data_level", level)
                         assignment["cluster"] = labels
                         assignments.append(assignment)
+                        if level == "description" and method == "PCA" and k == 15:
+                            boundary, low_fit = pca_review_rows(matrix, binary, scores, labels)
+                            boundary.insert(0, "category_view", view)
+                            low_fit.insert(0, "category_view", view)
+                            boundary_reviews.append(boundary)
+                            low_fit_reviews.append(low_fit)
                         print(f"{level} {view} {method} k={k}: "
                               f"silhouette={metrics['silhouette_tfidf']:.3f}, "
                               f"ARI={metrics['mean_pairwise_ari_stability']:.3f}", flush=True)
@@ -275,18 +336,27 @@ def main() -> None:
             & all_assignments.method.eq(winner.method)
             & all_assignments.k.eq(winner.k)
         ]
-        aligned = matrix[["job_id"]].merge(
-            selected[["job_id", "cluster"]], on="job_id", how="left", validate="one_to_one"
-        )
-        if aligned.cluster.isna().any():
-            raise ValueError("Selected run does not assign every job.")
-        profiles = cluster_profiles(matrix[views[winner.category_view]], matrix.job_family,
-                                    aligned.cluster.to_numpy())
+        profiles = profiles_for_run(matrix, views[winner.category_view], selected)
         profiles.insert(0, "k", winner.k)
         profiles.insert(0, "method", winner.method)
         profiles.insert(0, "category_view", winner.category_view)
         profiles.insert(0, "data_level", winner.data_level)
         named_profiles.append(profiles)
+
+    fixed_profiles = []
+    for view, columns in views.items():
+        selected = all_assignments[
+            all_assignments.data_level.eq("description")
+            & all_assignments.category_view.eq(view)
+            & all_assignments.method.eq("PCA")
+            & all_assignments.k.eq(15)
+        ]
+        profiles = profiles_for_run(matrices["description"], columns, selected)
+        profiles.insert(0, "k", 15)
+        profiles.insert(0, "method", "PCA")
+        profiles.insert(0, "category_view", view)
+        profiles.insert(0, "data_level", "description")
+        fixed_profiles.append(profiles)
 
     args.output_dir.mkdir(parents=True, exist_ok=True)
     metrics.to_csv(args.output_dir / "comparison_metrics.csv", index=False)
@@ -295,6 +365,15 @@ def main() -> None:
     winners.to_csv(args.output_dir / "selected_runs.csv", index=False)
     names = pd.concat(named_profiles, ignore_index=True)
     names.to_csv(args.output_dir / "selected_cluster_profiles.csv", index=False)
+    pd.concat(fixed_profiles, ignore_index=True).to_csv(
+        args.output_dir / "pca_k15_description_profiles.csv", index=False
+    )
+    pd.concat(boundary_reviews, ignore_index=True).to_csv(
+        args.output_dir / "pca_k15_boundary_review.csv", index=False
+    )
+    pd.concat(low_fit_reviews, ignore_index=True).to_csv(
+        args.output_dir / "pca_k15_low_fit_review.csv", index=False
+    )
     write_names(names, winners, args.output_dir / "cluster_names.md")
     pd.concat(subspace_profiles, ignore_index=True).to_csv(args.output_dir / "subspace_profiles.csv", index=False)
     pd.concat(subspace_memberships, ignore_index=True).to_csv(args.output_dir / "subspace_memberships.csv", index=False)
